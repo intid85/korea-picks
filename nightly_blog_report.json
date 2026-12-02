@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (skincare/makeup) in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-02 00:02 KST: date folders 2026-09-10…2026-10-27 only, no new folders or files since 2026-10-27; Drive-wide search for files created/modified after the 2026-12-01 run found only unrelated office files (CAD drawings in 12월 건조기 작업, solar-plant permit PDFs, KakaoTalk photos in 발전사업허가증, a 가수금 spreadsheet); the only cosmetic in 2026-10-27 is Centellian24 Madeca Cream Time Reverse Zero, already published; #22 EOA RF device is a beauty device, forbidden) or /workspace/shorts/clips (no new folders since 2026-11-23, re-checked 2026-12-02; all cosmetic clips already published); beauty devices are forbidden, so no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC (skincare/makeup) in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-03 00:00 KST: date folders 2026-09-10…2026-10-27 only, no new folders or files since 2026-10-27; Drive-wide search for files created after the 2026-12-02 run found only one unrelated file (가계지출정리(12월 정산).xlsx); the only cosmetic in 2026-10-27 is Centellian24 Madeca Cream Time Reverse Zero, already published; #22 EOA RF device is a beauty device, forbidden) or /workspace/shorts/clips (no new folders since 2026-11-23, re-checked 2026-12-03; all cosmetic clips already published); beauty devices are forbidden, so no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC (skincare/makeup) in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-02 00:02 KST: date folders 2026-09-10…2026-10-27 only, no new folders or files since 2026-10-27; Drive-wide search for files created/modified after the 2026-12-01 run found only unrelated office files (CAD drawings in 12월 건조기 작업, solar-plant permit PDFs, KakaoTalk photos in 발전사업허가증, a 가수금 spreadsheet); the only cosmetic in 2026-10-27 is Centellian24 Madeca Cream Time Reverse Zero, already published; #22 EOA RF device is a beauty device, forbidden) or /workspace/shorts/clips (no new folders since 2026-11-23, re-checked 2026-12-02; all cosmetic clips already published); beauty devices are forbidden, so no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC (skincare/makeup) in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-03 00:00 KST: date folders 2026-09-10…2026-10-27 only, no new folders or files since 2026-10-27; Drive-wide search for files created after the 2026-12-02 run found only one unrelated file (가계지출정리(12월 정산).xlsx); the only cosmetic in 2026-10-27 is Centellian24 Madeca Cream Time Reverse Zero, already published; #22 EOA RF device is a beauty device, forbidden) or /workspace/shorts/clips (no new folders since 2026-11-23, re-checked 2026-12-03; all cosmetic clips already published); beauty devices are forbidden, so no substitute"
     },
     {
       "n": 3,
@@ -23,27 +23,27 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-02 00:02 KST: date folders 2026-09-10…2026-10-27 only, no new folders or files since 2026-10-27; Drive-wide search for files created/modified after the 2026-12-01 run found only unrelated office files (CAD drawings in 12월 건조기 작업, solar-plant permit PDFs, KakaoTalk photos in 발전사업허가증, a 가수금 spreadsheet)); all approved non-cosmetic items already reviewed (last: AirNeb Silent Pro on 2026-11-29). Remaining 2026-10-27 items are 13 beige Bespoke fridge (duplicate of #10), 03 Roborock (already reviewed), and food/supplement/consumables (14 Dr.PS supplement, 26 SOYJOY, 18 dumplings, 01/15 Hanwoo beef, 20 Bullsone fuel additive) which 한성 has not approved; no substitute"
+      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-03 00:00 KST: date folders 2026-09-10…2026-10-27 only, no new folders or files since 2026-10-27; Drive-wide search for files created after the 2026-12-02 run found only one unrelated file (가계지출정리(12월 정산).xlsx)); all approved non-cosmetic items already reviewed (last: AirNeb Silent Pro on 2026-11-29). Remaining 2026-10-27 items are 13 beige Bespoke fridge (duplicate of #10), 03 Roborock (already reviewed), and food/supplement/consumables (14 Dr.PS supplement, 26 SOYJOY, 18 dumplings, 01/15 Hanwoo beef, 20 Bullsone fuel additive) which 한성 has not approved; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "Travel (Busan)",
-      "title": "Busan Songdo Beach Guide: Skywalk, Turtle Island and Yonggung Suspension Bridge",
-      "slug": "busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu",
-      "live_url": "https://koreapicks.co.kr/posts/busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu.html",
+      "title": "Busan Dadaepo Beach Guide: Sunset, Gouni Eco Trail and Sunset Fountain",
+      "slug": "busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu",
+      "live_url": "https://koreapicks.co.kr/posts/busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1xA1kRkFyNQMXVycPDigwKCpQt4das5D0",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1cFU4c8JVvjcXfr9y0_1Ch9TDT_44ZYmb",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1enDxSKBh_xJd_QUuReGS8JsWaxjP9smw",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1rIqnzPLiXIAN-dIoPguM5GYrL9Za3Pm_",
       "drive_files": [
-        "https://drive.google.com/file/d/1bUFGbA8-GDv-xK1WGb9b-oE5NMA6HW9v/view",
-        "https://docs.google.com/document/d/1LLIZ5LM8RWBVMONsZndn-vCcKNXIdY7Y/edit"
+        "https://drive.google.com/file/d/11602RM0gxN2lqnsBJIEt-nq2dHihRdQC/view",
+        "https://docs.google.com/document/d/1zHSYL6yMYzBRtWY4zH1zn-GWBWEE3xzP/edit"
       ],
-      "comments_seeded": 2,
+      "comments_seeded": 4,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2Bcity%2Btour\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">🏖️ Busan city tours &amp; day trips on Klook</a>",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DSongdo%2BBeach%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">🏨 Hotels near Songdo Beach, Busan on Trip.com</a>",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2Bcity%2Btour\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">🌅 Busan city tours &amp; day trips on Klook</a>",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DDadaepo%2BBeach%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">🏨 Hotels near Dadaepo Beach, Busan on Trip.com</a>",
         "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">📶 Korea eSIM &amp; Airport Transfers on Klook</a>"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
@@ -51,15 +51,15 @@
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "6f81d2c",
-    "intid85_github_io_root": "293b218 (cherry-pick onto root/main)"
+    "korea_picks_origin": "74f568b",
+    "intid85_github_io_root": "e5ce5db (cherry-pick onto root/main)"
   },
   "comments": {
     "seeded_this_run": [
-      2
+      4
     ],
-    "next_comment_count": 4,
-    "rotation": "4→3→2 repeating; 11-30 used 4, 12-01 used 3, 12-02 used 2, next post starts at 4"
+    "next_comment_count": 3,
+    "rotation": "4→3→2 repeating; 12-01 used 3, 12-02 used 2, 12-03 used 4, next post uses 3"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -67,10 +67,10 @@
     "Drive 요약.md upload was auto-converted to a Google Doc by the connector (content intact)."
   ],
   "notes": [
-    "Post 4: Busan Songdo Beach (송도해수욕장) with Songdo Skywalk, Turtle Island and Songdo Yonggung Suspension Bridge, Seo-gu, Busan (KTO 126122). No new Seoul/Busan material in Drive 여행 글쓰기/축제/맛집/반려동물 여행 since the last run (Drive-wide created/modified search after 2026-12-01 run returned only unrelated office files), so the KTO fallback candidate was used. Cable car covered only by internal link (no overlap). Facts from KTO detailCommon2/detailIntro2, Busan Seo-gu tourism pages (skywalk/Turtle Island/Yonggung bridge/courses, updated 2026-01-30), Visit Busan, Busan City press release 2026-05-26 (2026 beach season 7/1–8/31), Encyclopedia of Korean Culture, 2020 Chosun/Busan Ilbo reports on the bridge opening. 5 KTO photos (3436161, 3436160, 3436164, 3436163, 3436162; © Busan Metropolitan City/Busan Tourism Organization), KOGL Type 3, attributed, byte-for-byte unmodified 940px originals, no blur/mosaic. 0 amazon.com / 0 tag=dctrade-20; 6 Travelpayouts 795736 links (Klook Busan city tour, Trip.com Songdo Beach hotels, Klook Korea eSIM, x2 each) + 1 Klook index card link, rel sponsored noopener.",
-    "Amazon/Travelpayouts links verified by regex on HTML only; never fetched. HTTP 200 checked only on own URLs (post + hero image on koreapicks.co.kr; post also 200 on intid85.github.io after a short Pages delay); homepage contains the new card.",
-    "seo_upgrade_helper.upgrade_html_file run on the new file: unchanged (SEO already present). validate OK; JSON-LD parses (BlogPosting/BreadcrumbList/FAQPage); sitemap parses; kpicks-tracker node --check OK; index All count 86→87; homepage has no Factory Map link.",
-    "Next travel KTO-fallback candidates: Busan Haedong Yonggungsa Temple, then Busan Dadaepo Beach, Seoul Naksan Park/Ihwa Mural Village, Seoul Gyeongui Line Forest Park — check no existing post first."
+    "Post 4: Busan Dadaepo Beach (다대포해수욕장), Saha-gu, Busan (KTO 126079), single attraction with Gouni Eco Trail, reed fields, Sunset Fountain (seasonal) and Morundae as on-site features. No new Seoul/Busan material in Drive 여행 글쓰기/축제/맛집/반려동물 여행 since the last run (Drive-wide created search after the 2026-12-02 run returned only 가계지출정리(12월 정산).xlsx), so the KTO fallback candidate was used. Haedong Yonggungsa was skipped for now because KTO has only 1 photo (Type 3). Facts from KTO detailCommon2/detailIntro2, Saha-gu Sunset Fountain 2026 notice (4/24–9/30, works from Oct 2026), Saha-gu newsletter 2026-06-25 (beach opening, Blue Flag, Green Key), Busan City press release 2026-05-26 (2026 season 7/1–8/31), Visit Busan, Busan City English newspaper. 5 KTO photos (3497115, 3497113, 3497110, 3497109, 3497108), KOGL Type 1, attributed, byte-for-byte unmodified 940px originals, no blur/mosaic. 0 amazon.com / 0 tag=dctrade-20; 6 Travelpayouts 795736 links (Klook Busan city tour, Trip.com Dadaepo Beach hotels, Klook Korea eSIM, x2 each) + 1 Klook index card link, rel sponsored noopener.",
+    "Amazon/Travelpayouts links verified by regex on HTML only; never fetched. HTTP 200 checked only on own URLs (post + hero image on koreapicks.co.kr after ~40 s Pages delay; post also 200 on intid85.github.io); homepage contains the new card.",
+    "seo_upgrade_helper.upgrade_html_file run on the new file: unchanged (SEO already present). validate OK; JSON-LD parses (BlogPosting/BreadcrumbList/FAQPage); sitemap parses; kpicks-tracker node --check OK; index All count 87→88; homepage has no Factory Map link.",
+    "Next travel KTO-fallback candidates: Seoul Naksan Park/Ihwa Mural Village, Seoul Gyeongui Line Forest Park, Busan Haedong Yonggungsa Temple (only 1 KTO photo — needs extra KOGL/Pexels/Pixabay photos) — check no existing post first."
   ],
   "indexing_blocker": "Search Console requires a browser; 1 URL still needs Request indexing (indexing=pending_browser)."
 }

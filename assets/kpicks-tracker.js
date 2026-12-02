@@ -447,7 +447,8 @@
     { slug: 'seoul-seonyudo-park-guide-han-river-eco-garden-yeongdeungpo', title: '🌿 서울 선유도공원 가이드: 녹색기둥의 정원·수생식물원·선유교 (Seonyudo Park)', url: '/posts/seoul-seonyudo-park-guide-han-river-eco-garden-yeongdeungpo.html' },
     { slug: 'busan-songdo-marine-cable-car-guide-glass-floor-sky-park-seo-gu', title: '🚡 부산 송도해상케이블카 가이드: 크리스탈 캐빈·요금·송도스카이파크 (Songdo Marine Cable Car)', url: '/posts/busan-songdo-marine-cable-car-guide-glass-floor-sky-park-seo-gu.html' },
     { slug: 'seoul-dream-forest-guide-observatory-wolyeongji-pond-gangbuk', title: '🌳 서울 북서울꿈의숲 가이드: 전망대·월영지·창녕위궁재사·가는 법 (Seoul Dream Forest)', url: '/posts/seoul-dream-forest-guide-observatory-wolyeongji-pond-gangbuk.html' },
-    { slug: 'busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu', title: '🏖️ 부산 송도해수욕장 가이드: 송도구름산책로·거북섬·용궁구름다리 (Songdo Beach)', url: '/posts/busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu.html' }
+    { slug: 'busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu', title: '🏖️ 부산 송도해수욕장 가이드: 송도구름산책로·거북섬·용궁구름다리 (Songdo Beach)', url: '/posts/busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu.html' },
+    { slug: 'busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu', title: '🌅 부산 다대포해수욕장 가이드: 낙조·고우니생태길·꿈의 낙조분수 (Dadaepo Beach)', url: '/posts/busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

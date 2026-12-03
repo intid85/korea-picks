@@ -448,7 +448,8 @@
     { slug: 'busan-songdo-marine-cable-car-guide-glass-floor-sky-park-seo-gu', title: '🚡 부산 송도해상케이블카 가이드: 크리스탈 캐빈·요금·송도스카이파크 (Songdo Marine Cable Car)', url: '/posts/busan-songdo-marine-cable-car-guide-glass-floor-sky-park-seo-gu.html' },
     { slug: 'seoul-dream-forest-guide-observatory-wolyeongji-pond-gangbuk', title: '🌳 서울 북서울꿈의숲 가이드: 전망대·월영지·창녕위궁재사·가는 법 (Seoul Dream Forest)', url: '/posts/seoul-dream-forest-guide-observatory-wolyeongji-pond-gangbuk.html' },
     { slug: 'busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu', title: '🏖️ 부산 송도해수욕장 가이드: 송도구름산책로·거북섬·용궁구름다리 (Songdo Beach)', url: '/posts/busan-songdo-beach-guide-skywalk-turtle-island-yonggung-bridge-seo-gu.html' },
-    { slug: 'busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu', title: '🌅 부산 다대포해수욕장 가이드: 낙조·고우니생태길·꿈의 낙조분수 (Dadaepo Beach)', url: '/posts/busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu.html' }
+    { slug: 'busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu', title: '🌅 부산 다대포해수욕장 가이드: 낙조·고우니생태길·꿈의 낙조분수 (Dadaepo Beach)', url: '/posts/busan-dadaepo-beach-guide-sunset-gouni-eco-trail-saha-gu.html' },
+    { slug: 'seoul-naksan-park-guide-city-wall-ihwa-mural-village-jongno', title: '🏯 서울 낙산공원 가이드: 한양도성 야경·이화벽화마을·케이팝 데몬 헌터스 촬영지 (Naksan Park)', url: '/posts/seoul-naksan-park-guide-city-wall-ihwa-mural-village-jongno.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-06 00:05 KST: Drive-wide search for files modified since last run (2026-12-05 00:20 KST) returned nothing; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (latest 2026-09-12); no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-07 00:05 KST: Drive-wide search for files modified since last run (2026-12-06 00:20 KST) returned nothing; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (latest 2026-09-12); no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-06 00:05 KST: Drive-wide search for files modified since last run (2026-12-05 00:20 KST) returned nothing; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (latest 2026-09-12); no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-07 00:05 KST: Drive-wide search for files modified since last run (2026-12-06 00:20 KST) returned nothing; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (latest 2026-09-12); no substitute"
     },
     {
       "n": 3,
@@ -23,27 +23,27 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-06 00:05 KST); all approved non-cosmetic items already reviewed; remaining items are duplicates or food/supplement/consumables not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-07 00:05 KST); all approved non-cosmetic items already reviewed; remaining items are duplicates or food/supplement/consumables not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
-      "category": "Travel (Busan)",
-      "title": "Busan Cheongsapo Guide: Daritdol Skywalk, Twin Lighthouses and the Sky Capsule from Haeundae",
-      "slug": "busan-cheongsapo-guide-daritdol-skywalk-red-lighthouse-haeundae",
-      "live_url": "https://koreapicks.co.kr/posts/busan-cheongsapo-guide-daritdol-skywalk-red-lighthouse-haeundae.html",
+      "category": "Travel (Seoul)",
+      "title": "Gyeongbokgung Palace Guide: Hours, Tickets, Free Entry in Hanbok and the Guard Ceremony (Seoul)",
+      "slug": "seoul-gyeongbokgung-palace-guide-hanbok-free-entry-guard-ceremony-jongno",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-gyeongbokgung-palace-guide-hanbok-free-entry-guard-ceremony-jongno.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1t9fk9emLN7t24FWIS0kz3HoKHwBHmI06",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1l8RJc8V9kII4JCWKNw-P0T8n0PTkLMzQ",
+      "drive_folder_url": "https://drive.google.com/drive/folders/15QOdA5-XOBz5jODExhPUPld-Z4tXiBgK",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/12mD9YVzzaL8oHM7-NJ210JTn4PwSetof",
       "drive_files": [
-        "https://drive.google.com/file/d/1Ha7jI6_vXY3J3Fcu3Ked1YH7fJIt7uJe/view",
-        "https://docs.google.com/document/d/1GfLkHo3V0w0wDHFp2aCsYWMRLifnvaYSy3Boij83KmI/edit"
+        "https://drive.google.com/file/d/1RRGx-eQry0ocsgeA8HKOZnsVy1MVNEGo/view",
+        "https://docs.google.com/document/d/1iMb2dM38VQ9gCnAy0zMQcpEuSmELs89JiPYbVwmIsGc/edit"
       ],
-      "comments_seeded": 4,
+      "comments_seeded": 3,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2BHaeundae\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DHaeundae%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DGyeongbokgung%2BHanbok\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DJongno%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
         "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
@@ -51,21 +51,20 @@
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "0979b9d",
-    "intid85_github_io_root": "e0961cf (cherry-pick onto root/main)"
+    "korea_picks_origin": "c7fd9d5",
+    "intid85_github_io_root": "efc83d1 (cherry-pick onto root/main)"
   },
   "comments": {
     "seeded_this_run": [
-      4
+      3
     ],
     "ratings": [
       5,
       4,
-      5,
-      4
+      5
     ],
-    "next_comment_count": 3,
-    "rotation": "4→3→2 repeating; 12-04 used 3, 12-05 used 2, 12-06 used 4, next post uses 3"
+    "next_comment_count": 2,
+    "rotation": "4→3→2 repeating; 12-05 used 2, 12-06 used 4, 12-07 used 3, next post uses 2"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -74,10 +73,10 @@
     "Memory (workstream) update not saved: no memory-write capability in this run."
   ],
   "notes": [
-    "Post 4: Busan Cheongsapo (청사포, KTO 129602) + Cheongsapo Daritdol Observatory (KTO 2607943), Haeundae-gu. Facts from KTO detailCommon2/detailIntro2 and Haeundae Blueline Park official English site (facility list, Sky Capsule hours); ticket prices deliberately omitted (link to bluelinepark.com). 6 KTO photos (3495930, 3495933, 3495938, 4130264, 4130263, 3495936), KOGL Type 1, unmodified 940px originals (KTO logo watermark only), no blur/mosaic. 0 Amazon links; 6 Travelpayouts 795736 links + 1 card link, rel sponsored noopener, never fetched.",
-    "Own-page validation passed (SEO elements, JSON-LD parse, TOC ids, images exist); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant; full main() not run because it rewrites all 3 sites with a fixed 2026-10-28 date). Live post + hero image 200 on koreapicks.co.kr, homepage card and sitemap include it; index All 90→91.",
-    "Drive: 여행 글쓰기 > 부산광역시 > 해운대구 > 청사포_2026-12-06 > 영문블로그.",
-    "Next travel candidates: Seoul Gyeongbokgung Palace (KTO 126508, 10 Type1 photos); Seoul Seokchon Lake (KTO 754052, 6 Type1 photos); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos). Check existing posts first."
+    "Post 4: Seoul Gyeongbokgung Palace (경복궁, KTO 126508), Jongno-gu. History/hours/closing day/parking/phone from KTO detailCommon2/detailIntro2 (updated 2026-11-03); fees (3,000 won foreign adults 19-64; free ≤18, ≥65, complete hanbok), guard ceremony 10:00/14:00 and English tours 11:00/13:30/15:30 from visitseoul.net / VisitKorea. Palace combination-pass price deliberately omitted (sources conflict). 6 KTO photos (4111223, 3554607, 4111222, 3487598, 3487599, 3487597), KOGL Type 1, unmodified 940px originals, no blur/mosaic. 0 Amazon links; 6 Travelpayouts 795736 links + 1 card link, rel sponsored noopener, never fetched.",
+    "Own-page validation passed (SEO elements, JSON-LD parse, TOC ids, images exist); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant; full main() not run because it rewrites all 3 sites with a fixed date). Live post + hero image 200 on koreapicks.co.kr, homepage card and sitemap include it; index All 91→92.",
+    "Drive: 여행 글쓰기 > 서울특별시 > 종로구 > 경복궁_2026-12-07 > 영문블로그.",
+    "Next travel candidates: Seoul Seokchon Lake (KTO 754052, 6 Type1 photos); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos); then another uncovered Seoul/Busan spot (e.g. Changdeokgung). Check existing posts first."
   ],
   "indexing_blocker": "Search Console requires a browser; 1 URL still needs Request indexing (indexing=pending_browser)."
 }

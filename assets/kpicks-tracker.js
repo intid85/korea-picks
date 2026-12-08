@@ -453,7 +453,8 @@
     { slug: 'seoul-gyeongui-line-forest-park-guide-yeontral-park-book-street-mapo', title: '🌳 서울 경의선숲길 가이드: 연트럴파크·경의선 책거리·공덕에서 홍대 산책 (Gyeongui Line Forest Park)', url: '/posts/seoul-gyeongui-line-forest-park-guide-yeontral-park-book-street-mapo.html' },
     { slug: 'busan-cheongsapo-guide-daritdol-skywalk-red-lighthouse-haeundae', title: '🌊 부산 청사포 가이드: 다릿돌전망대·빨간/하얀 등대·해운대 스카이캡슐 (Cheongsapo)', url: '/posts/busan-cheongsapo-guide-daritdol-skywalk-red-lighthouse-haeundae.html' },
     { slug: 'seoul-gyeongbokgung-palace-guide-hanbok-free-entry-guard-ceremony-jongno', title: '🏯 서울 경복궁 가이드: 관람시간·입장료·한복 무료입장·수문장 교대식 (Gyeongbokgung)', url: '/posts/seoul-gyeongbokgung-palace-guide-hanbok-free-entry-guard-ceremony-jongno.html' },
-    { slug: 'seoul-seokchon-lake-guide-lotte-world-tower-night-walk-songpa', title: '🌸 서울 석촌호수 가이드: 동호·서호 산책·롯데월드타워 야경·벚꽃 (Seokchon Lake)', url: '/posts/seoul-seokchon-lake-guide-lotte-world-tower-night-walk-songpa.html' }
+    { slug: 'seoul-seokchon-lake-guide-lotte-world-tower-night-walk-songpa', title: '🌸 서울 석촌호수 가이드: 동호·서호 산책·롯데월드타워 야경·벚꽃 (Seokchon Lake)', url: '/posts/seoul-seokchon-lake-guide-lotte-world-tower-night-walk-songpa.html' },
+    { slug: 'seoul-changdeokgung-palace-guide-secret-garden-huwon-tour-jongno', title: '🏯 서울 창덕궁 가이드: 후원(비원) 예약·관람시간·입장료 (Changdeokgung Palace)', url: '/posts/seoul-changdeokgung-palace-guide-secret-garden-huwon-tour-jongno.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

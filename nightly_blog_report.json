@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-08 00:10 KST: Drive-wide search for files created/modified since last run (2026-12-07 00:10 KST) returned only last run's own 경복궁 영문블로그 files and unrelated office files (레보록스 미수금 xls, PLENUM CHAMBER dwg/bak, plot.log); 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders; no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-09 00:05 KST: Drive-wide search for files modified since last run (2026-12-08 00:10 KST) returned only last run's own 석촌호수 영문블로그 files/folders; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders; no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-08 00:10 KST: Drive-wide search for files created/modified since last run (2026-12-07 00:10 KST) returned only last run's own 경복궁 영문블로그 files and unrelated office files (레보록스 미수금 xls, PLENUM CHAMBER dwg/bak, plot.log); 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders; no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-09 00:05 KST: Drive-wide search for files modified since last run (2026-12-08 00:10 KST) returned only last run's own 석촌호수 영문블로그 files/folders; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders; no substitute"
     },
     {
       "n": 3,
@@ -23,27 +23,27 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-08 00:10 KST); all approved non-cosmetic items already reviewed; remaining items are duplicates or food/supplement/consumables not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-09 00:05 KST); all approved non-cosmetic items already reviewed; remaining items are duplicates or food/supplement/consumables not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "Travel (Seoul)",
-      "title": "Seokchon Lake Guide: Lake Loop Walk, Lotte World Tower Views and Cherry Blossoms (Jamsil, Seoul)",
-      "slug": "seoul-seokchon-lake-guide-lotte-world-tower-night-walk-songpa",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-seokchon-lake-guide-lotte-world-tower-night-walk-songpa.html",
+      "title": "Changdeokgung Palace Guide: Secret Garden Tour Booking, Hours and Tickets (Jongno, Seoul)",
+      "slug": "seoul-changdeokgung-palace-guide-secret-garden-huwon-tour-jongno",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-changdeokgung-palace-guide-secret-garden-huwon-tour-jongno.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1t-AQyGd8DkD7aJCEDo0TOjR4291XiMMu",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1Bp2R2rB0fiX-yTOYpUso1cqchymO2Rd9",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1UYN9-OrdL2JuFN1IId3ylHPuSTUWkufv",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1mWGgl551idcOAlwMxQvadV3tHa4d0eR8",
       "drive_files": [
-        "https://drive.google.com/file/d/1rJc4sA3M11_cprWRde3L7xgWPjm3P3BL/view",
-        "https://docs.google.com/document/d/1y2ktUhIIaO0T98mdwhoF6So3yWFQ7CmOX63kkJuAZK0/edit"
+        "https://drive.google.com/file/d/1AlG5Tg2LRM629KXRM5E7Mrmh9fIq6Hti/view",
+        "https://docs.google.com/document/d/1Ky9-CQLtPj9S_ySR-OnM72ZhvFrpEcaUC1GZ_Eog2CU/edit"
       ],
-      "comments_seeded": 2,
+      "comments_seeded": 4,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DLotte%2BWorld\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DJamsil%2BSongpa%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DChangdeokgung\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DInsadong%2BJongno%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
         "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
@@ -51,19 +51,21 @@
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "3a1160d",
-    "intid85_github_io_root": "43ecc0d (cherry-pick onto root/main)"
+    "korea_picks_origin": "e1ff6d9",
+    "intid85_github_io_root": "9d2bf1e (cherry-pick onto root/main)"
   },
   "comments": {
     "seeded_this_run": [
-      2
+      4
     ],
     "ratings": [
       5,
+      4,
+      5,
       4
     ],
-    "next_comment_count": 4,
-    "rotation": "4→3→2 repeating; 12-06 used 4, 12-07 used 3, 12-08 used 2, next post uses 4"
+    "next_comment_count": 3,
+    "rotation": "4→3→2 repeating; 12-07 used 3, 12-08 used 2, 12-09 used 4, next post uses 3"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -72,10 +74,10 @@
     "Memory (workstream) update not saved: no memory-write capability in this run."
   ],
   "notes": [
-    "Post 4: Seoul Seokchon Lake (석촌호수/송파나루공원, KTO 754052), Songpa-gu. History/hours/contact from KTO detailCommon2/detailIntro2 (updated 2026-11-11); loop 2.5 km, facilities, wheelchair/stroller loan, pet rule, addresses from Songpa-gu culture page; 24h/free/walking time/Hosugyo Gallery from visitseoul.net (edited 2026-10-24/11-09); 2.6 km and 200,000 m² from Seoul Metropolitan Government English site. Cherry-blossom festival dates deliberately not given (announced yearly). 6 KTO photos (3500872, 3500871, 3500873, 3500874, 3500875, 3500876), KOGL Type 1, unmodified 940x626 originals, no blur/mosaic. 0 Amazon links; 6 Travelpayouts 795736 links + 1 card link, rel sponsored noopener, never fetched.",
-    "Own-page validation passed (SEO elements, JSON-LD parse, TOC ids, images exist); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant; full main() not run because it rewrites all 3 sites with a fixed date). Live post + hero image 200 on koreapicks.co.kr (after ~1 min), intid85.github.io copy 200, homepage includes it; index All 92→93, sitemap + kpicks-tracker updated. Generator: /workspace/nightly1208.",
-    "Drive: 여행 글쓰기 > 서울특별시 > 송파구 > 석촌호수_2026-12-08 > 영문블로그.",
-    "Next travel candidates: Seoul Changdeokgung Palace (check KTO photos); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos); then another uncovered Seoul/Busan spot. Check existing posts first."
+    "Post 4: Seoul Changdeokgung Palace & Huwon (창덕궁과 후원, KTO 127642, UNESCO), Jongno-gu. History/Secret Garden/hours/closing day/parking/contact from KTO detailCommon2/detailIntro2 (updated 2026-12-04); palace-hall guided tours, Huwon booking rules (100/slot, 50 online + 50 on-site from 09:00), free ages from Royal Palaces and Tombs Center FAQ; fees (3,000 / Huwon 5,000·2,500), English Huwon tour times (Dec–Feb 10:30/11:30/14:30, Mar–Nov +15:30), Anguk Exit 3 ~389 m, facilities from visitseoul.net (edited 2026-09-11 / 2026-10-17); booking window 10:00 six days ahead from ticket.uforus.co.kr. 6 KTO photos (3511908, 3099409, 3099405, 3099414, 4061955, 4061958), KOGL Type 1, unmodified originals (940x626 / 940x705), no blur/mosaic. 0 Amazon links; 6 Travelpayouts 795736 links + 1 card link, rel sponsored noopener, never fetched.",
+    "Own-page validation passed (SEO elements, JSON-LD parse, 14 h2 ids / TOC, 6 images exist, hero fetchpriority=high, rest lazy); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant; full main() not run because it rewrites all 3 sites with a fixed date). Live post + hero image 200 on koreapicks.co.kr (after ~1 min), intid85.github.io copy 200, homepage includes it; index All 93→94, sitemap + kpicks-tracker updated. Generator: /workspace/nightly1209.",
+    "Drive: 여행 글쓰기 > 서울특별시 > 종로구 > 창덕궁_2026-12-09 > 영문블로그.",
+    "Next travel candidates: Seoul Changgyeonggung Palace (adjacent, check KTO Type1 photos); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos); then another uncovered Seoul/Busan spot. Check existing posts first."
   ],
   "indexing_blocker": "Search Console requires a browser; 1 URL still needs Request indexing (indexing=pending_browser)."
 }

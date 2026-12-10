@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-10 00:08 KST: Drive-wide search for files modified since last run (2026-12-09 00:05 KST) returned only last night's own 창덕궁 영문블로그 files/folders; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (newest 2026-12-03); no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-11 00:05 KST: Drive-wide search for files created or modified since last run (2026-12-10 00:20 KST) returned 0 files; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (newest 2026-12-03); no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-10 00:08 KST: Drive-wide search for files modified since last run (2026-12-09 00:05 KST) returned only last night's own 창덕궁 영문블로그 files/folders; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (newest 2026-12-03); no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-11 00:05 KST: Drive-wide search for files created or modified since last run (2026-12-10 00:20 KST) returned 0 files; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (newest 2026-12-03); no substitute"
     },
     {
       "n": 3,
@@ -23,60 +23,58 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-10 00:08 KST); all approved non-cosmetic items already reviewed (e.g. Dreame X60, Bose QC Ultra, Braun shavers, Samsung/LG TVs & appliances, Barner, NeckPeel, Airneb); remaining items in 2026-10-27 are duplicates (beige refrigerator, extra Hanwoo set) or food/supplement/consumables (한우 gift sets, 소이조이, 딤섬, 닥터PS, 불스원샷 연료첨가제) not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-11 00:05 KST); all approved non-cosmetic items already reviewed (Dreame X60, Bose QC Ultra, Braun shavers, Samsung/LG TVs & appliances, Odyssey G5, Huplus Kimpro, Barner, NeckPeel, Airneb, etc.); remaining items in 2026-10-27 are duplicates (beige refrigerator, extra Hanwoo set) or food/supplement/consumables (한우 gift sets, 소이조이, 딤섬, 닥터PS, 불스원샷 연료첨가제) not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "Travel (Seoul)",
-      "title": "Changgyeonggung Palace Guide: Night Opening until 21:00, Myeongjeongjeon and the 1909 Glasshouse (Jongno, Seoul)",
-      "slug": "seoul-changgyeonggung-palace-guide-myeongjeongjeon-chundangji-night-visit-jongno",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-changgyeonggung-palace-guide-myeongjeongjeon-chundangji-night-visit-jongno.html",
+      "title": "Jongmyo Shrine Guide: UNESCO Royal Ancestral Shrine, Guided Tour Times and Tickets (Jongno, Seoul)",
+      "slug": "seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1NTWK7xV_M3wCjxXl-cE6hy_YECdk_Q4o",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1hSTe3KqdAnIBPqPrd6oDQhlTehh8EarH",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1fNLZHaMhpfzSDDHnci8Zjs-s5CDCl8EN",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1nWai6wmM4v5oWfLKuq85EAbMvd2dxb51",
       "drive_files": [
-        "https://drive.google.com/file/d/1zC3ZnezBufH1CHCHg01TUBU_aFpn3y6m/view",
-        "https://docs.google.com/document/d/1XN96jzhXsSaS1oWk29DJyQT4qlRaawHCxMV_LwVn3Ik/edit"
+        "https://drive.google.com/file/d/1VmswxoLKaYZJ3wGG5_f19JYe03HNxVuZ/view",
+        "https://docs.google.com/document/d/1XqW12409lFJt3bQ-w1zfNcYsMzQBT87XTsAFgQPOh5o/edit"
       ],
-      "comments_seeded": 3,
+      "comments_seeded": 2,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DChanggyeonggung\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DJongmyo\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
         "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DHyehwa%2BJongno%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DJongno%2B3-ga%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
     }
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "9a18150",
-    "intid85_github_io_root": "e733dd0 (nightly changes applied onto root/main; root-only differences kept: no CNAME, intid85.github.io/factorymap sitemap entry, no k-pantry sitemap entries, no haninweb Sister Portal footer line)"
+    "korea_picks_origin": "a52a157",
+    "intid85_github_io_root": "618c56a (nightly changes applied onto root/main; root-only differences kept: no CNAME, intid85.github.io/factorymap sitemap entry, no k-pantry sitemap entries, no haninweb Sister Portal footer line)"
   },
   "comments": {
     "seeded_this_run": [
-      3
+      2
     ],
     "ratings": [
       5,
-      4,
-      5
+      4
     ],
-    "next_comment_count": 2,
-    "rotation": "4→3→2 repeating; 12-08 used 2, 12-09 used 4, 12-10 used 3, next post uses 2"
+    "next_comment_count": 4,
+    "rotation": "4→3→2 repeating; 12-09 used 4, 12-10 used 3, 12-11 used 2, next post uses 4"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
     "Post 3 skipped: 소재 없음 (no remaining non-cosmetic product). New Drive material, or 한성's approval to use the food/supplement/consumable items, is needed to resume post 3.",
-    "Search Console indexing request not done (needs browser).",
-    "Memory (workstream) update not saved: no memory-write capability in this run."
+    "Search Console indexing request not done (needs browser)."
   ],
   "notes": [
-    "Post 4: Seoul Changgyeonggung Palace (창경궁, KTO 126511; 명정전 2606158), Jongno-gu. History/hours (09:00–21:00, last entry 20:00)/closing day Monday/parking from KTO detailCommon2/detailIntro2 (updated 2026-11-26); night-opening area and switch times, Daeonsil glasshouse inside closure (Dec–Feb from 18:00), fees (1,000 won; groups 800), free admission incl. every Wednesday Culture Day, English guided tours (Tue–Sun 11:00/15:00, next to Okcheon-gyo) from Royal Palaces and Tombs Center (royal.khs.go.kr); Hyehwa Station Exit 4 779 m, stroller rental from visitseoul.net. 6 KTO photos (4129310, 3536799, 3536791, 4129317, 4111236, 3536793), KOGL Type 1, unmodified originals (940x626/627/705), no blur/mosaic. 0 Amazon links; 6 Travelpayouts 795736 links (3 distinct, each twice) + 1 homepage card link, rel sponsored noopener, never fetched.",
-    "Own-page validation passed (SEO elements, JSON-LD parse, 14 h2 ids / TOC, 6 images exist, hero fetchpriority=high, rest lazy); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant; full main() not run). Live post + hero image 200 on koreapicks.co.kr (after ~1 min), intid85.github.io copy + image 200, both homepages list it; index All 94→95, sitemap + kpicks-tracker updated. Generator: /workspace/nightly1210.",
-    "Drive: 여행 글쓰기 > 서울특별시 > 종로구 > 창경궁_2026-12-10 > 영문블로그 (new folders).",
-    "Next travel candidates: Seoul Jongmyo Shrine (종묘, Jongno-gu, no post yet); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos); other uncovered Seoul spots (e.g. Namsangol Hanok Village, Unhyeongung, Seochon — check KTO Type1 photo counts and existing posts first)."
+    "Post 4: Seoul Jongmyo Shrine (종묘 [유네스코 세계유산], KTO 126510), Jongno-gu 157 Jong-ro. History, hours (Nov–Jan 09:00–17:30, last entry 16:30), Tuesday closure, admission 1,000 won, parking 400 won/5 min from KTO detailCommon2/detailIntro2/detailInfo2 (updated 2026-06-29); weekday guided-tour-only rule, general admission on weekends/national holidays/Culture Day (last Wednesday), English tours 10:00/12:00/14:00/16:00, Saturday/holiday Korean-only tours, North Gate, facilities, 1995 UNESCO, Jeongjeon 49 tablets/Yeongnyeongjeon 16 chambers from Royal Palaces and Tombs Center English brochure (royal.khs.go.kr); Jeongjeon ~101 m longest wooden building, National Treasure 1985 from Korea Heritage Service heritage portal. 5 KTO photos (4063057, 4063060, 4063076, 4063077, 4063067), KOGL Type 1, unmodified originals (940x587/588/705, one 470x627), no blur/mosaic; KTO watermark in corner as in source (same as prior nights). 0 Amazon links; 6 Travelpayouts 795736 links (3 distinct, each twice) + 1 homepage card link, rel sponsored noopener, never fetched.",
+    "Own-page validation passed (SEO elements, JSON-LD parse, h2 ids / TOC, 5 images exist, hero fetchpriority=high, rest lazy); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant). Live post + hero image 200 on koreapicks.co.kr (after ~1 min), live HTML identical to local, intid85.github.io copy + image 200, both homepages list it; index All 95→96, sitemap + kpicks-tracker updated. Generator: /workspace/nightly1211.",
+    "Drive: 여행 글쓰기 > 서울특별시 > 종로구 > 종묘_2026-12-11 > 영문블로그 (new folders).",
+    "Next travel candidates: Seoul Namsangol Hanok Village, Unhyeongung, Seochon (check KTO Type1 photo counts and existing posts first); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos)."
   ],
   "indexing_blocker": "Search Console requires a browser; 1 URL still needs Request indexing (indexing=pending_browser)."
 }

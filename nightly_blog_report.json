@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-11 00:05 KST: Drive-wide search for files created or modified since last run (2026-12-10 00:20 KST) returned 0 files; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (newest 2026-12-03); no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-12 00:06 KST: latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-11 00:00 KST returned only last night's Jongmyo English-blog files (종묘_2026-12-11, 영문블로그, Jongmyo HTML, Korean summary doc) and an unrelated xls (레보록스 미수금 내역(20261211))) and /workspace/shorts/clips has no new date folders (folder mtimes 2026-12-03); cosmetic #19 센텔리안24 마데카크림 타임리버스 제로 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-11 00:05 KST: Drive-wide search for files created or modified since last run (2026-12-10 00:20 KST) returned 0 files; 쇼핑커넥트 still has date folders 2026-09-10…2026-10-27 only) and /workspace/shorts/clips has no new date folders (newest 2026-12-03); no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): no material — no unused single K-beauty COSMETIC in Drive '네이버 쇼핑커넥트' (re-checked 2026-12-12 00:06 KST: latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-11 00:00 KST returned only last night's Jongmyo English-blog files (종묘_2026-12-11, 영문블로그, Jongmyo HTML, Korean summary doc) and an unrelated xls (레보록스 미수금 내역(20261211))) and /workspace/shorts/clips has no new date folders (folder mtimes 2026-12-03); no substitute"
     },
     {
       "n": 3,
@@ -23,47 +23,49 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' has no new folders/files since 2026-10-27 (re-checked 2026-12-11 00:05 KST); all approved non-cosmetic items already reviewed (Dreame X60, Bose QC Ultra, Braun shavers, Samsung/LG TVs & appliances, Odyssey G5, Huplus Kimpro, Barner, NeckPeel, Airneb, etc.); remaining items in 2026-10-27 are duplicates (beige refrigerator, extra Hanwoo set) or food/supplement/consumables (한우 gift sets, 소이조이, 딤섬, 닥터PS, 불스원샷 연료첨가제) not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: Drive '네이버 쇼핑커넥트' (re-checked 2026-12-12 00:06 KST: latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-11 00:00 KST returned only last night's Jongmyo English-blog files (종묘_2026-12-11, 영문블로그, Jongmyo HTML, Korean summary doc) and an unrelated xls (레보록스 미수금 내역(20261211))) and /workspace/shorts/clips has no new date folders (folder mtimes 2026-12-03); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "Travel (Seoul)",
-      "title": "Jongmyo Shrine Guide: UNESCO Royal Ancestral Shrine, Guided Tour Times and Tickets (Jongno, Seoul)",
-      "slug": "seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno.html",
+      "title": "Namsangol Hanok Village Guide: Five Hanok, Free Entry, Hours and the Seoul Time Capsule (Jung-gu, Seoul)",
+      "slug": "seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1fNLZHaMhpfzSDDHnci8Zjs-s5CDCl8EN",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1nWai6wmM4v5oWfLKuq85EAbMvd2dxb51",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1z0Qj1JSDwHkXKk1Dz41zZNpe7Bg-FjAE",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1QXLfKsw0uwrts_C4X5sQb64JFOHDYA_L",
       "drive_files": [
-        "https://drive.google.com/file/d/1VmswxoLKaYZJ3wGG5_f19JYe03HNxVuZ/view",
-        "https://docs.google.com/document/d/1XqW12409lFJt3bQ-w1zfNcYsMzQBT87XTsAFgQPOh5o/edit"
+        "https://drive.google.com/file/d/1vzGe7fPOjDG83YgwjHPk1uiwyEEaVKXz/view",
+        "https://docs.google.com/document/d/1AAAvymBBqxumL3LPOgRFcn8y_MKK0S7G3IIJXWzHy8Y/edit"
       ],
-      "comments_seeded": 2,
+      "comments_seeded": 4,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DJongmyo\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DJongno%2B3-ga%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DNamsangol\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DChungmuro%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
     }
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "a52a157",
-    "intid85_github_io_root": "618c56a (nightly changes applied onto root/main; root-only differences kept: no CNAME, intid85.github.io/factorymap sitemap entry, no k-pantry sitemap entries, no haninweb Sister Portal footer line)"
+    "korea_picks_origin": "b874dfd",
+    "intid85_github_io_root": "443132f (nightly changes applied onto root/main via worktree; root-only differences kept: no CNAME, intid85.github.io/factorymap sitemap entry, no k-pantry sitemap entries, no haninweb Sister Portal footer line)"
   },
   "comments": {
     "seeded_this_run": [
-      2
+      4
     ],
     "ratings": [
       5,
+      4,
+      5,
       4
     ],
-    "next_comment_count": 4,
-    "rotation": "4→3→2 repeating; 12-09 used 4, 12-10 used 3, 12-11 used 2, next post uses 4"
+    "next_comment_count": 3,
+    "rotation": "4→3→2 repeating; 12-09 used 4, 12-10 used 3, 12-11 used 2, 12-12 used 4, next post uses 3"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -71,10 +73,12 @@
     "Search Console indexing request not done (needs browser)."
   ],
   "notes": [
-    "Post 4: Seoul Jongmyo Shrine (종묘 [유네스코 세계유산], KTO 126510), Jongno-gu 157 Jong-ro. History, hours (Nov–Jan 09:00–17:30, last entry 16:30), Tuesday closure, admission 1,000 won, parking 400 won/5 min from KTO detailCommon2/detailIntro2/detailInfo2 (updated 2026-06-29); weekday guided-tour-only rule, general admission on weekends/national holidays/Culture Day (last Wednesday), English tours 10:00/12:00/14:00/16:00, Saturday/holiday Korean-only tours, North Gate, facilities, 1995 UNESCO, Jeongjeon 49 tablets/Yeongnyeongjeon 16 chambers from Royal Palaces and Tombs Center English brochure (royal.khs.go.kr); Jeongjeon ~101 m longest wooden building, National Treasure 1985 from Korea Heritage Service heritage portal. 5 KTO photos (4063057, 4063060, 4063076, 4063077, 4063067), KOGL Type 1, unmodified originals (940x587/588/705, one 470x627), no blur/mosaic; KTO watermark in corner as in source (same as prior nights). 0 Amazon links; 6 Travelpayouts 795736 links (3 distinct, each twice) + 1 homepage card link, rel sponsored noopener, never fetched.",
-    "Own-page validation passed (SEO elements, JSON-LD parse, h2 ids / TOC, 5 images exist, hero fetchpriority=high, rest lazy); seo_upgrade_helper.upgrade_html_file on the new post made no changes (already compliant). Live post + hero image 200 on koreapicks.co.kr (after ~1 min), live HTML identical to local, intid85.github.io copy + image 200, both homepages list it; index All 95→96, sitemap + kpicks-tracker updated. Generator: /workspace/nightly1211.",
-    "Drive: 여행 글쓰기 > 서울특별시 > 종로구 > 종묘_2026-12-11 > 영문블로그 (new folders).",
-    "Next travel candidates: Seoul Namsangol Hanok Village, Unhyeongung, Seochon (check KTO Type1 photo counts and existing posts first); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos)."
+    "Post 4: Seoul Namsangol Hanok Village (남산골한옥마을, KTO 126747), Jung-gu, 28 Toegye-ro 34-gil. Preferred candidate used: its 4 KTO detail images (4126545, 4126544, 4126543, 4126541) plus the KTO firstimage (4126546, main gate with N Seoul Tower, not in the detail list) are 5 distinct, sharp real photos, all KOGL Type 1, unmodified originals 940x627, no blur/mosaic; KTO watermark in corner as in source. No existing dedicated Namsangol post.",
+    "Facts: opened 1998-04-18, Pil-dong at the northern foot of Namsan, 7,934 m² site (official site; KTO overview text says 79,934 m², likely a typo, so official figure used), five houses moved/rebuilt from across Seoul with Seoul folk heritage designations (No. 20, 8, 18, 24), Cheonghakji/Cheonugak, garden pavilions, Seoul Millennium Time Capsule (buried 1994-11-29, 15 m underground, to open 2394-11-29), free admission, Monday closure, Chungmuro Station (Lines 3, 4) Exit 4 ~307 m, free guided tours (Tue–Fri English 14:00/15:30; Sat/Sun Korean+English 10:30/12:00). Hours: houses Apr–Oct 09:00–21:00; winter regular 09:00–20:00, but official notice 2026-12-02 extends winter night opening to 21:00 until 2026-12-31; garden 24 h. Sources: KTO TourAPI (updated 2026-11-11), hanokmaeul.co.kr (introduction, garden, guide, notice), Seoul city culture portal, Visit Seoul.",
+    "0 Amazon links in post and homepage card; 6 Travelpayouts 795736 links (3 distinct: Klook Namsangol, Trip.com Chungmuro hotels, Klook Korea eSIM, each twice) + 1 homepage card link, rel sponsored noopener, never fetched. Live post identical to local on koreapicks.co.kr and intid85.github.io; all 5 images 200; both homepages list it; index All 96→97, sitemap + kpicks-tracker updated.",
+    "Own-page validation passed (SEO elements, JSON-LD parse, h2 ids / TOC, 5 images exist, hero fetchpriority=high, rest lazy); seo_upgrade_helper.upgrade_html_file on the new post only made no changes (already compliant). Note: running seo_upgrade_helper.py as a script (with --help) executes its whole-site main; it modified duckcheon-korea-site/blog/index.html (duplicate lazy attrs) and 23 kspot-map blog files locally — all reverted with git checkout; nothing committed or pushed from those repos. Generator: /workspace/nightly1212.",
+    "Drive: 여행 글쓰기 > 서울특별시 > 중구 > 남산골한옥마을_2026-12-12 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
+    "Next travel candidates: Seoul Unhyeongung (서울 운현궁, KTO 127454, 9 KOGL Type1 images; mentioned in the independence-declaration post but no dedicated guide), Seoul Seochon village (서촌마을, KTO 2037020, 8 KOGL Type1; mentioned in Gyeongbokgung post but no dedicated guide); Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos)."
   ],
   "indexing_blocker": "Search Console requires a browser; 1 URL still needs Request indexing (indexing=pending_browser)."
 }

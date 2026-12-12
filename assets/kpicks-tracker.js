@@ -457,7 +457,8 @@
     { slug: 'seoul-changdeokgung-palace-guide-secret-garden-huwon-tour-jongno', title: '🏯 서울 창덕궁 가이드: 후원(비원) 예약·관람시간·입장료 (Changdeokgung Palace)', url: '/posts/seoul-changdeokgung-palace-guide-secret-garden-huwon-tour-jongno.html' },
     { slug: 'seoul-changgyeonggung-palace-guide-myeongjeongjeon-chundangji-night-visit-jongno', title: '🏯 서울 창경궁 가이드: 야간개장·명정전·춘당지·대온실 (Changgyeonggung Palace)', url: '/posts/seoul-changgyeonggung-palace-guide-myeongjeongjeon-chundangji-night-visit-jongno.html' },
     { slug: 'seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno', title: '⛩️ 서울 종묘 가이드: 유네스코 세계유산·해설 관람·관람시간·입장료 (Jongmyo Shrine)', url: '/posts/seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno.html' },
-    { slug: 'seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu', title: '🏮 서울 남산골한옥마을 가이드: 전통가옥 5채·무료입장·관람시간·서울천년타임캡슐 (Namsangol Hanok Village)', url: '/posts/seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu.html' }
+    { slug: 'seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu', title: '🏮 서울 남산골한옥마을 가이드: 전통가옥 5채·무료입장·관람시간·서울천년타임캡슐 (Namsangol Hanok Village)', url: '/posts/seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu.html' },
+    { slug: 'seoul-unhyeongung-guide-gojong-birthplace-daewongun-free-entry-jongno', title: '🏯 서울 운현궁 가이드: 고종 잠저·흥선대원군 노안당·노락당·이로당·무료입장·관람시간 (Unhyeongung)', url: '/posts/seoul-unhyeongung-guide-gojong-birthplace-daewongun-free-entry-jongno.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

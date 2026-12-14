@@ -459,7 +459,8 @@
     { slug: 'seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno', title: '⛩️ 서울 종묘 가이드: 유네스코 세계유산·해설 관람·관람시간·입장료 (Jongmyo Shrine)', url: '/posts/seoul-jongmyo-shrine-guide-jeongjeon-yeongnyeongjeon-guided-tour-jongno.html' },
     { slug: 'seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu', title: '🏮 서울 남산골한옥마을 가이드: 전통가옥 5채·무료입장·관람시간·서울천년타임캡슐 (Namsangol Hanok Village)', url: '/posts/seoul-namsangol-hanok-village-guide-five-hanok-time-capsule-jung-gu.html' },
     { slug: 'seoul-unhyeongung-guide-gojong-birthplace-daewongun-free-entry-jongno', title: '🏯 서울 운현궁 가이드: 고종 잠저·흥선대원군 노안당·노락당·이로당·무료입장·관람시간 (Unhyeongung)', url: '/posts/seoul-unhyeongung-guide-gojong-birthplace-daewongun-free-entry-jongno.html' },
-    { slug: 'seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west', title: '🏘️ 서울 서촌마을 가이드: 한옥 골목·통인시장 엽전도시락·수성동계곡·경복궁 서쪽 산책 코스 (Seochon)', url: '/posts/seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west.html' }
+    { slug: 'seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west', title: '🏘️ 서울 서촌마을 가이드: 한옥 골목·통인시장 엽전도시락·수성동계곡·경복궁 서쪽 산책 코스 (Seochon)', url: '/posts/seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west.html' },
+    { slug: 'busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu', title: '🗼 부산 용두산공원·부산타워 가이드: 무료 공원·전망대 요금·야경·남포동 산책 코스 (Yongdusan Park)', url: '/posts/busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-14 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-13 00:00 KST returned only last night's Unhyeongung English-blog files (운현궁_2026-12-13, 영문블로그, Unhyeongung HTML, Korean summary doc); /workspace/shorts/clips has no new date folders or files (newest product folders 2026-09/10; all mtimes 2026-12-13 05:40 from a box restore, nothing newer)); cosmetic #19 센텔리안24 마데카크림 타임리버스 제로 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-15 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-14 00:00 KST returned only last night's Seochon English-blog files (서촌마을_2026-12-14, 영문블로그, Seochon HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10)); cosmetic #19 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): re-checked 2026-12-14 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-13 00:00 KST returned only last night's Unhyeongung English-blog files (운현궁_2026-12-13, 영문블로그, Unhyeongung HTML, Korean summary doc); /workspace/shorts/clips has no new date folders or files (newest product folders 2026-09/10; all mtimes 2026-12-13 05:40 from a box restore, nothing newer); no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): re-checked 2026-12-15 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-14 00:00 KST returned only last night's Seochon English-blog files (서촌마을_2026-12-14, 영문블로그, Seochon HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); no substitute"
     },
     {
       "n": 3,
@@ -23,47 +23,49 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: re-checked 2026-12-14 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-13 00:00 KST returned only last night's Unhyeongung English-blog files (운현궁_2026-12-13, 영문블로그, Unhyeongung HTML, Korean summary doc); /workspace/shorts/clips has no new date folders or files (newest product folders 2026-09/10; all mtimes 2026-12-13 05:40 from a box restore, nothing newer); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: re-checked 2026-12-15 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-14 00:00 KST returned only last night's Seochon English-blog files (서촌마을_2026-12-14, 영문블로그, Seochon HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
-      "category": "Travel (Seoul)",
-      "title": "Seochon Village Guide: Hanok Alleys, Tongin Market Coin Lunchbox and a Walking Route West of Gyeongbokgung (Seoul)",
-      "slug": "seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west.html",
+      "category": "Travel (Busan)",
+      "title": "Yongdusan Park and Busan Tower Guide: Free Hilltop Park, Observatory Tickets, Night Views and a Nampo-dong Walk (Busan)",
+      "slug": "busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu",
+      "live_url": "https://koreapicks.co.kr/posts/busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1eJSMVrdUOsiSsmxb5HTXtZGLmeNWkRN6",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1C3yDpjlhPyVwq2p7GnYbpW1xe9iVz7CE",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1qDoQv7DH3bDJBNIB4Eh8DrAO3f2rfhok",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1EHSCQ0D4bMXFfz4JSB8tybqrep_Ymm8u",
       "drive_files": [
-        "https://drive.google.com/file/d/1npT1bE_gyrqEJGfm1B-bSldX_z9JasKw/view",
-        "https://docs.google.com/document/d/190xLXOgcF8CkqmiwLmHPHd8N12WApWg2AWd_ckMfOCs/edit"
+        "https://drive.google.com/file/d/1TJiMjXcsldR23hhE1n-dyq2teKyWfeJQ/view",
+        "https://docs.google.com/document/d/1NJEeB4ob6IfKJCbX7C4Lv7t358QoV2CeBUH5V_Y23bk/edit"
       ],
-      "comments_seeded": 2,
+      "comments_seeded": 4,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DSeochon\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DGyeongbokgung%2BSeoul\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">"
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2BTower\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DNampo-dong%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
     }
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "c2de012",
-    "intid85_github_io_root": "607f08a (nightly commit cherry-picked onto root/main via worktree /workspace/nightly1210/rootwt; root-only differences kept)"
+    "korea_picks_origin": "c05b63f",
+    "intid85_github_io_root": "c4d5ad0 (nightly commit cherry-picked onto root/main via worktree /workspace/nightly1210/rootwt)"
   },
   "comments": {
     "seeded_this_run": [
-      2
+      4
     ],
     "ratings": [
       5,
+      4,
+      5,
       4
     ],
-    "next_comment_count": 4,
-    "rotation": "4→3→2 repeating; 12-11 used 2, 12-12 used 4, 12-13 used 3, 12-14 used 2, next post uses 4"
+    "next_comment_count": 3,
+    "rotation": "4→3→2 repeating; 12-12 used 4, 12-13 used 3, 12-14 used 2, 12-15 used 4, next post uses 3"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -71,12 +73,14 @@
     "Search Console indexing request not done (needs browser)."
   ],
   "notes": [
-    "Post 4: Seoul Seochon village (서촌마을, KTO 2037020), 45 Pirundae-ro, Jongno-gu. Planned candidate used; no existing dedicated post (only mentioned in the Gyeongbokgung post). 5 of 9 KTO KOGL Type 1 photos (3497497 firstimage, 3497479, 3497477, 3497499, 3497501), unmodified 940x626 originals, no blur/mosaic; KTO watermark in corner as in source.",
-    "Facts: KTO 서촌마을 (updated 2026-03-11: open at all times, no closing days, no parking, info 02-2148-4161), 통인시장 1590323 (founded June 1941, ~70 shops, shops 07:00–21:00, Dosirak Cafe 11:00–15:00 since Jan 2012, Seoul-style cultural market 2010), 수성동계곡 2733962 (Jeong Seon Jangdong Palgyeong, restored after Ogin apartments removed, always open), 박노수미술관 2739454 (10:00–18:00, last entry 17:30, closed Mon/Jan 1/Seollal/Chuseok, adult 3,000 KRW); Visit Seoul Seochon walking tour (artists, Yun Dong-ju boarding May–Sep 1941). Bukchon comparison uses our Bukchon post (red zone 10:00–17:00).",
-    "0 Amazon links in post and homepage card; 6 Travelpayouts 795736 links in post (3 distinct: Klook Seochon, Trip.com Gyeongbokgung hotels, Klook Korea eSIM, each twice) + 1 homepage card link, rel sponsored noopener, never fetched. Live post byte-identical to local on koreapicks.co.kr; all 5 images 200; intid85.github.io post/img 200; both homepages list it; index All 98→99, sitemap + kpicks-tracker updated.",
-    "Own-page validation passed (SEO elements, JSON-LD BlogPosting/BreadcrumbList/FAQPage, h2 ids/TOC, 5 images exist, hero fetchpriority=high, rest lazy, no dctrade-20); seo_upgrade_helper.upgrade_html_file on a copy of the new post only: no changes. seo_upgrade_helper.py was not run as a script. Generator: /workspace/nightly1214.",
-    "Drive: 여행 글쓰기 > 서울특별시 > 종로구 > 서촌마을_2026-12-14 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
-    "Next travel candidates: Seoul Tongin Market (통인시장, KTO 1590323, Type1 — check photo count) or Suseong-dong Valley (수성동계곡, KTO 2733962, Type1) — both only briefly mentioned in the Seochon post, so a dedicated guide must add distinct value; Busan Haedong Yonggungsa (only 1 Type3 KTO photo — needs extra free photos)."
+    "Post 4: Busan Yongdusan Park (용두산공원, KTO 126121) + Busan Tower (부산타워, KTO 1277679), Jung-gu; no prior post mentions Yongdusan. 6 KTO KOGL Type 1 photos (3494840, 3494836, 4096266, 4096267, 4096272, 4096268), unmodified originals, no blur/mosaic; KTO watermark as in source.",
+    "Facts: KTO 용두산공원 (updated 2026-11-11: free, open at all times, no closing days, parking available, restrooms, info 051-860-7820); 부산타워 (updated 2026-11-11: 120 m, 10:00–22:00, last tickets 21:30, adult 12,000 / child & senior 9,000 / under 36 months free, 051-601-1800); 광복로 겨울빛 트리축제 3576410 (2026-12-04~2027-01-31, 17:30–22:30, free); VISITKOREA English Busan Tower page (fireworks mapping show); Visit Busan (Nampo Exit 7 ~7 min, Jungang Exit 1 ~6 min, buses, parking 500 KRW/10 min, Citizens' Bell).",
+    "0 Amazon links; 6 Travelpayouts 795736 links in post (3 distinct: Klook Busan Tower, Trip.com Nampo-dong hotels, Klook Korea eSIM, each twice) + 1 homepage card link; rel sponsored noopener; never fetched. Live post byte-identical to local; 6 images 200; sitemap lists it; intid85.github.io post 200; index All 99→100, sitemap + kpicks-tracker updated.",
+    "Own-page validation passed (SEO elements, JSON-LD BlogPosting/BreadcrumbList/FAQPage, h2 ids/TOC, images exist, hero fetchpriority=high, rest lazy, no dctrade-20/Amazon/Pyeongtaek); seo_upgrade_helper.upgrade_html_file on a copy of the new post only: no changes. seo_upgrade_helper.py not run as a script. Generator: /workspace/nightly1215.",
+    "Drive: 여행 글쓰기 > 부산광역시 > 중구 > 용두산공원_2026-12-15 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
+    "Next travel candidates: Seoul Tongin Market (KTO 1590323) or Suseong-dong Valley (KTO 2733962) — both briefly mentioned in the Seochon post, dedicated guide must add distinct value; Seoul Gwangjang Market (KTO 132183, only 4 Type3 photos); Busan Jagalchi Market (KTO 132190, Type1) or Gukje Market (now mentioned briefly in Yongdusan post); Busan Haedong Yonggungsa needs extra free photos."
   ],
-  "indexing_blocker": "Search Console requires a browser; 1 URL still needs Request indexing (indexing=pending_browser)."
+  "previous_runs_tail": {
+    "2026-12-14": "Seochon Village Guide: Hanok Alleys, Tongin Market Coin Lunchbox and a Walking Route West of Gyeongbokgung (Seoul)"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-15 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-14 00:00 KST returned only last night's Seochon English-blog files (서촌마을_2026-12-14, 영문블로그, Seochon HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10)); cosmetic #19 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-16 00:01 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-15 00:00 KST returned only last night's Yongdusan English-blog files (용두산공원_2026-12-15, 영문블로그, Yongdusan HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10)); cosmetic #19 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): re-checked 2026-12-15 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-14 00:00 KST returned only last night's Seochon English-blog files (서촌마을_2026-12-14, 영문블로그, Seochon HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): re-checked 2026-12-16 00:01 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-15 00:00 KST returned only last night's Yongdusan English-blog files (용두산공원_2026-12-15, 영문블로그, Yongdusan HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); no substitute"
     },
     {
       "n": 3,
@@ -23,49 +23,48 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: re-checked 2026-12-15 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-14 00:00 KST returned only last night's Seochon English-blog files (서촌마을_2026-12-14, 영문블로그, Seochon HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: re-checked 2026-12-16 00:01 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-15 00:00 KST returned only last night's Yongdusan English-blog files (용두산공원_2026-12-15, 영문블로그, Yongdusan HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "Travel (Busan)",
-      "title": "Yongdusan Park and Busan Tower Guide: Free Hilltop Park, Observatory Tickets, Night Views and a Nampo-dong Walk (Busan)",
-      "slug": "busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu",
-      "live_url": "https://koreapicks.co.kr/posts/busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu.html",
+      "title": "Jagalchi Market Guide: How to Buy Fish and Eat Upstairs, Hours, Tuesday Closures and a Nampo-dong Walk (Busan)",
+      "slug": "busan-jagalchi-market-guide-raw-fish-hoe-center-hours-nampo-jung-gu",
+      "live_url": "https://koreapicks.co.kr/posts/busan-jagalchi-market-guide-raw-fish-hoe-center-hours-nampo-jung-gu.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1qDoQv7DH3bDJBNIB4Eh8DrAO3f2rfhok",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1EHSCQ0D4bMXFfz4JSB8tybqrep_Ymm8u",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1250ZArOyehI3qM17TiXiEhl6888yy44p",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1jnWe1m6XndO18g1R4YRvECIj47XYJb4C",
       "drive_files": [
-        "https://drive.google.com/file/d/1TJiMjXcsldR23hhE1n-dyq2teKyWfeJQ/view",
-        "https://docs.google.com/document/d/1NJEeB4ob6IfKJCbX7C4Lv7t358QoV2CeBUH5V_Y23bk/edit"
+        "https://drive.google.com/file/d/1DMtP_2r7VFhWQ6OeE1UebAHXZ1qpS0iL/view",
+        "https://docs.google.com/document/d/12rBBmR-WMVEf1YsLMnE1A_mCH8TznEXs06il8HEuP5s/edit"
       ],
-      "comments_seeded": 4,
+      "comments_seeded": 3,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2BTower\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2Bcity%2Btour\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
         "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DNampo-dong%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DJagalchi%2BMarket%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
     }
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "c05b63f",
-    "intid85_github_io_root": "c4d5ad0 (nightly commit cherry-picked onto root/main via worktree /workspace/nightly1210/rootwt)"
+    "korea_picks_origin": "13bc925",
+    "intid85_github_io_root": "de10c5a (nightly commit cherry-picked onto root/main via worktree /workspace/nightly1210/rootwt)"
   },
   "comments": {
     "seeded_this_run": [
-      4
+      3
     ],
     "ratings": [
       5,
       4,
-      5,
-      4
+      5
     ],
-    "next_comment_count": 3,
-    "rotation": "4→3→2 repeating; 12-12 used 4, 12-13 used 3, 12-14 used 2, 12-15 used 4, next post uses 3"
+    "next_comment_count": 2,
+    "rotation": "4→3→2 repeating; 12-13 used 3, 12-14 used 2, 12-15 used 4, 12-16 used 3, next post uses 2"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -73,14 +72,15 @@
     "Search Console indexing request not done (needs browser)."
   ],
   "notes": [
-    "Post 4: Busan Yongdusan Park (용두산공원, KTO 126121) + Busan Tower (부산타워, KTO 1277679), Jung-gu; no prior post mentions Yongdusan. 6 KTO KOGL Type 1 photos (3494840, 3494836, 4096266, 4096267, 4096272, 4096268), unmodified originals, no blur/mosaic; KTO watermark as in source.",
-    "Facts: KTO 용두산공원 (updated 2026-11-11: free, open at all times, no closing days, parking available, restrooms, info 051-860-7820); 부산타워 (updated 2026-11-11: 120 m, 10:00–22:00, last tickets 21:30, adult 12,000 / child & senior 9,000 / under 36 months free, 051-601-1800); 광복로 겨울빛 트리축제 3576410 (2026-12-04~2027-01-31, 17:30–22:30, free); VISITKOREA English Busan Tower page (fireworks mapping show); Visit Busan (Nampo Exit 7 ~7 min, Jungang Exit 1 ~6 min, buses, parking 500 KRW/10 min, Citizens' Bell).",
-    "0 Amazon links; 6 Travelpayouts 795736 links in post (3 distinct: Klook Busan Tower, Trip.com Nampo-dong hotels, Klook Korea eSIM, each twice) + 1 homepage card link; rel sponsored noopener; never fetched. Live post byte-identical to local; 6 images 200; sitemap lists it; intid85.github.io post 200; index All 99→100, sitemap + kpicks-tracker updated.",
-    "Own-page validation passed (SEO elements, JSON-LD BlogPosting/BreadcrumbList/FAQPage, h2 ids/TOC, images exist, hero fetchpriority=high, rest lazy, no dctrade-20/Amazon/Pyeongtaek); seo_upgrade_helper.upgrade_html_file on a copy of the new post only: no changes. seo_upgrade_helper.py not run as a script. Generator: /workspace/nightly1215.",
-    "Drive: 여행 글쓰기 > 부산광역시 > 중구 > 용두산공원_2026-12-15 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
-    "Next travel candidates: Seoul Tongin Market (KTO 1590323) or Suseong-dong Valley (KTO 2733962) — both briefly mentioned in the Seochon post, dedicated guide must add distinct value; Seoul Gwangjang Market (KTO 132183, only 4 Type3 photos); Busan Jagalchi Market (KTO 132190, Type1) or Gukje Market (now mentioned briefly in Yongdusan post); Busan Haedong Yonggungsa needs extra free photos."
+    "Post 4: Busan Jagalchi Market (부산 자갈치시장, KTO 132190) + Jagalchi Hoe Center (자갈치회센터, KTO 4164774), Jung-gu; previous posts only mention Jagalchi in passing (Yongdusan, Songdo, Dadaepo, Huinnyeoul route lines). 5 KTO KOGL Type 1 photos (4108305, 2941315, 2941314, 2941313, 2941311), unmodified originals (4 BMP→JPG format conversion only), no blur/mosaic; KTO watermark as in source.",
+    "Facts: KTO 자갈치시장 (updated 2026-11-11: 05:00–22:00, closed 1st/3rd/5th Tuesdays, parking available, restrooms, 051-713-8000, items: live/dried seafood, shellfish); KTO 자갈치회센터 (updated 2026-12-03: 2F chojang-jip system, rice/drinks/maeuntang ordered separately, building completed 2006, center opened 2007, 5F seafood buffet, rooftop sky-park viewpoint, B1–B2 parking); Visit Busan Jagalchi (name origin, Oiso-Boiso-Saiso, Nampo Exit 2 / Jagalchi Exit 10 ~6 min, buses, accessibility, 051-245-2594); 광복로 겨울빛 트리축제 3576410 (2026-12-04~2027-01-31). Closures computed: 2026-12-01/15/29, 2027-01-05/19. No specific table-fee amounts given (vary by shop).",
+    "0 Amazon links; 6 Travelpayouts 795736 links in post (3 distinct: Klook Busan city tour search, Trip.com hotels near Jagalchi Market, Klook Korea eSIM, each twice) + 1 homepage card link; rel sponsored noopener; never fetched. Live post byte-identical to local; 5 images 200; sitemap lists it; intid85.github.io post 200; index All 100→101, sitemap + kpicks-tracker updated.",
+    "Own-page validation passed (SEO elements, JSON-LD BlogPosting/BreadcrumbList/FAQPage, h2 ids/TOC, images exist, hero fetchpriority=high, rest lazy, no dctrade-20/Amazon); seo_upgrade_helper.upgrade_html_file on a copy of the new post only: no changes. seo_upgrade_helper.py not run as a script. Generator: /workspace/nightly1216 (p16.py, update16.py, validate16.py, live16.sh).",
+    "Drive: 여행 글쓰기 > 부산광역시 > 중구 > 자갈치시장_2026-12-16 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
+    "Next travel candidates: Seoul Tongin Market (KTO 1590323) or Suseong-dong Valley (KTO 2733962) — both briefly mentioned in the Seochon post, dedicated guide must add distinct value; Seoul Gwangjang Market (KTO 132183, only 4 Type3 photos; no existing post mentions it); Busan Gukje Market / BIFF Square (mentioned briefly in Yongdusan & Jagalchi posts); Busan Jagalchi Cruise (KTO 3064821, 16 Type3 photos); Busan Haedong Yonggungsa needs extra free photos."
   ],
   "previous_runs_tail": {
-    "2026-12-14": "Seochon Village Guide: Hanok Alleys, Tongin Market Coin Lunchbox and a Walking Route West of Gyeongbokgung (Seoul)"
+    "2026-12-14": "Seochon Village Guide: Hanok Alleys, Tongin Market Coin Lunchbox and a Walking Route West of Gyeongbokgung (Seoul)",
+    "2026-12-15": "Yongdusan Park and Busan Tower Guide: Free Hilltop Park, Observatory Tickets, Night Views and a Nampo-dong Walk (Busan)"
   }
 }

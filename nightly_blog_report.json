@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "posts": [
     {
       "n": 1,
@@ -7,7 +7,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-16 00:01 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-15 00:00 KST returned only last night's Yongdusan English-blog files (용두산공원_2026-12-15, 영문블로그, Yongdusan HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10)); cosmetic #19 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-17 00:02 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files modified since 2026-12-16 00:00 KST returned only last night's Jagalchi English-blog files (자갈치시장_2026-12-16, 영문블로그, Jagalchi HTML, Korean summary doc); /workspace/shorts/clips has no files newer than 2026-12-15 (newest product folders 2026-09/10)); cosmetic #19 already published; #22 이오에이 RF is a beauty device (not a cosmetic substitute); no substitute"
     },
     {
       "n": 2,
@@ -15,7 +15,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required): re-checked 2026-12-16 00:01 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-15 00:00 KST returned only last night's Yongdusan English-blog files (용두산공원_2026-12-15, 영문블로그, Yongdusan HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); no substitute"
+      "detail": "skipped together with post 1 (same cosmetic required): re-checked 2026-12-17 00:02 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files modified since 2026-12-16 00:00 KST returned only last night's Jagalchi English-blog files (자갈치시장_2026-12-16, 영문블로그, Jagalchi HTML, Korean summary doc); /workspace/shorts/clips has no files newer than 2026-12-15 (newest product folders 2026-09/10); no substitute"
     },
     {
       "n": 3,
@@ -23,48 +23,47 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining non-cosmetic product: re-checked 2026-12-16 00:01 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files created or modified since 2026-12-15 00:00 KST returned only last night's Yongdusan English-blog files (용두산공원_2026-12-15, 영문블로그, Yongdusan HTML, Korean summary doc); /workspace/shorts/clips has no files newer than the 2026-12-13 box restore (newest product folders 2026-09/10); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
+      "detail": "no remaining non-cosmetic product: re-checked 2026-12-17 00:02 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files modified since 2026-12-16 00:00 KST returned only last night's Jagalchi English-blog files (자갈치시장_2026-12-16, 영문블로그, Jagalchi HTML, Korean summary doc); /workspace/shorts/clips has no files newer than 2026-12-15 (newest product folders 2026-09/10); remaining items in 2026-10-27 are duplicates or food/supplement/consumables not approved by 한성; no substitute"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "Travel (Busan)",
-      "title": "Jagalchi Market Guide: How to Buy Fish and Eat Upstairs, Hours, Tuesday Closures and a Nampo-dong Walk (Busan)",
-      "slug": "busan-jagalchi-market-guide-raw-fish-hoe-center-hours-nampo-jung-gu",
-      "live_url": "https://koreapicks.co.kr/posts/busan-jagalchi-market-guide-raw-fish-hoe-center-hours-nampo-jung-gu.html",
+      "title": "Haeundae Beach Guide: 2026 Lighting Festival Dates, Winter Walks, Dongbaekseom and Getting There (Busan)",
+      "slug": "busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter",
+      "live_url": "https://koreapicks.co.kr/posts/busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1250ZArOyehI3qM17TiXiEhl6888yy44p",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1jnWe1m6XndO18g1R4YRvECIj47XYJb4C",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1mZbAacqyRJnYV3Jz8PIzmTJL4sWgFlY9",
+      "drive_english_folder_url": "https://drive.google.com/drive/folders/1OZH6VO7b-z0kTMIGVkoLj6PtVDb2fmWL",
       "drive_files": [
-        "https://drive.google.com/file/d/1DMtP_2r7VFhWQ6OeE1UebAHXZ1qpS0iL/view",
-        "https://docs.google.com/document/d/12rBBmR-WMVEf1YsLMnE1A_mCH8TznEXs06il8HEuP5s/edit"
+        "https://drive.google.com/file/d/1Onvykc4OKqhjOD2IcdVCXuWAp4e_LoMQ/view",
+        "https://docs.google.com/document/d/1F65LdxnFFNe0VUrAuNh-JwEJbR2YX8pgvVny8YgFtHQ/edit"
       ],
-      "comments_seeded": 3,
+      "comments_seeded": 2,
       "amazon_link": null,
       "travel_links": [
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBusan%2Bcity%2Btour\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
-        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DJagalchi%2BMarket%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">"
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DHaeundae%2BBlue%2BLine%2BPark\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4114&amp;u=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fkeyword%3DHaeundae%2BBeach%2BBusan\" data-trip-link=\"true\" target=\"_blank\" class=\"btn btn-trip btn-sm\" rel=\"sponsored noopener\">",
+        "<a href=\"https://tp.media/r?marker=795736&amp;p=4110&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DKorea%2BeSIM\" data-klook-link=\"true\" target=\"_blank\" class=\"btn btn-klook btn-sm\" rel=\"sponsored noopener\">"
       ],
       "indexing": "pending_browser — Search Console \"Request indexing\" needs browser (not done)"
     }
   ],
   "git": {
     "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "13bc925",
-    "intid85_github_io_root": "de10c5a (nightly commit cherry-picked onto root/main via worktree /workspace/nightly1210/rootwt)"
+    "korea_picks_origin": "4de1f9e",
+    "intid85_github_io_root": "8e7d787 (nightly commit cherry-picked onto root/main via worktree /workspace/nightly1210/rootwt)"
   },
   "comments": {
     "seeded_this_run": [
-      3
+      2
     ],
     "ratings": [
       5,
-      4,
-      5
+      4
     ],
-    "next_comment_count": 2,
-    "rotation": "4→3→2 repeating; 12-13 used 3, 12-14 used 2, 12-15 used 4, 12-16 used 3, next post uses 2"
+    "next_comment_count": 4,
+    "rotation": "4→3→2 repeating; 12-14 used 2, 12-15 used 4, 12-16 used 3, 12-17 used 2, next post uses 4"
   },
   "errors": [
     "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material). New cosmetic product folders in Drive '네이버 쇼핑커넥트' are needed to resume posts 1-2.",
@@ -72,15 +71,15 @@
     "Search Console indexing request not done (needs browser)."
   ],
   "notes": [
-    "Post 4: Busan Jagalchi Market (부산 자갈치시장, KTO 132190) + Jagalchi Hoe Center (자갈치회센터, KTO 4164774), Jung-gu; previous posts only mention Jagalchi in passing (Yongdusan, Songdo, Dadaepo, Huinnyeoul route lines). 5 KTO KOGL Type 1 photos (4108305, 2941315, 2941314, 2941313, 2941311), unmodified originals (4 BMP→JPG format conversion only), no blur/mosaic; KTO watermark as in source.",
-    "Facts: KTO 자갈치시장 (updated 2026-11-11: 05:00–22:00, closed 1st/3rd/5th Tuesdays, parking available, restrooms, 051-713-8000, items: live/dried seafood, shellfish); KTO 자갈치회센터 (updated 2026-12-03: 2F chojang-jip system, rice/drinks/maeuntang ordered separately, building completed 2006, center opened 2007, 5F seafood buffet, rooftop sky-park viewpoint, B1–B2 parking); Visit Busan Jagalchi (name origin, Oiso-Boiso-Saiso, Nampo Exit 2 / Jagalchi Exit 10 ~6 min, buses, accessibility, 051-245-2594); 광복로 겨울빛 트리축제 3576410 (2026-12-04~2027-01-31). Closures computed: 2026-12-01/15/29, 2027-01-05/19. No specific table-fee amounts given (vary by shop).",
-    "0 Amazon links; 6 Travelpayouts 795736 links in post (3 distinct: Klook Busan city tour search, Trip.com hotels near Jagalchi Market, Klook Korea eSIM, each twice) + 1 homepage card link; rel sponsored noopener; never fetched. Live post byte-identical to local; 5 images 200; sitemap lists it; intid85.github.io post 200; index All 100→101, sitemap + kpicks-tracker updated.",
-    "Own-page validation passed (SEO elements, JSON-LD BlogPosting/BreadcrumbList/FAQPage, h2 ids/TOC, images exist, hero fetchpriority=high, rest lazy, no dctrade-20/Amazon); seo_upgrade_helper.upgrade_html_file on a copy of the new post only: no changes. seo_upgrade_helper.py not run as a script. Generator: /workspace/nightly1216 (p16.py, update16.py, validate16.py, live16.sh).",
-    "Drive: 여행 글쓰기 > 부산광역시 > 중구 > 자갈치시장_2026-12-16 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
-    "Next travel candidates: Seoul Tongin Market (KTO 1590323) or Suseong-dong Valley (KTO 2733962) — both briefly mentioned in the Seochon post, dedicated guide must add distinct value; Seoul Gwangjang Market (KTO 132183, only 4 Type3 photos; no existing post mentions it); Busan Gukje Market / BIFF Square (mentioned briefly in Yongdusan & Jagalchi posts); Busan Jagalchi Cruise (KTO 3064821, 16 Type3 photos); Busan Haedong Yonggungsa needs extra free photos."
+    "Post 4: Busan Haeundae Beach (해운대해수욕장, KTO 126081) + 13th Haeundae Lighting Festival (해운대 빛축제, KTO 2048902: 2026-11-28~2027-01-10, 18:00–23:00, free, Gunam-ro/Haeundae Square + beach, theme 'Deep Dive Haeundae') + Dongbaekseom (KTO 987810). No existing post covers Haeundae Beach itself (only Marine City Cloud32, Cheongsapo). Tongin Market / Suseong-dong Valley were not used because the 12-14 Seochon post already covers both (coin lunchbox, valley).",
+    "Photos: 4 KTO KOGL Type 1 beach photos (3090534, 3407927, 4105447, 3407930; 2 PNG→JPG format conversion only) + 2 KTO KOGL Type 3 festival photos (4155842, 4155846; unmodified, attribution, Type 3 allowed by routine). No blur/mosaic, no AI images.",
+    "0 Amazon links; 6 Travelpayouts 795736 links in post (Klook Haeundae Blue Line Park search, Trip.com hotels near Haeundae Beach, Klook Korea eSIM, each twice) + 1 homepage card link; rel sponsored noopener; validated by regex only, never fetched. Live post byte-identical to local; 6 images 200; live sitemap lists it; intid85.github.io post 200; index All 101→102, sitemap + kpicks-tracker updated.",
+    "Own-page validation passed (SEO elements, JSON-LD BlogPosting/BreadcrumbList/FAQPage, h2 ids/TOC, images exist, hero fetchpriority=high, rest lazy, no dctrade-20/Amazon); seo_upgrade_helper.upgrade_html_file on a copy of the new post only: no changes. seo_upgrade_helper.py not run as a script. Generator: /workspace/nightly1217 (p17.py, update17.py, validate17.py, live17.sh).",
+    "Drive: 여행 글쓰기 > 부산광역시 > 해운대구 > 해운대해수욕장_2026-12-17 > 영문블로그 (new folders); HTML + Korean summary doc uploaded.",
+    "Next travel candidates: Busan Gukje Market (KTO 132191; 국제시장 젊음의거리 1013716 Type1) / BIFF Square; Seoul Ikseon-dong Hanok Street (KTO 2650046, 6 Type1 photos, no existing post); Seoul Cheonggyecheon (KTO 129507, 4 Type1 photos); Busan Oncheoncheon Light Festival (KTO 3434800, 2026-12-18~2027-02-10, Dongnae-gu); Seoul Gwangjang Market (KTO 132183, 4 Type3 photos). Tongin Market / Suseong-dong Valley overlap heavily with the Seochon post."
   ],
   "previous_runs_tail": {
-    "2026-12-14": "Seochon Village Guide: Hanok Alleys, Tongin Market Coin Lunchbox and a Walking Route West of Gyeongbokgung (Seoul)",
-    "2026-12-15": "Yongdusan Park and Busan Tower Guide: Free Hilltop Park, Observatory Tickets, Night Views and a Nampo-dong Walk (Busan)"
+    "2026-12-15": "Yongdusan Park and Busan Tower Guide: Free Hilltop Park, Observatory Tickets, Night Views and a Nampo-dong Walk (Busan)",
+    "2026-12-16": "Jagalchi Market Guide: How to Buy Fish and Eat Upstairs, Hours, Tuesday Closures and a Nampo-dong Walk (Busan)"
   }
 }

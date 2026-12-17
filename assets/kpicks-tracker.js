@@ -462,7 +462,8 @@
     { slug: 'seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west', title: '🏘️ 서울 서촌마을 가이드: 한옥 골목·통인시장 엽전도시락·수성동계곡·경복궁 서쪽 산책 코스 (Seochon)', url: '/posts/seoul-seochon-village-guide-tongin-market-hanok-alleys-gyeongbokgung-west.html' },
     { slug: 'busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu', title: '🗼 부산 용두산공원·부산타워 가이드: 무료 공원·전망대 요금·야경·남포동 산책 코스 (Yongdusan Park)', url: '/posts/busan-yongdusan-park-busan-tower-guide-tickets-night-view-nampo-jung-gu.html' },
     { slug: 'busan-jagalchi-market-guide-raw-fish-hoe-center-hours-nampo-jung-gu', title: '🐟 부산 자갈치시장 가이드: 1층 활어 구매·2층 회센터 이용법·영업시간·휴무일·남포동 코스 (Jagalchi Market)', url: '/posts/busan-jagalchi-market-guide-raw-fish-hoe-center-hours-nampo-jung-gu.html' },
-    { slug: 'busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter', title: '🏖️ 부산 해운대해수욕장 가이드: 2026 해운대 빛축제·겨울 산책·동백섬·교통 (Haeundae Beach)', url: '/posts/busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter.html' }
+    { slug: 'busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter', title: '🏖️ 부산 해운대해수욕장 가이드: 2026 해운대 빛축제·겨울 산책·동백섬·교통 (Haeundae Beach)', url: '/posts/busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter.html' },
+    { slug: 'seoul-ikseon-dong-hanok-street-guide-cafes-alleys-jongno-3-ga', title: '🏮 서울 익선동 한옥거리 가이드: 한옥 카페 골목·방문 시간·교통·북촌/서촌 비교 (Ikseon-dong)', url: '/posts/seoul-ikseon-dong-hanok-street-guide-cafes-alleys-jongno-3-ga.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

@@ -1,5 +1,6 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
+  "generated_at_kst": "2026-12-20T00:15:00+09:00",
   "posts": [
     {
       "n": 1,
@@ -7,7 +8,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-19 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive-wide search for files modified since 2026-12-18 00:00 KST returned 0 files; /workspace/shorts/clips has no files modified in the last 3 days; no substitute)"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-20 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no files modified in the last 5 days; no substitute)"
     },
     {
       "n": 2,
@@ -15,7 +16,7 @@
       "category": "✨ K-Beauty",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "skipped together with post 1 (same cosmetic required; no unused single K-beauty cosmetic in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips; no substitute)"
+      "detail": "skipped together with post 1 (same cosmetic required; no unused single K-beauty cosmetic; no substitute)"
     },
     {
       "n": 3,
@@ -23,63 +24,44 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no remaining unused non-cosmetic product (re-checked 2026-12-19 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; 0 Drive files modified since 2026-12-18 00:00 KST; /workspace/shorts/clips unchanged; no substitute)"
+      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-20 00:05 KST)"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
-      "category": "Travel (Busan)",
-      "title": "Busan Gukje Market Guide: Food Alley, Vintage Youth Street, Hours & Getting There (Jung-gu)",
-      "slug": "busan-gukje-market-guide-food-alley-vintage-street-nampo-jung-gu",
-      "live_url": "https://koreapicks.co.kr/posts/busan-gukje-market-guide-food-alley-vintage-street-nampo-jung-gu.html",
+      "category": "✈️ Korea Travel & Packing",
+      "skipped": false,
+      "city": "Seoul",
+      "district": "Jongno-gu / Jung-gu",
+      "slug": "seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno",
+      "title": "Cheonggyecheon Stream Guide: Walking Route, Best Bridges, Night Walk & Getting There (Seoul)",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno.html",
       "http_status": 200,
-      "drive_folder_url": "https://drive.google.com/drive/folders/16JB-JfWIJQdA2r4309L8MELDJtn3GKOs",
-      "drive_english_folder_url": "https://drive.google.com/drive/folders/1RI0b5Cr0G54g6emuCaZQ3Fb9YPhMMELJ",
-      "drive_files": [
-        "https://drive.google.com/file/d/1jVI9oPkDnYHVLJKAKOqTMO6kzGVTwrWA/view",
-        "https://docs.google.com/document/d/1vfCJrohfbO-TjVXNi8hXX4TBH5t2Zsu7bIdQ6CifkJk/edit"
+      "photos_count": 5,
+      "photo_source": "KTO TourAPI contentId 129507 (KOGL Type 1)",
+      "affiliate_links": {
+        "amazon_count": 0,
+        "travelpayouts_marker": "795736",
+        "travelpayouts_count": 6,
+        "verified_by_regex_only": true
+      },
+      "supabase_comments_added": 2,
+      "supabase_ratings": [
+        5,
+        4
       ],
-      "comments_seeded": 3,
-      "amazon_link": null,
-      "travel_links": [
-        "Klook Busan City Tours & Nampo-dong Passes (tp.media marker=795736, p=4110, x2)",
-        "Trip.com Hotels near Nampo-dong & Jagalchi (tp.media marker=795736, p=4114, x2)",
-        "Klook Korea eSIM & Gimhae Airport Transfers (tp.media marker=795736, p=4110, x2)"
-      ],
-      "indexing": "pending_browser — box browser signed in as duckcheonkorea@gmail.com which lacks Search Console access to sc-domain:koreapicks.co.kr (needs intid85@gmail.com sign-in or property permission)"
+      "drive_folder_url": "https://drive.google.com/drive/folders/1Yg7wYzylwwTK0ymyHV1E407Pr2s-_wzH",
+      "drive_html_url": "https://drive.google.com/file/d/1fpUaGU4g8i7eFxEyJ0k20NkrIz99Vbcd/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://docs.google.com/document/d/1duzySFrTQedi8_9tcZmTGLusklswwBSx4rkU5L7JtHo/edit?usp=drivesdk",
+      "git_commit_origin": "35de3fc",
+      "git_commit_root": "35de3fc",
+      "indexing_status": "pending_browser",
+      "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml)."
     }
   ],
-  "git": {
-    "duckcheon_korea": "no change (post 1 skipped)",
-    "korea_picks_origin": "77ae5c6",
-    "intid85_github_io_root": "c0abc5d (cherry-picked onto root/main)"
-  },
-  "comments": {
-    "seeded_this_run": [
-      3
-    ],
-    "ratings": [
-      5,
-      5,
-      4
-    ],
-    "next_comment_count": 2,
-    "rotation": "4→3→2 repeating; 12-16 used 3, 12-17 used 2, 12-18 used 4, 12-19 used 3, next post uses 2"
-  },
-  "errors": [
-    "Posts 1-2 skipped: 소재 없음 (no unused K-beauty cosmetic material in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips).",
-    "Post 3 skipped: 소재 없음 (no remaining unused non-cosmetic product).",
-    "Google Search Console indexing pending: box browser is signed in as duckcheonkorea@gmail.com, which does not have access to sc-domain:koreapicks.co.kr."
-  ],
-  "notes": [
-    "Post 4: Busan Gukje Market (부산 국제시장, KTO 132191 + 젊음의거리 1013716 + 먹자골목 1018702). Verified KTO history (1945 liberation/1950 Korean War, 12 buildings + 2nd-floor skybridges, ~85 shops across 8,900 m² on Youth Street, 60-year Food Alley bibim-dangmyeon & Chungmu gimbap, 09:00–20:00, Sundays rest day varies by shop, +82-51-245-7389).",
-    "Photos: 6 unmodified KTO KOGL photos (4 Type 1 from 1013716 + 2 Type 3 from 1018702), no mosaic/blur, all HTTP 200.",
-    "0 Amazon links; 6 Travelpayouts (marker=795736, rel=sponsored noopener) links in post + 1 homepage card link; validated by regex only, never fetched. index.html All 103→104, sitemap.xml + kpicks-tracker.js updated.",
-    "Drive: 여행 글쓰기 > 부산광역시 > 중구 > 국제시장_2026-12-19 > 영문블로그 (HTML + Google Doc summary uploaded).",
-    "Next travel candidates: Seoul Cheonggyecheon Stream (KTO 129507), Seoul Gwangjang Market (KTO 132183), Busan Oncheoncheon Light Festival (KTO 3434800), Busan Bosu-dong Book Street (KTO 1608633)."
-  ],
-  "previous_runs_tail": {
-    "2026-12-17": "Haeundae Beach Guide: 2026 Lighting Festival Dates, Winter Walks, Dongbaekseom and Getting There (Busan)",
-    "2026-12-18": "Ikseon-dong Hanok Street Guide: Hanok Cafes, Alleys, When to Go and Getting There (Jongno, Seoul)"
+  "summary": {
+    "published_count": 1,
+    "skipped_count": 3,
+    "next_comment_cycle": 4
   }
 }

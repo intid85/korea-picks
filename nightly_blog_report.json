@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at_kst": "2026-12-20T00:15:00+09:00",
+  "date": "2026-12-21",
+  "generated_at_kst": "2026-12-21T00:08:00+09:00",
   "posts": [
     {
       "n": 1,
@@ -8,7 +8,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-20 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no files modified in the last 5 days; no substitute)"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-21 00:00 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no files modified in the last 2 days; no substitute)"
     },
     {
       "n": 2,
@@ -24,37 +24,39 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-20 00:05 KST)"
+      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-21 00:00 KST)"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "✈️ Korea Travel & Packing",
       "skipped": false,
-      "city": "Seoul",
-      "district": "Jongno-gu / Jung-gu",
-      "slug": "seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno",
-      "title": "Cheonggyecheon Stream Guide: Walking Route, Best Bridges, Night Walk & Getting There (Seoul)",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno.html",
+      "city": "Busan",
+      "district": "Gijang-gun",
+      "slug": "busan-haedong-yonggungsa-temple-guide-sunrise-bus-route-gijang",
+      "title": "Haedong Yonggungsa Temple Guide: Sunrise View, 108 Stairs, Bus Route & Hours (Busan)",
+      "live_url": "https://koreapicks.co.kr/posts/busan-haedong-yonggungsa-temple-guide-sunrise-bus-route-gijang.html",
       "http_status": 200,
       "photos_count": 5,
-      "photo_source": "KTO TourAPI contentId 129507 (KOGL Type 1)",
+      "photo_source": "KTO TourAPI contentId 126848 (KOGL Type 3, 2 photos) + Unsplash commercial-use photos (3 photos)",
       "affiliate_links": {
         "amazon_count": 0,
         "travelpayouts_marker": "795736",
         "travelpayouts_count": 6,
         "verified_by_regex_only": true
       },
-      "supabase_comments_added": 2,
+      "supabase_comments_added": 4,
       "supabase_ratings": [
         5,
-        4
+        5,
+        4,
+        5
       ],
-      "drive_folder_url": "https://drive.google.com/drive/folders/1Yg7wYzylwwTK0ymyHV1E407Pr2s-_wzH",
-      "drive_html_url": "https://drive.google.com/file/d/1fpUaGU4g8i7eFxEyJ0k20NkrIz99Vbcd/view?usp=drivesdk",
-      "drive_summary_doc_url": "https://docs.google.com/document/d/1duzySFrTQedi8_9tcZmTGLusklswwBSx4rkU5L7JtHo/edit?usp=drivesdk",
-      "git_commit_origin": "35de3fc",
-      "git_commit_root": "35de3fc",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ZvxLXH4mJOJg5GGwsPzaWuFH8dzcUq2l",
+      "drive_html_url": "https://drive.google.com/file/d/1c-9gLrX60xqp5MpAjfqmu1hEcf1y2pFP/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://docs.google.com/document/d/14Ldj5hKRqr48CbHJt4HHPPYWY-jHBUCpbuq55rw5QgQ/edit?usp=drivesdk",
+      "git_commit_origin": "aa65b79",
+      "git_commit_root": "9d1c78e",
       "indexing_status": "pending_browser",
       "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml)."
     }
@@ -62,6 +64,6 @@
   "summary": {
     "published_count": 1,
     "skipped_count": 3,
-    "next_comment_cycle": 4
+    "next_comment_cycle": 3
   }
 }

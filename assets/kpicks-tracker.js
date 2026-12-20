@@ -465,7 +465,8 @@
     { slug: 'busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter', title: '🏖️ 부산 해운대해수욕장 가이드: 2026 해운대 빛축제·겨울 산책·동백섬·교통 (Haeundae Beach)', url: '/posts/busan-haeundae-beach-guide-lighting-festival-dongbaekseom-winter.html' },
     { slug: 'seoul-ikseon-dong-hanok-street-guide-cafes-alleys-jongno-3-ga', title: '🏮 서울 익선동 한옥거리 가이드: 한옥 카페 골목·방문 시간·교통·북촌/서촌 비교 (Ikseon-dong)', url: '/posts/seoul-ikseon-dong-hanok-street-guide-cafes-alleys-jongno-3-ga.html' },
     { slug: 'busan-gukje-market-guide-food-alley-vintage-street-nampo-jung-gu', title: '부산 국제시장 가이드 (먹자골목·젊음의거리)', url: '/posts/busan-gukje-market-guide-food-alley-vintage-street-nampo-jung-gu.html' },
-    { slug: 'seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno', title: '🌊 서울 청계천 가이드: 산책 코스·22개 다리·야경·교통 (Cheonggyecheon Stream)', url: '/posts/seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno.html' }
+    { slug: 'seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno', title: '🌊 서울 청계천 가이드: 산책 코스·22개 다리·야경·교통 (Cheonggyecheon Stream)', url: '/posts/seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno.html' },
+    { slug: 'busan-haedong-yonggungsa-temple-guide-sunrise-bus-route-gijang', title: '🏯 부산 해동용궁사 가이드: 일출·108계단·181번 버스·관람시간 (Haedong Yonggungsa)', url: '/posts/busan-haedong-yonggungsa-temple-guide-sunrise-bus-route-gijang.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

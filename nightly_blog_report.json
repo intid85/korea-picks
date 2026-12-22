@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated_at_kst": "2026-12-22T00:07:24+09:00",
+  "date": "2026-12-23",
+  "generated_at_kst": "2026-12-23T00:10:14+09:00",
   "posts": [
     {
       "n": 1,
@@ -8,7 +8,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-22 00:00 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no files modified in the last 5 days; no substitute)"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-23 00:05 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
     },
     {
       "n": 2,
@@ -24,38 +24,37 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-22 00:00 KST)"
+      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-23 00:05 KST)"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "✈️ Korea Travel & Packing",
       "skipped": false,
-      "city": "Seoul",
-      "district": "Yongsan-gu",
-      "slug": "seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan",
-      "title": "N Seoul Tower Guide: Namsan Cable Car, Tickets, Sunset Timing & Bus 01A (Seoul)",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan.html",
+      "city": "Busan",
+      "district": "Geumjeong-gu",
+      "slug": "busan-beomeosa-temple-guide-bus-90-templestay-geumjeongsan-hike-geumjeong-gu",
+      "title": "Beomeosa Temple Guide: Bus 90 Route, Free Entry, Templestay & Geumjeongsan Hike (Busan)",
+      "live_url": "https://koreapicks.co.kr/posts/busan-beomeosa-temple-guide-bus-90-templestay-geumjeongsan-hike-geumjeong-gu.html",
       "http_status": 200,
-      "photos_count": 5,
-      "photo_source": "Unsplash commercial-use photos (5 verified N Seoul Tower / Namsan / Seoul skyline photos: Oat Appleseed, Joshua Delica, Ethan Brooke, Taisia Karaseva, Clark Gu)",
+      "photos_count": 6,
+      "photo_source": "Korea Tourism Organization (KTO) official KOGL Type 1 photos (contentId 126148: Bojeru Pavilion, temple overview, stone-wall stairs, 7-story pagoda, Daeungjeon courtyard, memorial steles)",
       "affiliate_links": {
         "amazon_count": 0,
         "travelpayouts_marker": "795736",
         "travelpayouts_count": 6,
         "verified_by_regex_only": true
       },
-      "supabase_comments_added": 3,
+      "supabase_comments_added": 2,
       "supabase_ratings": [
-        5,
         5,
         4
       ],
-      "drive_folder_url": "https://drive.google.com/drive/folders/1hcz_j62XmG6He-BlpFUz4_tCA8bTP8ky",
-      "drive_html_url": "https://drive.google.com/file/d/1EwN9qyueqXmBIYL6t8Ywlka1lj10ul5t/view?usp=drivesdk",
-      "drive_summary_doc_url": "https://docs.google.com/document/d/18aeld_GSFSk-xcBpViXSoozfwZcTv5QTz3IhN5Yqu6U/edit?usp=drivesdk",
-      "git_commit_origin": "d084913",
-      "git_commit_root": "0821b40",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1-FIgQwLCwxEP0XLquiPC_DZRpQ4EBSwb",
+      "drive_html_url": "https://drive.google.com/file/d/13rIjDHYKcTTufc0ZnWZ3A9oAnDtTD-Pq/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://docs.google.com/document/d/12dzLDNm69bb0bA6_PV-POu6D8LjqkxkTwNdyhzzmV0A/edit?usp=drivesdk",
+      "git_commit_origin": "e101716",
+      "git_commit_root": "b6abb06",
       "indexing_status": "pending_browser",
       "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml)."
     }
@@ -63,6 +62,6 @@
   "summary": {
     "published_count": 1,
     "skipped_count": 3,
-    "next_comment_cycle": 2
+    "next_comment_cycle": 4
   }
 }

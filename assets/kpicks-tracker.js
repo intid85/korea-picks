@@ -467,7 +467,8 @@
     { slug: 'busan-gukje-market-guide-food-alley-vintage-street-nampo-jung-gu', title: '부산 국제시장 가이드 (먹자골목·젊음의거리)', url: '/posts/busan-gukje-market-guide-food-alley-vintage-street-nampo-jung-gu.html' },
     { slug: 'seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno', title: '🌊 서울 청계천 가이드: 산책 코스·22개 다리·야경·교통 (Cheonggyecheon Stream)', url: '/posts/seoul-cheonggyecheon-stream-guide-walking-route-bridges-night-lights-jongno.html' },
     { slug: 'busan-haedong-yonggungsa-temple-guide-sunrise-bus-route-gijang', title: '🏯 부산 해동용궁사 가이드: 일출·108계단·181번 버스·관람시간 (Haedong Yonggungsa)', url: '/posts/busan-haedong-yonggungsa-temple-guide-sunrise-bus-route-gijang.html' },
-    { slug: 'seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan', title: '🗼 서울 N서울타워(남산서울타워) 가이드: 남산케이블카·전망대 입장권·일몰·01A 버스 (N Seoul Tower)', url: '/posts/seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan.html' }
+    { slug: 'seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan', title: '🗼 서울 N서울타워(남산서울타워) 가이드: 남산케이블카·전망대 입장권·일몰·01A 버스 (N Seoul Tower)', url: '/posts/seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan.html' },
+    { slug: 'busan-beomeosa-temple-guide-bus-90-templestay-geumjeongsan-hike-geumjeong-gu', title: '🏯 부산 범어사 가이드: 90번 버스·무료입장·템플스테이·금정산 북문 산행 (Beomeosa Temple)', url: '/posts/busan-beomeosa-temple-guide-bus-90-templestay-geumjeongsan-hike-geumjeong-gu.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generated_at_kst": "2026-12-24T00:07:34+09:00",
+  "date": "2026-12-25",
+  "generated_at_kst": "2026-12-25T00:15:03+09:00",
   "posts": [
     {
       "n": 1,
@@ -8,7 +8,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-24 00:00 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-25 00:06 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
     },
     {
       "n": 2,
@@ -24,39 +24,38 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-24 00:00 KST)"
+      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-25 00:06 KST)"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "✈️ Korea Travel & Packing",
       "skipped": false,
-      "city": "Seoul",
-      "district": "Jongno-gu",
-      "slug": "seoul-gwangjang-market-guide-bindaetteok-food-alley-jongno-5-ga-jongno",
-      "title": "Gwangjang Market Guide: Bindaetteok, Food Alley Hours & Jongno 5-ga Access (Seoul)",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-gwangjang-market-guide-bindaetteok-food-alley-jongno-5-ga-jongno.html",
+      "city": "Busan",
+      "district": "Jung-gu",
+      "slug": "busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu",
+      "title": "Bosu-dong Book Street Guide: Historic Bookstores, Cultural Center & Jagalchi Access (Busan)",
+      "live_url": "https://koreapicks.co.kr/posts/busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu.html",
       "http_status": 200,
       "photos_count": 6,
-      "photo_source": "Korea Tourism Organization (KTO) official photos: contentId 132183 (main facade KOGL Type 1; bindaetteok griddle, bindaetteok frying, soup bowls, covered alley KOGL Type 3) + contentId 1013527 (fabric/hanbok textile alley, KOGL Type 1)",
+      "photo_source": "Korea Tourism Organization (KTO) official photos: contentId 1608633 (all 6 photos KOGL Type 1: orange street sign entrance, outdoor book tables, storefront stacks, Segi Seojeok bookstore, narrow alley view with church spire, picture-book tea cafe sign)",
       "affiliate_links": {
         "amazon_count": 0,
         "travelpayouts_marker": "795736",
         "travelpayouts_count": 6,
         "verified_by_regex_only": true
       },
-      "supabase_comments_added": 4,
+      "supabase_comments_added": 3,
       "supabase_ratings": [
-        5,
         5,
         4,
         5
       ],
-      "drive_folder_url": "https://drive.google.com/drive/folders/1txvj2M9u0FfPVMfUQtW3lkmtFPLDZyk-",
-      "drive_html_url": "https://drive.google.com/file/d/1h55jpxvnwcQ1LE-mzzIy0ULbSpsn4Iia/view?usp=drivesdk",
-      "drive_summary_doc_url": "https://docs.google.com/document/d/1Rx4mZeNBaFPmCWcbAJlRM7-JpciHoWWQz8KO0IUDaJM/edit?usp=drivesdk",
-      "git_commit_origin": "41b4b24",
-      "git_commit_root": "18e7094",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1cJ1ahe-ku1ZYYmMJ8xCrZfTy0qQCL47T",
+      "drive_html_url": "https://drive.google.com/file/d/1IvAQDmymt49iSeGt05QGTtEu-ecEio3X/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://docs.google.com/document/d/1q5Q1WNgJaHe72FAiWGHgapmfpDn6gfSCqYEhT6t2M0w/edit?usp=drivesdk",
+      "git_commit_origin": "373abec",
+      "git_commit_root": "92cd1f2",
       "indexing_status": "pending_browser",
       "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml)."
     }
@@ -64,6 +63,6 @@
   "summary": {
     "published_count": 1,
     "skipped_count": 3,
-    "next_comment_cycle": 3
+    "next_comment_cycle": 2
   }
 }

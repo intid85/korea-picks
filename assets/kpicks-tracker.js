@@ -470,7 +470,8 @@
     { slug: 'seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan', title: '🗼 서울 N서울타워(남산서울타워) 가이드: 남산케이블카·전망대 입장권·일몰·01A 버스 (N Seoul Tower)', url: '/posts/seoul-n-seoul-tower-guide-namsan-cable-car-tickets-bus-01a-yongsan.html' },
     { slug: 'busan-beomeosa-temple-guide-bus-90-templestay-geumjeongsan-hike-geumjeong-gu', title: '🏯 부산 범어사 가이드: 90번 버스·무료입장·템플스테이·금정산 북문 산행 (Beomeosa Temple)', url: '/posts/busan-beomeosa-temple-guide-bus-90-templestay-geumjeongsan-hike-geumjeong-gu.html' },
     { slug: 'seoul-gwangjang-market-guide-bindaetteok-food-alley-jongno-5-ga-jongno', title: '🥟 서울 광장시장 가이드: 빈대떡·먹자골목 영업시간·종로5가역 (Gwangjang Market)', url: '/posts/seoul-gwangjang-market-guide-bindaetteok-food-alley-jongno-5-ga-jongno.html' },
-    { slug: 'busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu', title: '📚 부산 보수동 책방골목 가이드: 헌책방·문화관·자갈치역 (Bosu-dong Book Street)', url: '/posts/busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu.html' }
+    { slug: 'busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu', title: '📚 부산 보수동 책방골목 가이드: 헌책방·문화관·자갈치역 (Bosu-dong Book Street)', url: '/posts/busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu.html' },
+    { slug: 'seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu', title: '🏛️ 서울 동대문디자인플라자(DDP) 가이드: 자하 하디드 건축·전시·야경·동대문역사문화공원역 (DDP)', url: '/posts/seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

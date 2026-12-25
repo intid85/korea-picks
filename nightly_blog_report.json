@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated_at_kst": "2026-12-25T00:15:03+09:00",
+  "date": "2026-12-26",
+  "generated_at_kst": "2026-12-26T00:12:00+09:00",
   "posts": [
     {
       "n": 1,
@@ -8,7 +8,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-25 00:06 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-26 00:03 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
     },
     {
       "n": 2,
@@ -24,38 +24,37 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-25 00:06 KST)"
+      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-26 00:03 KST)"
     },
     {
       "n": 4,
       "site": "koreapicks.co.kr",
       "category": "✈️ Korea Travel & Packing",
       "skipped": false,
-      "city": "Busan",
+      "city": "Seoul",
       "district": "Jung-gu",
-      "slug": "busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu",
-      "title": "Bosu-dong Book Street Guide: Historic Bookstores, Cultural Center & Jagalchi Access (Busan)",
-      "live_url": "https://koreapicks.co.kr/posts/busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu.html",
+      "slug": "seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu",
+      "title": "Dongdaemun Design Plaza (DDP) Guide: Zaha Hadid Architecture, Hours & Night Views (Seoul)",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu.html",
       "http_status": 200,
       "photos_count": 6,
-      "photo_source": "Korea Tourism Organization (KTO) official photos: contentId 1608633 (all 6 photos KOGL Type 1: orange street sign entrance, outdoor book tables, storefront stacks, Segi Seojeok bookstore, narrow alley view with church spire, picture-book tea cafe sign)",
+      "photo_source": "Korea Tourism Organization (KTO) official photos: contentId 2470006 (all 6 photos KOGL Type 1: upper aluminum facade & Oullim Square, Eulji-ro exterior, iconic white spiral staircase, DDP Showroom winter tree & interactive wall, Design Lab red-heart stairs, yellow geometric Museum Ramp)",
       "affiliate_links": {
         "amazon_count": 0,
         "travelpayouts_marker": "795736",
         "travelpayouts_count": 6,
         "verified_by_regex_only": true
       },
-      "supabase_comments_added": 3,
+      "supabase_comments_added": 2,
       "supabase_ratings": [
         5,
-        4,
-        5
+        4
       ],
-      "drive_folder_url": "https://drive.google.com/drive/folders/1cJ1ahe-ku1ZYYmMJ8xCrZfTy0qQCL47T",
-      "drive_html_url": "https://drive.google.com/file/d/1IvAQDmymt49iSeGt05QGTtEu-ecEio3X/view?usp=drivesdk",
-      "drive_summary_doc_url": "https://docs.google.com/document/d/1q5Q1WNgJaHe72FAiWGHgapmfpDn6gfSCqYEhT6t2M0w/edit?usp=drivesdk",
-      "git_commit_origin": "373abec",
-      "git_commit_root": "92cd1f2",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1M7et9S7AEjXGy1gk1vo99BFKVqBCyBqP",
+      "drive_html_url": "https://drive.google.com/file/d/1RRbSPdhJpNnkstNtNDvQB7VhvVB4EOQW/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://docs.google.com/document/d/1ZbmCS8SyGAQw9Ui7DQs6cpZUwpbmwIo6RYAgCXZ3djY/edit?usp=drivesdk",
+      "git_commit_origin": "8e18a2b",
+      "git_commit_root": "63f3589",
       "indexing_status": "pending_browser",
       "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml)."
     }
@@ -63,6 +62,6 @@
   "summary": {
     "published_count": 1,
     "skipped_count": 3,
-    "next_comment_cycle": 2
+    "next_comment_cycle": 4
   }
 }

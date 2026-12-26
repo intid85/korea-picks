@@ -311,7 +311,7 @@ a:hover {
   color: #cbd5e1;
 }
 
-/* Hero Quick Jump Console */
+/* Hero side card (board / partner buttons) */
 .hero-console-card {
   background: rgba(15, 23, 42, 0.78);
   border: 1px solid rgba(148, 163, 184, 0.25);
@@ -319,44 +319,9 @@ a:hover {
   padding: 18px 20px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  align-self: center;
   backdrop-filter: blur(8px);
-}
-
-.console-title {
-  font-size: 0.96rem;
-  font-weight: 800;
-  color: #f8fafc;
-  margin-bottom: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.console-hot-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 8px 0 12px;
-}
-
-.hot-country-chip {
-  background: rgba(255, 255, 255, 0.1);
-  color: #f1f5f9;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 999px;
-  padding: 4px 10px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-  text-decoration: none !important;
-  transition: all 0.15s;
-}
-
-.hot-country-chip:hover {
-  background: var(--royal-600);
-  border-color: var(--royal-500);
-  color: #ffffff;
 }
 
 /* Search & Filter Control Bar */
@@ -1264,10 +1229,4 @@ a:hover {
     flex: 1 1 160px;
     width: auto;
   }
-}
-
-/* 출장국가 퀵 점프 숨김 동안: 오른쪽 카드가 늘어나 빈 공간이 생기지 않게 내용 높이만큼만 차지 */
-.hero-console-card:has(> [hidden]) {
-  align-self: start;
-  justify-content: flex-start;
 }

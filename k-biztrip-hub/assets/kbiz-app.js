@@ -422,25 +422,6 @@
         applyFilter();
       });
     });
-
-    $$('[data-quick-country]').forEach((chip) => {
-      chip.addEventListener('click', (e) => {
-        e.preventDefault();
-        const targetCode = chip.dataset.quickCountry;
-        $$('.continent-tab').forEach((t) => t.classList.remove('active'));
-        const allTab = $('.continent-tab[data-region="all"]');
-        if (allTab) allTab.classList.add('active');
-        currentContinent = 'all';
-        if (searchInput) searchInput.value = '';
-        applyFilter();
-        const card = $(`#country-${targetCode}`);
-        if (card) {
-          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          card.style.boxShadow = '0 0 0 3px #2563eb';
-          setTimeout(() => { card.style.boxShadow = ''; }, 2200);
-        }
-      });
-    });
   }
 
   /* 2. Render Recent Board Preview on Index */

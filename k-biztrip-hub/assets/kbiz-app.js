@@ -24,11 +24,11 @@
   const isAdmin = () => LS('kbiz_admin') === true;
 
   const CAT_LABELS = {
-    transport: '🚗 현지 차량·기사·통역',
-    stay: '🏨 공단·출장지 숙소·맛집',
-    visa: '🛂 비자·세관·입국 팁',
-    biz: '💼 현지 비즈니스·파트너',
-    qna: '💬 자유 질문·소통'
+    transport: '현지 차량·기사·통역',
+    stay: '공단·출장지 숙소·맛집',
+    visa: '비자·세관·입국 팁',
+    biz: '현지 비즈니스·파트너',
+    qna: '자유 질문·소통'
   };
 
   const COUNTRY_NAMES = {
@@ -437,7 +437,7 @@
           <div class="post-badges">
             <span class="badge-country">${esc(COUNTRY_NAMES[p.country] || p.country)}</span>
             <span class="badge-cat">${esc(CAT_LABELS[p.cat] || p.cat)}</span>
-            ${p.city ? `<span class="badge-city">📍 ${esc(p.city)}</span>` : ''}
+            ${p.city ? `<span class="badge-city">${esc(p.city)}</span>` : ''}
           </div>
           <span>${esc(p.author)} · ${esc(p.date)}</span>
         </div>
@@ -498,18 +498,18 @@
       <article class="post-card ${p.pinned ? 'pinned-post' : ''}">
         <div class="post-meta-top">
           <div class="post-badges">
-            ${p.pinned ? '<span class="badge-cat" style="background:#fef3c7;color:#92400e;border-color:#fde68a;">📌 필독</span>' : ''}
+            ${p.pinned ? '<span class="badge-cat" style="background:#fef3c7;color:#92400e;border-color:#fde68a;">필독</span>' : ''}
             <span class="badge-country">${esc(COUNTRY_NAMES[p.country] || p.country)}</span>
             <span class="badge-cat">${esc(CAT_LABELS[p.cat] || p.cat)}</span>
-            ${p.city ? `<span class="badge-city">📍 ${esc(p.city)}</span>` : ''}
+            ${p.city ? `<span class="badge-city">${esc(p.city)}</span>` : ''}
           </div>
-          <span>✍ ${esc(p.author)} · ${esc(p.date)}</span>
+          <span>${esc(p.author)} · ${esc(p.date)}</span>
         </div>
         <h3 class="post-title">${esc(p.title)}</h3>
         <p class="post-body">${esc(p.body)}</p>
         <div class="post-actions">
           <button class="action-chip ${liked ? 'liked' : ''}" data-like-id="${esc(p.id)}">♥ 도움됨 ${p.likes || 0}</button>
-          <button class="action-chip" data-toggle-reply="${realIdx}">💬 댓글 ${replies.length}</button>
+          <button class="action-chip" data-toggle-reply="${realIdx}">댓글 ${replies.length}</button>
           <button class="action-chip" data-del-post="${realIdx}">🗑 삭제</button>
         </div>
         <div class="replies-box" id="replyBox-${realIdx}">
@@ -592,16 +592,16 @@
           </div>
           <div style="font-size:0.78rem;color:#2563eb;font-weight:700;margin-bottom:4px;">${esc(p.name)}</div>
           <h3 style="font-size:1.02rem;font-weight:800;color:#0f172a;margin:0 0 8px;">${esc(p.title)}</h3>
-          <div class="cities-bar" style="margin-bottom:8px;">📍 <strong>서비스 지역:</strong> ${esc(p.area)}</div>
+          <div class="cities-bar" style="margin-bottom:8px;"><strong>서비스 지역:</strong> ${esc(p.area)}</div>
           <p style="font-size:0.84rem;color:#475569;margin:0 0 10px;">${esc(p.desc)}</p>
         </div>
         <div>
           <div style="background:#f8fafc;border:1px solid #e2e8f0;padding:8px 10px;border-radius:7px;font-size:0.8rem;font-weight:700;color:#0f172a;margin-bottom:10px;">
-            💰 ${esc(p.price)}
+            ${esc(p.price)}
           </div>
           <div style="display:flex;gap:6px;">
             <a class="btn btn-royal" style="flex:1;padding:8px 10px;font-size:0.8rem;" href="mailto:duckcheonkorea@gmail.com?subject=${encodeURIComponent('[K-비즈트립 파트너 입점/제휴 문의] ' + p.name)}">
-              ${p.sample ? '📩 이 자리 입점·광고 문의' : '📩 제휴·견적 문의'}
+              ${p.sample ? '이 자리 입점·광고 문의' : '제휴·견적 문의'}
             </a>
             ${isAdmin() ? `<button class="btn btn-outline" data-del-partner="${idx}" style="padding:8px 10px;font-size:0.8rem;">삭제</button>` : ''}
           </div>

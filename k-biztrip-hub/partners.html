@@ -18,8 +18,13 @@
   <meta property="og:url" content="https://haninweb.co.kr/partners.html" />
   <meta property="og:image" content="https://haninweb.co.kr/assets/og-kbiztrip.svg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="assets/kbiz-styles.css?v=20261226b" />
-  <link rel="stylesheet" href="assets/kbiz-ads.css?v=20261226b" />
+  <link rel="preload" as="image" href="assets/img/hero-partners-m.webp" type="image/webp" media="(max-width: 767px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/img/hero-partners.webp" type="image/webp" media="(min-width: 768px)" fetchpriority="high" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/kbiz-styles.css?v=20261226c" />
+  <link rel="stylesheet" href="assets/kbiz-ads.css?v=20261226c" />
+  <link rel="stylesheet" href="assets/kbiz-redesign.css?v=20261226c" />
   <script src="https://emrldtp.cc/NTkxMjc3.js?t=591277" async></script>
   <!-- Google Search Central JSON-LD Graph -->
   <script type="application/ld+json">
@@ -58,8 +63,8 @@
 <div class="top-util-bar">
   <div class="container top-util-inner">
     <div class="util-badges">
-      <span class="util-pill">🌐 전 세계 30개국 해외출장 · 주재원 · 교민 포털</span>
-      <span class="util-pill live-green">● LIVE 한인웹 검증 디렉토리 &amp; 신흥국 자체 게시판</span>
+      <span class="util-pill">전 세계 30개국 해외출장 · 주재원 · 교민 포털</span>
+      <span class="util-pill live-green">LIVE 한인웹 검증 디렉토리 &amp; 신흥국 자체 게시판</span>
     </div>
     <div class="util-right">
       <button class="util-btn" data-member-btn>출장자 간편 닉네임 설정</button>
@@ -77,9 +82,9 @@
       </span>
     </a>
     <nav class="main-nav" aria-label="주요 메뉴">
-      <a class="nav-item " href="index.html">🌍 30개국 한인웹 디렉토리</a>
-      <a class="nav-item nav-item-board " href="board.html">🟢 국가별 출장·교민 게시판</a>
-      <a class="nav-item nav-item-partner active" href="partners.html">🤝 현지 통역·렌트카·파트너</a>
+      <a class="nav-item " href="index.html">30개국 한인웹 디렉토리</a>
+      <a class="nav-item nav-item-board " href="board.html">국가별 출장·교민 게시판</a>
+      <a class="nav-item nav-item-partner active" href="partners.html">현지 통역·렌트카·파트너</a>
     </nav>
   </div>
 </header>
@@ -90,25 +95,25 @@
     <span aria-current="page">현지 통역·렌트카·숙소·비즈니스 파트너 홍보관</span>
   </nav>
 
-  <div style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);color:#fff;padding:24px 26px;border-radius:14px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
+  <div class="page-hero page-hero-partners" style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);color:#fff;padding:24px 26px;border-radius:14px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
     <div style="max-width:760px;">
-      <span class="util-pill" style="display:inline-block;margin-bottom:8px;">🤝 VERIFIED GLOBAL HANIN B2B PARTNERS</span>
+      <span class="util-pill" style="display:inline-block;margin-bottom:8px;">VERIFIED GLOBAL HANIN B2B PARTNERS</span>
       <h1 style="font-size:1.55rem;font-weight:800;margin:0 0 6px;">해외 현지 한인 업체 (통역·렌트카·숙소·회계/법무) 홍보관</h1>
       <p style="margin:0;font-size:0.88rem;color:#cbd5e1;">출장지에서 검증된 한인 기사/렌트카, 기술통역, 한식 레지던스, 회계/법무/물류 파트너를 찾으세요. <b>Sample Ad Slot (입점·배너 홍보 예시)</b>으로 표시된 카드는 입점 예시이며, 모든 업체 등록은 운영진 검증 후 게시됩니다.</p>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;">
-      <a class="btn btn-amber" href="mailto:duckcheonkorea@gmail.com?subject=%5BK-%EB%B9%84%EC%A6%88%ED%8A%B8%EB%A6%BD%20%ED%97%88%EB%B8%8C%5D%20%ED%98%84%EC%A7%80%20%EC%97%85%EC%B2%B4%20%EB%93%B1%EB%A1%9D%C2%B7%EA%B4%91%EA%B3%A0%20%EB%AC%B8%EC%9D%98">📩 현지 업체 등록·광고 문의 (duckcheonkorea@gmail.com)</a>
-      <button class="btn btn-emerald" id="adminAddPartnerBtn" data-open-modal="partnerModal" style="display:none;">🔒 + Admin: 제휴업체 직접 등록</button>
+      <a class="btn btn-amber" href="mailto:duckcheonkorea@gmail.com?subject=%5BK-%EB%B9%84%EC%A6%88%ED%8A%B8%EB%A6%BD%20%ED%97%88%EB%B8%8C%5D%20%ED%98%84%EC%A7%80%20%EC%97%85%EC%B2%B4%20%EB%93%B1%EB%A1%9D%C2%B7%EA%B4%91%EA%B3%A0%20%EB%AC%B8%EC%9D%98">현지 업체 등록·광고 문의 (duckcheonkorea@gmail.com)</a>
+      <button class="btn btn-emerald" id="adminAddPartnerBtn" data-open-modal="partnerModal" style="display:none;">+ Admin: 제휴업체 직접 등록</button>
     </div>
   </div>
 
   <div class="directory-toolbar" style="margin-top:0;">
     <div class="continent-tabs">
       <button class="continent-tab active" data-partner-filter="all">전체 파트너 슬롯</button>
-      <button class="continent-tab" data-partner-filter="premium">⭐ Premium 추천 슬롯</button>
-      <button class="continent-tab" data-partner-filter="transport">🚗 공단 렌트카·기사·통역</button>
-      <button class="continent-tab" data-partner-filter="stay">🏨 비즈니스 한인호텔·도시락</button>
-      <button class="continent-tab" data-partner-filter="consulting">💼 법인설립·회계·비자·물류</button>
+      <button class="continent-tab" data-partner-filter="premium">Premium 추천 슬롯</button>
+      <button class="continent-tab" data-partner-filter="transport">공단 렌트카·기사·통역</button>
+      <button class="continent-tab" data-partner-filter="stay">비즈니스 한인호텔·도시락</button>
+      <button class="continent-tab" data-partner-filter="consulting">법인설립·회계·비자·물류</button>
     </div>
   </div>
 
@@ -119,7 +124,7 @@
 <div class="kb-modal-backdrop" id="partnerModal">
   <div class="kb-modal-card">
     <button class="kb-modal-close" aria-label="닫기">×</button>
-    <h2 style="margin:0 0 12px;font-size:1.18rem;color:#0f172a;">🔒 Admin 전용 — 현지 파트너 업체 등록</h2>
+    <h2 style="margin:0 0 12px;font-size:1.18rem;color:#0f172a;">Admin 전용 — 현지 파트너 업체 등록</h2>
     <form id="partnerForm" class="kb-form-grid">
       <div class="kb-field">
         <label>국가</label>
@@ -137,9 +142,9 @@
       <div class="kb-field">
         <label>업종 카테고리</label>
         <select class="search-input" name="cat">
-          <option value="transport">🚗 렌트카·기사·통역</option>
-          <option value="stay">🏨 한인호텔·게스트하우스·식당</option>
-          <option value="consulting">💼 회계·법무·비자·물류</option>
+          <option value="transport">렌트카·기사·통역</option>
+          <option value="stay">한인호텔·게스트하우스·식당</option>
+          <option value="consulting">회계·법무·비자·물류</option>
         </select>
       </div>
       <div class="kb-field">
@@ -174,7 +179,7 @@
     <div class="footer-col">
       <b>K-비즈트립 &amp; 한인웹 허브 (K-BizTrip &amp; Global Hanin Hub)</b>
       <p>전 세계 30개 핵심 출장국의 대표 한인 커뮤니티(인니웹·비나한인·베를린리포트·미씨USA·라디오코리아 등) 바로가기와 폴란드·헝가리·인도·멕시코·사우디 등 신흥 출장지 실전 게시판을 제공하는 대한민국 해외출장자·주재원 전용 비즈니스 포털입니다.</p>
-      <p style="margin-top:8px;">📩 현지 업체(통역·렌트카·숙소·법무/회계) 제휴 및 배너 입점 문의: <a href="mailto:duckcheonkorea@gmail.com" style="color:#93c5fd;font-weight:700;">duckcheonkorea@gmail.com</a></p>
+      <p style="margin-top:8px;">현지 업체(통역·렌트카·숙소·법무/회계) 제휴 및 배너 입점 문의: <a href="mailto:duckcheonkorea@gmail.com" style="color:#93c5fd;font-weight:700;">duckcheonkorea@gmail.com</a></p>
     </div>
     <div class="footer-col">
       <b>바로가기 &amp; 사이트 정보</b>
@@ -186,18 +191,19 @@
       </ul>
     </div>
   </div>
-  <div class="container" style="margin-top:18px;padding:14px 16px;background:rgba(15,23,42,0.75);border:1px solid #1e293b;border-radius:10px;font-size:0.8rem;color:#cbd5e1;line-height:1.7;">
+  <div class="container footer-biz" style="margin-top:18px;padding:14px 16px;background:rgba(15,23,42,0.75);border:1px solid #1e293b;border-radius:10px;font-size:0.8rem;color:#cbd5e1;line-height:1.7;">
     <div style="font-weight:700;color:#f8fafc;margin-bottom:4px;">사업자 정보 (네이버 검색광고·공정거래위원회 표준 고시)</div>
     <div>상호명: <strong>주식회사 덕천산업</strong> &nbsp;|&nbsp; 대표자: <strong>이한성</strong> &nbsp;|&nbsp; 사업자등록번호: <strong>769-81-02426</strong> &nbsp;|&nbsp; 대표전화: <strong>070-7405-9676</strong></div>
     <div>사업장 소재지: 경기도 평택시 유천2길 21-4 (합정동) &nbsp;|&nbsp; 이메일 및 제휴·광고 문의: <a href="mailto:duckcheonkorea@gmail.com" style="color:#93c5fd;text-decoration:underline;">duckcheonkorea@gmail.com</a></div>
     <div style="font-size:0.74rem;color:#94a3b8;margin-top:4px;">본 사이트(K-비즈트립 &amp; 한인웹 허브)는 주식회사 덕천산업이 운영하는 해외출장·교민 커뮤니티 디렉토리 및 비즈니스 정보 포털입니다.</div>
   </div>
+  <div class="container footer-credits"><b>사진 출처</b> · Photos on <a href="https://unsplash.com/?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>: <a href="https://unsplash.com/@unsplashbydan?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Daniel</a>, <a href="https://unsplash.com/@blakeguidry?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Blake Guidry</a>, <a href="https://unsplash.com/@rockstaar_?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Rock Staar</a>, <a href="https://unsplash.com/@rafli_raihan?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Rafli Raihan</a>, <a href="https://unsplash.com/@peterng1618?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Peter Nguyen</a>, <a href="https://unsplash.com/@andresgarcia?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Andres Garcia</a>, <a href="https://unsplash.com/@joshuakettle?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Joshua Kettle</a></div>
   <div class="container footer-bottom">
     <span>© 2026 K-BizTrip &amp; Global Hanin Hub. Verified in Seoul, South Korea (KST).</span>
     <span>Last Verified: <time datetime="2026-10-28">2026-10-28</time></span>
   </div>
 </footer>
-<script src="assets/kbiz-app.js?v=20261226b"></script>
-<script src="assets/kbiz-tracker.js?v=20261226b" defer></script>
+<script src="assets/kbiz-app.js?v=20261226c"></script>
+<script src="assets/kbiz-tracker.js?v=20261226c" defer></script>
 </body>
 </html>

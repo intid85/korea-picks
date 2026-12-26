@@ -18,8 +18,13 @@
   <meta property="og:url" content="https://haninweb.co.kr/" />
   <meta property="og:image" content="https://haninweb.co.kr/assets/og-kbiztrip.svg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="assets/kbiz-styles.css?v=20261226b" />
-  <link rel="stylesheet" href="assets/kbiz-ads.css?v=20261226b" />
+  <link rel="preload" as="image" href="assets/img/hero-home-m.webp" type="image/webp" media="(max-width: 767px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/img/hero-home.webp" type="image/webp" media="(min-width: 768px)" fetchpriority="high" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/kbiz-styles.css?v=20261226c" />
+  <link rel="stylesheet" href="assets/kbiz-ads.css?v=20261226c" />
+  <link rel="stylesheet" href="assets/kbiz-redesign.css?v=20261226c" />
   <script src="https://emrldtp.cc/NTkxMjc3.js?t=591277" async></script>
   <!-- Google Search Central JSON-LD Graph -->
   <script type="application/ld+json">
@@ -266,8 +271,8 @@
 <div class="top-util-bar">
   <div class="container top-util-inner">
     <div class="util-badges">
-      <span class="util-pill">🌐 전 세계 30개국 해외출장 · 주재원 · 교민 포털</span>
-      <span class="util-pill live-green">● LIVE 한인웹 검증 디렉토리 &amp; 신흥국 자체 게시판</span>
+      <span class="util-pill">전 세계 30개국 해외출장 · 주재원 · 교민 포털</span>
+      <span class="util-pill live-green">LIVE 한인웹 검증 디렉토리 &amp; 신흥국 자체 게시판</span>
     </div>
     <div class="util-right">
       <button class="util-btn" data-member-btn>출장자 간편 닉네임 설정</button>
@@ -285,9 +290,9 @@
       </span>
     </a>
     <nav class="main-nav" aria-label="주요 메뉴">
-      <a class="nav-item active" href="index.html">🌍 30개국 한인웹 디렉토리</a>
-      <a class="nav-item nav-item-board " href="board.html">🟢 국가별 출장·교민 게시판</a>
-      <a class="nav-item nav-item-partner " href="partners.html">🤝 현지 통역·렌트카·파트너</a>
+      <a class="nav-item active" href="index.html">30개국 한인웹 디렉토리</a>
+      <a class="nav-item nav-item-board " href="board.html">국가별 출장·교민 게시판</a>
+      <a class="nav-item nav-item-partner " href="partners.html">현지 통역·렌트카·파트너</a>
     </nav>
   </div>
 </header>
@@ -313,7 +318,7 @@
 <section class="portal-hero">
   <div class="container hero-grid">
     <div>
-      <div class="hero-eyebrow">✈️ 대한민국 직장인 · 엔지니어 · 바이어 · 주재원 필수 북마크</div>
+      <div class="hero-eyebrow"> 대한민국 직장인 · 엔지니어 · 바이어 · 주재원 필수 북마크</div>
       <h1 class="hero-title">전 세계 30개국 대표 한인 사이트 총정리 &amp; 신흥 출장국 실전 게시판</h1>
       <p class="hero-desc">인도네시아 갈 땐 <b>인니웹</b>, 베트남은 <b>비나한인·베한타임즈</b>, 독일은 <b>베를린리포트</b>, 미국은 <b>라디오코리아·미씨USA</b>! 각 나라별 검증된 대표 한인 커뮤니티를 원클릭으로 연결하고, 마땅한 커뮤니티가 없던 <b>폴란드·헝가리·인도·멕시코·사우디·체코</b>는 자체 실전 게시판을 직접 운영합니다.</p>
       <div class="hero-metrics">
@@ -325,9 +330,20 @@
     </div>
     <div class="hero-console-card">
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:0;">
-        <a class="btn btn-emerald" style="flex:1;" href="board.html">🟢 국가별 출장·통역 게시판 가기</a>
-        <a class="btn btn-amber" style="flex:1;" href="partners.html">🤝 현지 렌트카·통역 업체 보기</a>
+        <a class="btn btn-emerald" style="flex:1;" href="board.html">국가별 출장·통역 게시판 가기</a>
+        <a class="btn btn-amber" style="flex:1;" href="partners.html">현지 렌트카·통역 업체 보기</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="dest-strip" aria-label="주요 출장 도시">
+  <div class="container">
+    <div class="dest-grid">
+      <figure class="dest-item"><img src="assets/img/dest-jakarta.webp" alt="인도네시아 자카르타 도심 스카이라인" width="900" height="506" loading="lazy" decoding="async" /><figcaption><small>Indonesia</small>자카르타</figcaption></figure>
+      <figure class="dest-item"><img src="assets/img/dest-saigon.webp" alt="베트남 호치민 사이공 스카이라인" width="900" height="506" loading="lazy" decoding="async" /><figcaption><small>Vietnam</small>호치민</figcaption></figure>
+      <figure class="dest-item"><img src="assets/img/dest-warsaw.webp" alt="폴란드 바르샤바 스카이라인" width="900" height="675" loading="lazy" decoding="async" /><figcaption><small>Poland</small>바르샤바</figcaption></figure>
+      <figure class="dest-item"><img src="assets/img/dest-madrid.webp" alt="스페인 마드리드 도심 전경" width="900" height="598" loading="lazy" decoding="async" /><figcaption><small>Spain</small>마드리드</figcaption></figure>
     </div>
   </div>
 </section>
@@ -344,7 +360,7 @@
       <a href="#directory-section">1. 30개국 디렉토리</a>
       <a href="#recent-board-section">2. 실시간 출장 게시판</a>
       <a href="#faq-section">3. 자주 묻는 질문</a>
-      <a href="#banner-ads">📣 업체 배너 광고</a>
+      <a href="#banner-ads">업체 배너 광고</a>
     </span>
   </div>
 
@@ -352,21 +368,21 @@
   <section id="directory-section" class="section-block" style="margin-top:14px;">
     <div class="directory-toolbar">
       <div class="toolbar-top">
-        <input id="countrySearch" class="search-input" type="search" placeholder="🔍 국가명, 출장 도시/공단(예: 치카랑, 박닌, 브로츠와프, 구르가온, 조지아, 몬테레이) 또는 사이트명(인니웹, 비나한인) 검색..." aria-label="국가 및 공단 검색" />
+        <input id="countrySearch" class="search-input" type="search" placeholder="국가명, 출장 도시/공단(예: 치카랑, 박닌, 브로츠와프, 구르가온, 조지아, 몬테레이) 또는 사이트명(인니웹, 비나한인) 검색..." aria-label="국가 및 공단 검색" />
         <div style="font-size:0.85rem;font-weight:800;color:#0f172a;white-space:nowrap;padding:0 6px;">
           표시 국가: <span id="countryCount" style="color:#2563eb;">30</span>개국
         </div>
         <a class="btn btn-emerald" href="board.html">+ 출장 질문 / 통역 구하기</a>
       </div>
       <div class="continent-tabs" role="tablist" aria-label="대륙별 필터">
-        <button class="continent-tab active" data-region="all">🌍 전체 (30개국)</button>
-        <button class="continent-tab" data-region="sea">🌴 동남아 (7)</button>
-        <button class="continent-tab" data-region="nea">🏯 동북아 (4)</button>
-        <button class="continent-tab" data-region="americas">🗽 북미·중남미 (4)</button>
-        <button class="continent-tab" data-region="europe">🏰 유럽·배터리·방산 (8)</button>
-        <button class="continent-tab" data-region="india_me">🕌 인도·중동·중앙아 (5)</button>
-        <button class="continent-tab" data-region="oceania">🦘 오세아니아 (2)</button>
-        <button class="continent-tab tab-board-only" data-region="ownboard">🟢 자체 게시판 특화국 (11)</button>
+        <button class="continent-tab active" data-region="all">전체 (30개국)</button>
+        <button class="continent-tab" data-region="sea">동남아 (7)</button>
+        <button class="continent-tab" data-region="nea">동북아 (4)</button>
+        <button class="continent-tab" data-region="americas">북미·중남미 (4)</button>
+        <button class="continent-tab" data-region="europe">유럽·배터리·방산 (8)</button>
+        <button class="continent-tab" data-region="india_me">인도·중동·중앙아 (5)</button>
+        <button class="continent-tab" data-region="oceania">오세아니아 (2)</button>
+        <button class="continent-tab tab-board-only" data-region="ownboard">자체 게시판 특화국 (11)</button>
       </div>
     </div>
 
@@ -386,44 +402,44 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 자카르타 SCBD · 치카랑(MM2100/델타실리콘) · 브카시 · 카라왕 · 수라바야
+              <strong>주요 출장지·공단:</strong> 자카르타 SCBD · 치카랑(MM2100/델타실리콘) · 브카시 · 카라왕 · 수라바야
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 인니웹 (Indoweb)</div>
+                <div class="site-link-title">인니웹 (Indoweb)</div>
                 <div class="site-desc-sub" title="인도네시아 부동의 1위 한인 커뮤니티 (구인구직·중고·기사/통역·생활정보)">인도네시아 부동의 1위 한인 커뮤니티 (구인구직·중고·기사/통역·생활정보)</div>
               </div>
               <a class="btn-visit-site" href="https://www.indoweb.org" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 도코몽고 (TokoMonggo)</div>
+                <div class="site-link-title">도코몽고 (TokoMonggo)</div>
                 <div class="site-desc-sub" title="인니 한인 온라인 장터 &amp; 현지 식자재·생활용품 배달 포털">인니 한인 온라인 장터 &amp; 현지 식자재·생활용품 배달 포털</div>
               </div>
               <a class="btn-visit-site" href="https://tokomonggo.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 한인포스트 (Haninpost)</div>
+                <div class="site-link-title">한인포스트 (Haninpost)</div>
                 <div class="site-desc-sub" title="인도네시아 한인 동포신문 &amp; 현지 노동법·비자·경제 뉴스">인도네시아 한인 동포신문 &amp; 현지 노동법·비자·경제 뉴스</div>
               </div>
               <a class="btn-visit-site" href="https://www.haninpost.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=ID">
-                💬 인도네시아 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                인도네시아 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab, Gojek, WhatsApp (기사·비즈니스 필수)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>e-VOA (도착비자 30일) / 공장 작업 시 상용비자 필수</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V (C/F 한국형 동일) · 시차 -2시간 (자카르타)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+62-21-2967-2580 (주인도네시아 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab, Gojek, WhatsApp (기사·비즈니스 필수)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>e-VOA (도착비자 30일) / 공장 작업 시 상용비자 필수</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V (C/F 한국형 동일) · 시차 -2시간 (자카르타)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+62-21-2967-2580 (주인도네시아 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -441,44 +457,44 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 하노이 · 박닌 · 타이응우옌 · 하이퐁 · 호치민 · 빈증 · 동나이
+              <strong>주요 출장지·공단:</strong> 하노이 · 박닌 · 타이응우옌 · 하이퐁 · 호치민 · 빈증 · 동나이
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 비나한인 (VinaHanin)</div>
+                <div class="site-link-title">비나한인 (VinaHanin)</div>
                 <div class="site-desc-sub" title="베트남 호치민·하노이 한인 생활·비즈니스·공단 입주 정보 총괄">베트남 호치민·하노이 한인 생활·비즈니스·공단 입주 정보 총괄</div>
               </div>
               <a class="btn-visit-site" href="https://www.vinahanin.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 베한타임즈 (VietHanTimes)</div>
+                <div class="site-link-title">베한타임즈 (VietHanTimes)</div>
                 <div class="site-desc-sub" title="베트남 대표 한인 신문 · 현지 경제/법률/부동산/구인구직">베트남 대표 한인 신문 · 현지 경제/법률/부동산/구인구직</div>
               </div>
               <a class="btn-visit-site" href="https://www.viethantimes.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 신짜오베트남 (ChaoVietnam)</div>
+                <div class="site-link-title">신짜오베트남 (ChaoVietnam)</div>
                 <div class="site-desc-sub" title="교민 잡지 · 호치민/하노이 한인 업소록 및 출장 생활 가이드">교민 잡지 · 호치민/하노이 한인 업소록 및 출장 생활 가이드</div>
               </div>
               <a class="btn-visit-site" href="https://www.chaovietnam.co.kr" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=VN">
-                💬 베트남 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                베트남 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab, Zalo (베트남 국민 메신저), Google 번역</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 45일 / E-Visa 90일 (복수 입국 가능)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V (A/C/F 한국 코드 그대로 사용) · 시차 -2시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+84-24-3771-0404 (하노이) / +84-28-3824-8531 (호치민)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab, Zalo (베트남 국민 메신저), Google 번역</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 45일 / E-Visa 90일 (복수 입국 가능)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V (A/C/F 한국 코드 그대로 사용) · 시차 -2시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+84-24-3771-0404 (하노이) / +84-28-3824-8531 (호치민)</span></div>
             </div>
           </div>
         </article>
@@ -496,37 +512,37 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 마닐라(BGC·마카티) · 클락/앙헬레스 · 바탕가스/카비테 공단 · 세부
+              <strong>주요 출장지·공단:</strong> 마닐라(BGC·마카티) · 클락/앙헬레스 · 바탕가스/카비테 공단 · 세부
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 필고 (Philgo)</div>
+                <div class="site-link-title">필고 (Philgo)</div>
                 <div class="site-desc-sub" title="필리핀 최대 한인 커뮤니티 (실시간 질문·구인구직·렌트카·장터)">필리핀 최대 한인 커뮤니티 (실시간 질문·구인구직·렌트카·장터)</div>
               </div>
               <a class="btn-visit-site" href="https://www.philgo.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 필리핀올 (Philall)</div>
+                <div class="site-link-title">필리핀올 (Philall)</div>
                 <div class="site-desc-sub" title="마닐라·클락·세부 한인 포털 및 현지 업소록">마닐라·클락·세부 한인 포털 및 현지 업소록</div>
               </div>
               <a class="btn-visit-site" href="https://www.philall.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=PH">
-                💬 필리핀 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                필리핀 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab (택시 필수), Viber, GCash</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 30일 (출국 전 eTravel QR 등록 필수)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V 60Hz (A타입 110V 모양 돼지코 어댑터 필수) · 시차 -1시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+63-2-8856-9210 (주필리핀 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab (택시 필수), Viber, GCash</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 30일 (출국 전 eTravel QR 등록 필수)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V 60Hz (A타입 110V 모양 돼지코 어댑터 필수) · 시차 -1시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+63-2-8856-9210 (주필리핀 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -544,37 +560,37 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 방콕(아속·통로) · 촌부리 · 라용(EEC 동부해안공단) · 시라차
+              <strong>주요 출장지·공단:</strong> 방콕(아속·통로) · 촌부리 · 라용(EEC 동부해안공단) · 시라차
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 한아시아 태국 (Hanasia)</div>
+                <div class="site-link-title">한아시아 태국 (Hanasia)</div>
                 <div class="site-desc-sub" title="태국 교민 커뮤니티 · 방콕/파타야/시라차 구인구직·부동산·통역">태국 교민 커뮤니티 · 방콕/파타야/시라차 구인구직·부동산·통역</div>
               </div>
               <a class="btn-visit-site" href="https://www.hanasia.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 교민잡지 (KyominThai)</div>
+                <div class="site-link-title">교민잡지 (KyominThai)</div>
                 <div class="site-desc-sub" title="태국 대표 한인 매거진 &amp; 현지 한인 업소록·생활정보">태국 대표 한인 매거진 &amp; 현지 한인 업소록·생활정보</div>
               </div>
               <a class="btn-visit-site" href="https://www.kyominthai.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=TH">
-                💬 태국 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                태국 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab, Bolt, LINE (태국 비즈니스 1위 메신저)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (한-태 사증면제협정)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V 50Hz (한국형 2구 플러그 호환) · 시차 -2시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+66-2-481-6000 (주태국 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab, Bolt, LINE (태국 비즈니스 1위 메신저)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (한-태 사증면제협정)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V 50Hz (한국형 2구 플러그 호환) · 시차 -2시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+66-2-481-6000 (주태국 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -592,37 +608,37 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 쿠알라룸푸르(몽키아라·암팡) · 페낭(반도체/전기전자) · 조호바루
+              <strong>주요 출장지·공단:</strong> 쿠알라룸푸르(몽키아라·암팡) · 페낭(반도체/전기전자) · 조호바루
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 마이코리안 (말레이시아 한인회)</div>
+                <div class="site-link-title">마이코리안 (말레이시아 한인회)</div>
                 <div class="site-desc-sub" title="말레이시아 공식 한인회 · 교민 생활정보·구인구직·비즈니스 소식">말레이시아 공식 한인회 · 교민 생활정보·구인구직·비즈니스 소식</div>
               </div>
               <a class="btn-visit-site" href="https://www.mykorean.org" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 월드코리안 동남아 섹션</div>
+                <div class="site-link-title">월드코리안 동남아 섹션</div>
                 <div class="site-desc-sub" title="말레이시아·아세안 한인 경제인 및 동포 뉴스">말레이시아·아세안 한인 경제인 및 동포 뉴스</div>
               </div>
               <a class="btn-visit-site" href="https://www.worldkorean.net" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=MY">
-                💬 말레이시아 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                말레이시아 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab, Touch &#x27;n Go eWallet, WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (입국 3일 전 MDAC 디지털 입국카드 등록 필수)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>240V (영국식 3구 G타입 멀티어댑터 필수) · 시차 -1시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+60-3-4251-2336 (주말레이시아 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab, Touch &#x27;n Go eWallet, WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (입국 3일 전 MDAC 디지털 입국카드 등록 필수)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>240V (영국식 3구 G타입 멀티어댑터 필수) · 시차 -1시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+60-3-4251-2336 (주말레이시아 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -640,30 +656,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 마리나베이 · 주롱혁신단지 · 탄종파가 · 창이 비즈니스 파크
+              <strong>주요 출장지·공단:</strong> 마리나베이 · 주롱혁신단지 · 탄종파가 · 창이 비즈니스 파크
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 한국촌 (Hankookchon)</div>
+                <div class="site-link-title">한국촌 (Hankookchon)</div>
                 <div class="site-desc-sub" title="싱가포르 대표 한인 포털 (렌트·구인구직·벼룩시장·비즈니스)">싱가포르 대표 한인 포털 (렌트·구인구직·벼룩시장·비즈니스)</div>
               </div>
               <a class="btn-visit-site" href="https://www.hankookchon.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=SG">
-                💬 싱가포르 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                싱가포르 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab, Zig (ComfortDelGro 택시), WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (입국 전 SG Arrival Card 온라인 제출 필수)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V (영국식 3구 G타입 어댑터 필수) · 시차 -1시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+65-6256-1188 (주싱가포르 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab, Zig (ComfortDelGro 택시), WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (입국 전 SG Arrival Card 온라인 제출 필수)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V (영국식 3구 G타입 어댑터 필수) · 시차 -1시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+65-6256-1188 (주싱가포르 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -679,31 +695,31 @@
               </div>
               <span class="badge-region">동남아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 캄보디아 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 캄보디아 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 프놈펜 · 시하누크빌 경제특구 · 칸달 공단
+              <strong>주요 출장지·공단:</strong> 프놈펜 · 시하누크빌 경제특구 · 칸달 공단
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 외교부 캄보디아 안전여행</div>
+                <div class="site-link-title">외교부 캄보디아 안전여행</div>
                 <div class="site-desc-sub" title="캄보디아 출장자 안전 공지 및 대사관 긴급 안내">캄보디아 출장자 안전 공지 및 대사관 긴급 안내</div>
               </div>
               <a class="btn-visit-site" href="https://www.0404.go.kr" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=KH">
-                💬 캄보디아 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                캄보디아 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Grab, PassApp (현지 툭툭/택시 호출), Telegram (비즈니스 필수)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>상용비자(E-class) 또는 e-Visa 사전/도착 발급 ($30~$35)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V (A/C/G 혼합, 한국형 220V 사용 가능) · 시차 -2시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+855-23-211-900 (주캄보디아 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Grab, PassApp (현지 툭툭/택시 호출), Telegram (비즈니스 필수)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>상용비자(E-class) 또는 e-Visa 사전/도착 발급 ($30~$35)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V (A/C/G 혼합, 한국형 220V 사용 가능) · 시차 -2시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+855-23-211-900 (주캄보디아 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -721,30 +737,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 도쿄(마루노우치·시나가와) · 오사카 · 나고야(도요타/자동차) · 후쿠오카/구마모토(반도체)
+              <strong>주요 출장지·공단:</strong> 도쿄(마루노우치·시나가와) · 오사카 · 나고야(도요타/자동차) · 후쿠오카/구마모토(반도체)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 동유모 (동경유학생·직장인모임)</div>
+                <div class="site-link-title">동유모 (동경유학생·직장인모임)</div>
                 <div class="site-desc-sub" title="일본 최대 한인 카페 (취업·주재원 생활·부동산·통역/알바 구인)">일본 최대 한인 카페 (취업·주재원 생활·부동산·통역/알바 구인)</div>
               </div>
               <a class="btn-visit-site" href="https://cafe.daum.net/japantokyo" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=JP">
-                💬 일본 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                일본 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>GO (일본 택시 호출 1위), Google Maps, Suica/Pasmo (모바일 교통카드), LINE</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (Visit Japan Web 사전 등록 권장)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>100V (110V 돼지코 A타입 어댑터 필수) · 시차 없음 (0시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+81-3-3452-7611 (주일본 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>GO (일본 택시 호출 1위), Google Maps, Suica/Pasmo (모바일 교통카드), LINE</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (Visit Japan Web 사전 등록 권장)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>100V (110V 돼지코 A타입 어댑터 필수) · 시차 없음 (0시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+81-3-3452-7611 (주일본 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -760,39 +776,39 @@
               </div>
               <span class="badge-region">동북아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 중국 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 중국 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 상하이(홍차오·푸동) · 선전 · 베이징 · 칭다오 · 쑤저우/우시(반도체·배터리) · 시안
+              <strong>주요 출장지·공단:</strong> 상하이(홍차오·푸동) · 선전 · 베이징 · 칭다오 · 쑤저우/우시(반도체·배터리) · 시안
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 상하이방 (ShanghaiBang)</div>
+                <div class="site-link-title">상하이방 (ShanghaiBang)</div>
                 <div class="site-desc-sub" title="상하이·화동지역 한인 포털 (비즈니스·생활·교민 뉴스·구인구직)">상하이·화동지역 한인 포털 (비즈니스·생활·교민 뉴스·구인구직)</div>
               </div>
               <a class="btn-visit-site" href="https://www.shanghaibang.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 모이자 (Moyiza)</div>
+                <div class="site-link-title">모이자 (Moyiza)</div>
                 <div class="site-desc-sub" title="중국 전역 한인 커뮤니티 (칭다오·선전·광저우·베이징 통역/무역)">중국 전역 한인 커뮤니티 (칭다오·선전·광저우·베이징 통역/무역)</div>
               </div>
               <a class="btn-visit-site" href="http://www.moyiza.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=CN">
-                💬 중국 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                중국 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Alipay (한국카드 연동 필수!), WeChat, DiDi(디디추싱 택시), 고덕지도(Amap)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>한국인 단기 무비자 입국 한시 적용 여부 및 M(상용)비자 확인 필수</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V 50Hz (2구/3구 팔자형, 호텔 멀티탭 구비) · 시차 -1시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+86-10-8531-0700 (주중국 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Alipay (한국카드 연동 필수!), WeChat, DiDi(디디추싱 택시), 고덕지도(Amap)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>한국인 단기 무비자 입국 한시 적용 여부 및 M(상용)비자 확인 필수</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V 50Hz (2구/3구 팔자형, 호텔 멀티탭 구비) · 시차 -1시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+86-10-8531-0700 (주중국 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -808,31 +824,31 @@
               </div>
               <span class="badge-region">동북아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 대만 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 대만 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 타이베이(난강전시장) · 신주 과학단지(TSMC·반도체) · 타이중 · 가오슝
+              <strong>주요 출장지·공단:</strong> 타이베이(난강전시장) · 신주 과학단지(TSMC·반도체) · 타이중 · 가오슝
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 재외동포신문 대만·아시아</div>
+                <div class="site-link-title">재외동포신문 대만·아시아</div>
                 <div class="site-desc-sub" title="대만 한인사회 및 현지 기업 교류 소식">대만 한인사회 및 현지 기업 교류 소식</div>
               </div>
               <a class="btn-visit-site" href="https://www.dongponews.net" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=TW">
-                💬 대만 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                대만 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, 55688(대만대차대 택시), LINE, T-EX 행등구표(고속철도 THSR 예매)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (온라인 입국신고서 TWAC 사전 작성)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>110V 60Hz (110V 돼지코 어댑터 필수) · 시차 -1시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+886-2-2758-8320 (주타이베이 대한민국 대표부)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, 55688(대만대차대 택시), LINE, T-EX 행등구표(고속철도 THSR 예매)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (온라인 입국신고서 TWAC 사전 작성)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>110V 60Hz (110V 돼지코 어댑터 필수) · 시차 -1시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+886-2-2758-8320 (주타이베이 대한민국 대표부)</span></div>
             </div>
           </div>
         </article>
@@ -850,30 +866,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 센트럴 · 완차이(HKCEC 전시장) · 침사추이 · 아시아월드엑스포
+              <strong>주요 출장지·공단:</strong> 센트럴 · 완차이(HKCEC 전시장) · 침사추이 · 아시아월드엑스포
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 위클리홍콩 (WeeklyHK)</div>
+                <div class="site-link-title">위클리홍콩 (WeeklyHK)</div>
                 <div class="site-desc-sub" title="홍콩 대표 한인 주간지 &amp; 교민 포털 (구인구직·전시회 통역·부동산)">홍콩 대표 한인 주간지 &amp; 교민 포털 (구인구직·전시회 통역·부동산)</div>
               </div>
               <a class="btn-visit-site" href="https://www.weeklyhk.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=HK">
-                💬 홍콩 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                홍콩 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, HKTaxi, Octopus App (옥토퍼스 카드), WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V (영국식 3구 G타입 어댑터 필수) · 시차 -1시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+852-2529-4141 (주홍콩 총영사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, HKTaxi, Octopus App (옥토퍼스 카드), WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V (영국식 3구 G타입 어댑터 필수) · 시차 -1시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+852-2529-4141 (주홍콩 총영사관)</span></div>
             </div>
           </div>
         </article>
@@ -891,51 +907,51 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 조지아(사바나·둘루스) · 텍사스(오스틴·테일러·달라스) · 실리콘밸리 · LA · 뉴욕 · 디트로이트
+              <strong>주요 출장지·공단:</strong> 조지아(사바나·둘루스) · 텍사스(오스틴·테일러·달라스) · 실리콘밸리 · LA · 뉴욕 · 디트로이트
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 라디오코리아 (RadioKorea)</div>
+                <div class="site-link-title">라디오코리아 (RadioKorea)</div>
                 <div class="site-desc-sub" title="미주 최대 한인 포털 · LA/미주 전역 구인구직·업소록·비즈니스 뉴스">미주 최대 한인 포털 · LA/미주 전역 구인구직·업소록·비즈니스 뉴스</div>
               </div>
               <a class="btn-visit-site" href="https://www.radiokorea.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 미씨USA (MissyUSA)</div>
+                <div class="site-link-title">미씨USA (MissyUSA)</div>
                 <div class="site-desc-sub" title="미국 전 주(State) 정착·생활·지역별 숙소/맛집/학군 최대 커뮤니티">미국 전 주(State) 정착·생활·지역별 숙소/맛집/학군 최대 커뮤니티</div>
               </div>
               <a class="btn-visit-site" href="https://www.missyusa.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 헤이코리안 (HeyKorean)</div>
+                <div class="site-link-title">헤이코리안 (HeyKorean)</div>
                 <div class="site-desc-sub" title="뉴욕·뉴저지·조지아·텍사스 한인 렌트·구인구직·비즈니스 네트워크">뉴욕·뉴저지·조지아·텍사스 한인 렌트·구인구직·비즈니스 네트워크</div>
               </div>
               <a class="btn-visit-site" href="https://www.heykorean.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 애틀랜타 조선일보</div>
+                <div class="site-link-title">애틀랜타 조선일보</div>
                 <div class="site-desc-sub" title="조지아·동남부(배터리·자동차 벨트) 한인 뉴스 및 현지 업소록">조지아·동남부(배터리·자동차 벨트) 한인 뉴스 및 현지 업소록</div>
               </div>
               <a class="btn-visit-site" href="https://atlantachosuntoday.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=US">
-                💬 미국 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                미국 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Lyft, Google Maps, Yelp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>ESTA (무비자 90일, 단순 회의·출장) / 설비 설치·엔지니어링은 B1/L1 등 비자 엄수</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>120V 60Hz (110V 돼지코 필수) · 시차 -13~-16시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+1-202-939-5600 (워싱턴) / +1-404-522-1611 (애틀랜타)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Lyft, Google Maps, Yelp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>ESTA (무비자 90일, 단순 회의·출장) / 설비 설치·엔지니어링은 B1/L1 등 비자 엄수</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>120V 60Hz (110V 돼지코 필수) · 시차 -13~-16시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+1-202-939-5600 (워싱턴) / +1-404-522-1611 (애틀랜타)</span></div>
             </div>
           </div>
         </article>
@@ -953,44 +969,44 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 토론토 · 윈저/온타리오(배터리 벨트) · 밴쿠버 · 캘거리 · 몬트리올
+              <strong>주요 출장지·공단:</strong> 토론토 · 윈저/온타리오(배터리 벨트) · 밴쿠버 · 캘거리 · 몬트리올
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 캐스모 (캐나다 한인 커뮤니티)</div>
+                <div class="site-link-title">캐스모 (캐나다 한인 커뮤니티)</div>
                 <div class="site-desc-sub" title="토론토·밴쿠버·온타리오 최대 한인 카페 (렌트·구인구직·정착 팁)">토론토·밴쿠버·온타리오 최대 한인 카페 (렌트·구인구직·정착 팁)</div>
               </div>
               <a class="btn-visit-site" href="https://cafe.daum.net/skc67" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 CN드림 (CNDreams)</div>
+                <div class="site-link-title">CN드림 (CNDreams)</div>
                 <div class="site-desc-sub" title="캘거리·앨버타 에너지/플랜트 지역 대표 한인 포털">캘거리·앨버타 에너지/플랜트 지역 대표 한인 포털</div>
               </div>
               <a class="btn-visit-site" href="https://www.cndreams.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 밴조선 (VanChosun)</div>
+                <div class="site-link-title">밴조선 (VanChosun)</div>
                 <div class="site-desc-sub" title="밴쿠버·서부 캐나다 한인 뉴스 및 비즈니스 업소록">밴쿠버·서부 캐나다 한인 뉴스 및 비즈니스 업소록</div>
               </div>
               <a class="btn-visit-site" href="https://www.vanchosun.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=CA">
-                💬 캐나다 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                캐나다 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Lyft, ArriveCAN</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>eTA 전자여행허가 (항공 입국 전 필수 신청, CAD $7)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>120V 60Hz (110V 돼지코 어댑터 필수) · 시차 -13~-16시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+1-613-244-5010 (오타와) / +1-416-920-3809 (토론토)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Lyft, ArriveCAN</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>eTA 전자여행허가 (항공 입국 전 필수 신청, CAD $7)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>120V 60Hz (110V 돼지코 어댑터 필수) · 시차 -13~-16시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+1-613-244-5010 (오타와) / +1-416-920-3809 (토론토)</span></div>
             </div>
           </div>
         </article>
@@ -1006,31 +1022,31 @@
               </div>
               <span class="badge-region">북미·중남미</span>
             </div>
-            <div class="badge-own-board">🟢 자체 멕시코 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 멕시코 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 몬테레이(페스케리아 기아/자동차 공단) · 멕시코시티 · 케레타로 · 티후아나
+              <strong>주요 출장지·공단:</strong> 몬테레이(페스케리아 기아/자동차 공단) · 멕시코시티 · 케레타로 · 티후아나
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 외교부 멕시코 안전공지</div>
+                <div class="site-link-title">외교부 멕시코 안전공지</div>
                 <div class="site-desc-sub" title="몬테레이·케레타로 출장자 치안 유의 구역 및 긴급 연락처">몬테레이·케레타로 출장자 치안 유의 구역 및 긴급 연락처</div>
               </div>
               <a class="btn-visit-site" href="https://www.0404.go.kr" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=MX">
-                💬 멕시코 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                멕시코 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, DiDi, WhatsApp (멕시코 모든 비즈니스 소통 1위)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 180일 (입국 심사 시 왕복 항공권·호텔 바우처·출장 초청장 영문본 지참 권장)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>127V 60Hz (110V 돼지코 어댑터 필수) · 시차 -15시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+52-55-5202-9866 (주멕시코 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, DiDi, WhatsApp (멕시코 모든 비즈니스 소통 1위)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 180일 (입국 심사 시 왕복 항공권·호텔 바우처·출장 초청장 영문본 지참 권장)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>127V 60Hz (110V 돼지코 어댑터 필수) · 시차 -15시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+52-55-5202-9866 (주멕시코 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1048,30 +1064,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 상파울루(봉헤찌로 한인타운·폴리스타) · 캄피나스 · 피라시카바(현대차 공단) · 마나우스
+              <strong>주요 출장지·공단:</strong> 상파울루(봉헤찌로 한인타운·폴리스타) · 캄피나스 · 피라시카바(현대차 공단) · 마나우스
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 한인투데이 브라질 (HaninToday)</div>
+                <div class="site-link-title">한인투데이 브라질 (HaninToday)</div>
                 <div class="site-desc-sub" title="상파울루·브라질 대표 한인 포털 (교민 뉴스·구인구직·통역·업소록)">상파울루·브라질 대표 한인 포털 (교민 뉴스·구인구직·통역·업소록)</div>
               </div>
               <a class="btn-visit-site" href="https://www.hanintoday.com.br" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=BR">
-                💬 브라질 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                브라질 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, 99 (브라질 대표 택시 앱), WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>127V/220V 지역별 혼용 (C타입 2구 및 멀티어댑터 지참) · 시차 -12시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+55-11-3141-1278 (주상파울루 총영사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, 99 (브라질 대표 택시 앱), WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>127V/220V 지역별 혼용 (C타입 2구 및 멀티어댑터 지참) · 시차 -12시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+55-11-3141-1278 (주상파울루 총영사관)</span></div>
             </div>
           </div>
         </article>
@@ -1089,37 +1105,37 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 프랑크푸르트(에쉬본·메세) · 뮌헨 · 뒤셀도르프 · 베를린 · 하노버
+              <strong>주요 출장지·공단:</strong> 프랑크푸르트(에쉬본·메세) · 뮌헨 · 뒤셀도르프 · 베를린 · 하노버
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 베를린리포트 (BerlinReport)</div>
+                <div class="site-link-title">베를린리포트 (BerlinReport)</div>
                 <div class="site-desc-sub" title="독일 부동의 1위 한인 커뮤니티 (전시회 통역 구인·숙소·비자·생활정보)">독일 부동의 1위 한인 커뮤니티 (전시회 통역 구인·숙소·비자·생활정보)</div>
               </div>
               <a class="btn-visit-site" href="https://www.berlinreport.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 구텐탁코리아 (GutenTag Korea)</div>
+                <div class="site-link-title">구텐탁코리아 (GutenTag Korea)</div>
                 <div class="site-desc-sub" title="독일 현지 뉴스·비즈니스·전시회·정착 온라인 매거진">독일 현지 뉴스·비즈니스·전시회·정착 온라인 매거진</div>
               </div>
               <a class="btn-visit-site" href="https://gutentagkorea.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=DE">
-                💬 독일 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                독일 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>DB Navigator (독일철도 필수), FreeNow / Uber, Google Maps</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (솅겐 협약국 합산 180일 중 90일)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 그대로 호환) · 시차 -8시간(서머타임 -7시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+49-69-9567-520 (주프랑크푸르트 총영사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>DB Navigator (독일철도 필수), FreeNow / Uber, Google Maps</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (솅겐 협약국 합산 180일 중 90일)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 그대로 호환) · 시차 -8시간(서머타임 -7시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+49-69-9567-520 (주프랑크푸르트 총영사관)</span></div>
             </div>
           </div>
         </article>
@@ -1135,32 +1151,32 @@
               </div>
               <span class="badge-region">유럽</span>
             </div>
-            <div class="badge-own-board">🟢 자체 폴란드 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 폴란드 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 바르샤바 · 브로츠와프(배터리 핵심 공단) · 카토비체/크라쿠프 · 그단스크(방산)
+              <strong>주요 출장지·공단:</strong> 바르샤바 · 브로츠와프(배터리 핵심 공단) · 카토비체/크라쿠프 · 그단스크(방산)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 한인포스트 유럽 (Haninpost)</div>
+                <div class="site-link-title">한인포스트 유럽 (Haninpost)</div>
                 <div class="site-desc-sub" title="폴란드·동유럽 한인 비즈니스 및 동포 소식">폴란드·동유럽 한인 비즈니스 및 동포 소식</div>
               </div>
               <a class="btn-visit-site" href="https://haninpost.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=PL">
-                💬 폴란드 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                폴란드 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Bolt (폴란드 이동 필수), Jakdojade (대중교통), PKP Intercity (기차)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (장기 파견·설비 엔지니어는 폴란드 노동허가 Type A/C 사전 확인)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국 220V 플러그 호환, 간혹 접지핀 E타입) · 시차 -8시간(-7시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+48-22-559-2900 (주폴란드 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Bolt (폴란드 이동 필수), Jakdojade (대중교통), PKP Intercity (기차)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (장기 파견·설비 엔지니어는 폴란드 노동허가 Type A/C 사전 확인)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국 220V 플러그 호환, 간혹 접지핀 E타입) · 시차 -8시간(-7시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+48-22-559-2900 (주폴란드 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1176,32 +1192,32 @@
               </div>
               <span class="badge-region">유럽</span>
             </div>
-            <div class="badge-own-board">🟢 자체 헝가리 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 헝가리 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 부다페스트 · 데브레첸(에코프로/배터리) · 코마롬/괴드(SK온/삼성SDI) · 이반차
+              <strong>주요 출장지·공단:</strong> 부다페스트 · 데브레첸(에코프로/배터리) · 코마롬/괴드(SK온/삼성SDI) · 이반차
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 한인포스트 (Haninpost)</div>
+                <div class="site-link-title">한인포스트 (Haninpost)</div>
                 <div class="site-desc-sub" title="중동부 유럽 한인 뉴스 및 비즈니스 정보">중동부 유럽 한인 뉴스 및 비즈니스 정보</div>
               </div>
               <a class="btn-visit-site" href="https://haninpost.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=HU">
-                💬 헝가리 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                헝가리 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Bolt (부다페스트 공식 택시 앱), BudapestGO, Simple (고속도로 e-비넷 구매)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (솅겐) / 현장 근무 시 헝가리 취업·거주허가 필수</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 100% 호환) · 시차 -8시간(-7시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+36-1-462-3080 (주헝가리 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Bolt (부다페스트 공식 택시 앱), BudapestGO, Simple (고속도로 e-비넷 구매)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (솅겐) / 현장 근무 시 헝가리 취업·거주허가 필수</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 100% 호환) · 시차 -8시간(-7시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+36-1-462-3080 (주헝가리 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1217,31 +1233,31 @@
               </div>
               <span class="badge-region">유럽</span>
             </div>
-            <div class="badge-own-board">🟢 자체 체코 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 체코 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 프라하 · 오스트라바/노쇼비체(현대차·모비스 공단) · 브르노 · 두코바니(원전)
+              <strong>주요 출장지·공단:</strong> 프라하 · 오스트라바/노쇼비체(현대차·모비스 공단) · 브르노 · 두코바니(원전)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 월드코리안 유럽 섹션</div>
+                <div class="site-link-title">월드코리안 유럽 섹션</div>
                 <div class="site-desc-sub" title="체코·중유럽 한인회 및 경제인 동향">체코·중유럽 한인회 및 경제인 동향</div>
               </div>
               <a class="btn-visit-site" href="https://www.worldkorean.net" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=CZ">
-                💬 체코 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                체코 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Bolt, Uber, Můj vlak (체코철도 ČD 앱), PID Lítačka (프라하 교통)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국 220V 플러그 호환) · 시차 -8시간(-7시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+420-234-090-411 (주체코 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Bolt, Uber, Můj vlak (체코철도 ČD 앱), PID Lítačka (프라하 교통)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국 220V 플러그 호환) · 시차 -8시간(-7시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+420-234-090-411 (주체코 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1259,30 +1275,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 런던(카나리워프·시티·엑셀 전시장) · 뉴몰든(한인타운) · 맨체스터 · 버밍엄
+              <strong>주요 출장지·공단:</strong> 런던(카나리워프·시티·엑셀 전시장) · 뉴몰든(한인타운) · 맨체스터 · 버밍엄
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 영국사랑 (04UK)</div>
+                <div class="site-link-title">영국사랑 (04UK)</div>
                 <div class="site-desc-sub" title="영국 최대 한인 포털 (런던 단기숙소·민박·통역 구인·구직·벼룩시장)">영국 최대 한인 포털 (런던 단기숙소·민박·통역 구인·구직·벼룩시장)</div>
               </div>
               <a class="btn-visit-site" href="https://www.04uk.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=GB">
-                💬 영국 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                영국 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Bolt, FreeNow, Citymapper (런던 대중교통 최고 앱), Trainline</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>영국 ETA (전자여행허가) 사전 신청 필수!</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (영국식 3구 G타입 어댑터 필수) · 시차 -9시간(-8시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+44-20-7227-5500 (주영국 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Bolt, FreeNow, Citymapper (런던 대중교통 최고 앱), Trainline</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>영국 ETA (전자여행허가) 사전 신청 필수!</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (영국식 3구 G타입 어댑터 필수) · 시차 -9시간(-8시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+44-20-7227-5500 (주영국 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1300,30 +1316,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 파리(라데팡스·노르빌팽트 전시장·포르트드베르사유) · 리옹 · 니스
+              <strong>주요 출장지·공단:</strong> 파리(라데팡스·노르빌팽트 전시장·포르트드베르사유) · 리옹 · 니스
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 프랑스존 (FranceZone)</div>
+                <div class="site-link-title">프랑스존 (FranceZone)</div>
                 <div class="site-desc-sub" title="프랑스 대표 한인 커뮤니티 (파리 전시회 통역·한인민박·구인구직·생활)">프랑스 대표 한인 커뮤니티 (파리 전시회 통역·한인민박·구인구직·생활)</div>
               </div>
               <a class="btn-visit-site" href="https://www.francezone.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=FR">
-                💬 프랑스 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                프랑스 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Bolt, G7 Taxi, Bonjour RATP (파리 메트로/RER), SNCF Connect</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 호환) · 시차 -8시간(-7시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+33-1-4753-0101 (주프랑스 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Bolt, G7 Taxi, Bonjour RATP (파리 메트로/RER), SNCF Connect</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 호환) · 시차 -8시간(-7시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+33-1-4753-0101 (주프랑스 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1341,30 +1357,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 비엔나(빈) · 잘츠부르크 · 취리히 · 제네바 · 바젤(제약/바이오)
+              <strong>주요 출장지·공단:</strong> 비엔나(빈) · 잘츠부르크 · 취리히 · 제네바 · 바젤(제약/바이오)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 오스트리아 한인연합회 (Korean.at)</div>
+                <div class="site-link-title">오스트리아 한인연합회 (Korean.at)</div>
                 <div class="site-desc-sub" title="비엔나·오스트리아 공식 한인 포털 (교민 소식·생활·비즈니스 정보)">비엔나·오스트리아 공식 한인 포털 (교민 소식·생활·비즈니스 정보)</div>
               </div>
               <a class="btn-visit-site" href="https://www.korean.at" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=AT">
-                💬 오스트리아 · 스위스 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                오스트리아 · 스위스 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Bolt, ÖBB Scotty (오스트리아 철도), SBB Mobile (스위스 철도)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>오스트리아 한국형 호환 / 스위스는 J타입 3핀 어댑터 필요 · 시차 -8시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+43-1-478-1991 (주오스트리아 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Bolt, ÖBB Scotty (오스트리아 철도), SBB Mobile (스위스 철도)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>오스트리아 한국형 호환 / 스위스는 J타입 3핀 어댑터 필요 · 시차 -8시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+43-1-478-1991 (주오스트리아 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1380,31 +1396,31 @@
               </div>
               <span class="badge-region">유럽</span>
             </div>
-            <div class="badge-own-board">🟢 자체 스페인 · 네덜란드 · 이탈리아 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 스페인 · 네덜란드 · 이탈리아 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 바르셀로나(MWC) · 마드리드 · 암스테르담/로테르담(물류) · 밀라노(전시회)
+              <strong>주요 출장지·공단:</strong> 바르셀로나(MWC) · 마드리드 · 암스테르담/로테르담(물류) · 밀라노(전시회)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 유럽 한인포스트</div>
+                <div class="site-link-title">유럽 한인포스트</div>
                 <div class="site-desc-sub" title="서유럽·남유럽 교민 및 비즈니스 뉴스">서유럽·남유럽 교민 및 비즈니스 뉴스</div>
               </div>
               <a class="btn-visit-site" href="https://haninpost.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=ES">
-                💬 스페인 · 네덜란드 · 이탈리아 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                스페인 · 네덜란드 · 이탈리아 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Cabify / FreeNow (스페인), Uber (네덜란드), 9292 (네덜란드 교통), Trenitalia</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 호환) · 시차 -8시간(-7시간)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+34-91-353-2000 (마드리드) / +31-70-358-6076 (헤이그)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Cabify / FreeNow (스페인), Uber (네덜란드), 9292 (네덜란드 교통), Trenitalia</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (솅겐 협약국)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국 C/F 플러그 호환) · 시차 -8시간(-7시간)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+34-91-353-2000 (마드리드) / +31-70-358-6076 (헤이그)</span></div>
             </div>
           </div>
         </article>
@@ -1420,32 +1436,32 @@
               </div>
               <span class="badge-region">인도·중동·중앙아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 인도 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 인도 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 구르가온/노이다(델리 NCR) · 첸나이(현대차/모비스) · 벵갈루루(IT) · 푸네 · 아메다바드
+              <strong>주요 출장지·공단:</strong> 구르가온/노이다(델리 NCR) · 첸나이(현대차/모비스) · 벵갈루루(IT) · 푸네 · 아메다바드
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 인도사랑 (다음카페 Indosarang)</div>
+                <div class="site-link-title">인도사랑 (다음카페 Indosarang)</div>
                 <div class="site-desc-sub" title="인도 최대 한인 커뮤니티 (델리·구르가온·첸나이·푸네 주재원/출장 정보)">인도 최대 한인 커뮤니티 (델리·구르가온·첸나이·푸네 주재원/출장 정보)</div>
               </div>
               <a class="btn-visit-site" href="https://cafe.daum.net/indosarang" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=IN">
-                💬 인도 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                인도 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Ola (인도 차량호출), WhatsApp, Zomato (식당/배달)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>e-Business Visa 온라인 사전 발급 필수! (출국 최소 1주 전 신청)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (한국형 2구 C타입 호환되나 D/M타입 멀티어댑터 권장) · 시차 -3시간 30분</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+91-11-4200-7000 (뉴델리) / +91-44-4061-5500 (첸나이)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Ola (인도 차량호출), WhatsApp, Zomato (식당/배달)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>e-Business Visa 온라인 사전 발급 필수! (출국 최소 1주 전 신청)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (한국형 2구 C타입 호환되나 D/M타입 멀티어댑터 권장) · 시차 -3시간 30분</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+91-11-4200-7000 (뉴델리) / +91-44-4061-5500 (첸나이)</span></div>
             </div>
           </div>
         </article>
@@ -1461,31 +1477,31 @@
               </div>
               <span class="badge-region">인도·중동·중앙아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 사우디아라비아 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 사우디아라비아 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 리야드(비즈니스/본부) · 담맘/주바일(아람코·석유화학 플랜트) · 제다 · 네옴(NEOM)
+              <strong>주요 출장지·공단:</strong> 리야드(비즈니스/본부) · 담맘/주바일(아람코·석유화학 플랜트) · 제다 · 네옴(NEOM)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 외교부 사우디 출장 안전정보</div>
+                <div class="site-link-title">외교부 사우디 출장 안전정보</div>
                 <div class="site-desc-sub" title="사우디 반입 금지 물품(주류·돼지고기 엄금) 및 출장자 유의사항">사우디 반입 금지 물품(주류·돼지고기 엄금) 및 출장자 유의사항</div>
               </div>
               <a class="btn-visit-site" href="https://www.0404.go.kr" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=SA">
-                💬 사우디아라비아 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                사우디아라비아 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, Careem (중동 대표 차량 호출), WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>사우디 e-Visa (1년 복수, 90일 체류) 또는 상용비자 온라인 발급</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V 60Hz (영국식 3구 G타입 어댑터 필수) · 시차 -6시간 (주말이 금·토요일!)</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+966-11-488-2211 (주사우디 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, Careem (중동 대표 차량 호출), WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>사우디 e-Visa (1년 복수, 90일 체류) 또는 상용비자 온라인 발급</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V 60Hz (영국식 3구 G타입 어댑터 필수) · 시차 -6시간 (주말이 금·토요일!)</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+966-11-488-2211 (주사우디 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1501,31 +1517,31 @@
               </div>
               <span class="badge-region">인도·중동·중앙아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 UAE (두바이 · 아부다비) 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 UAE (두바이 · 아부다비) 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 두바이(DWTC 전시장·DIFC·제벨알리 자유무역지대) · 아부다비(석유·원전·방산)
+              <strong>주요 출장지·공단:</strong> 두바이(DWTC 전시장·DIFC·제벨알리 자유무역지대) · 아부다비(석유·원전·방산)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 월드코리안 중동·아프리카</div>
+                <div class="site-link-title">월드코리안 중동·아프리카</div>
                 <div class="site-desc-sub" title="UAE 한인회 및 중동 진출 한국 기업 소식">UAE 한인회 및 중동 진출 한국 기업 소식</div>
               </div>
               <a class="btn-visit-site" href="https://www.worldkorean.net" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=AE">
-                💬 UAE (두바이 · 아부다비) 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                UAE (두바이 · 아부다비) 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Careem (두바이 RTA 공식 택시 호출), Uber, WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 90일 (여권 유효기간 6개월 이상 필수)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (영국식 3구 G타입 어댑터 필수) · 시차 -5시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+971-2-643-9122 (아부다비) / +971-4-344-9200 (두바이)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Careem (두바이 RTA 공식 택시 호출), Uber, WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 90일 (여권 유효기간 6개월 이상 필수)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (영국식 3구 G타입 어댑터 필수) · 시차 -5시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+971-2-643-9122 (아부다비) / +971-4-344-9200 (두바이)</span></div>
             </div>
           </div>
         </article>
@@ -1541,31 +1557,31 @@
               </div>
               <span class="badge-region">인도·중동·중앙아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 우즈베키스탄 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 우즈베키스탄 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 타슈켄트 · 사마르칸트 · 부하라 · 나보이 경제특구
+              <strong>주요 출장지·공단:</strong> 타슈켄트 · 사마르칸트 · 부하라 · 나보이 경제특구
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 재외동포신문 중앙아시아</div>
+                <div class="site-link-title">재외동포신문 중앙아시아</div>
                 <div class="site-desc-sub" title="우즈베키스탄 고려인 및 한인 경제인 네트워크 소식">우즈베키스탄 고려인 및 한인 경제인 네트워크 소식</div>
               </div>
               <a class="btn-visit-site" href="https://www.dongponews.net" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=UZ">
-                💬 우즈베키스탄 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                우즈베키스탄 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Yandex Go (얀덱스 택시 - 출국 전 필수 설치!), Telegram (현지 비즈니스 1위)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 30일 (단, 숙박 후 호텔 거주등록증 Registration Slip 반드시 보관!)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V 50Hz (한국 220V 플러그 그대로 사용 가능) · 시차 -4시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+998-71-252-3151 (주우즈베키스탄 대사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Yandex Go (얀덱스 택시 - 출국 전 필수 설치!), Telegram (현지 비즈니스 1위)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 30일 (단, 숙박 후 호텔 거주등록증 Registration Slip 반드시 보관!)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V 50Hz (한국 220V 플러그 그대로 사용 가능) · 시차 -4시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+998-71-252-3151 (주우즈베키스탄 대사관)</span></div>
             </div>
           </div>
         </article>
@@ -1581,31 +1597,31 @@
               </div>
               <span class="badge-region">인도·중동·중앙아</span>
             </div>
-            <div class="badge-own-board">🟢 자체 카자흐스탄 출장·교민 게시판 중점 운영국</div>
+            <div class="badge-own-board">자체 카자흐스탄 출장·교민 게시판 중점 운영국</div>
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 알마티(경제·무역 중심) · 아스타나(정부·국책사업) · 아티라우(에너지)
+              <strong>주요 출장지·공단:</strong> 알마티(경제·무역 중심) · 아스타나(정부·국책사업) · 아티라우(에너지)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 월드코리안 중앙아시아</div>
+                <div class="site-link-title">월드코리안 중앙아시아</div>
                 <div class="site-desc-sub" title="카자흐스탄 한인회 및 동포 사회 소식">카자흐스탄 한인회 및 동포 사회 소식</div>
               </div>
               <a class="btn-visit-site" href="https://www.worldkorean.net" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=KZ">
-                💬 카자흐스탄 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
+                카자흐스탄 출장 꿀팁 · 통역/기사 구하기 게시판 (특화 운영) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Yandex Go (택시 필수), 2GIS (중앙아시아 정밀 지도 앱), WhatsApp</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>무비자 30일</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>220V 50Hz (한국 C/F 플러그 그대로 호환) · 시차 -4시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+7-7172-92-55-91 (아스타나) / +7-727-291-0490 (알마티)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Yandex Go (택시 필수), 2GIS (중앙아시아 정밀 지도 앱), WhatsApp</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>무비자 30일</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>220V 50Hz (한국 C/F 플러그 그대로 호환) · 시차 -4시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+7-7172-92-55-91 (아스타나) / +7-727-291-0490 (알마티)</span></div>
             </div>
           </div>
         </article>
@@ -1623,37 +1639,37 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 시드니(스트라스필드·이스트우드) · 멜버른 · 브리즈번 · 퍼스(자원/광산)
+              <strong>주요 출장지·공단:</strong> 시드니(스트라스필드·이스트우드) · 멜버른 · 브리즈번 · 퍼스(자원/광산)
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 호주나라 (Hojunara)</div>
+                <div class="site-link-title">호주나라 (Hojunara)</div>
                 <div class="site-desc-sub" title="호주 시드니·전역 최대 한인 포털 (구인구직·렌트·이사·차량·비즈니스)">호주 시드니·전역 최대 한인 포털 (구인구직·렌트·이사·차량·비즈니스)</div>
               </div>
               <a class="btn-visit-site" href="https://www.hojunara.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 썬브리즈번 (SunBrisbane)</div>
+                <div class="site-link-title">썬브리즈번 (SunBrisbane)</div>
                 <div class="site-desc-sub" title="브리즈번·퀸즐랜드 대표 한인 커뮤니티 &amp; 업소록">브리즈번·퀸즐랜드 대표 한인 커뮤니티 &amp; 업소록</div>
               </div>
               <a class="btn-visit-site" href="https://www.sunbrisbane.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=AU">
-                💬 호주 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                호주 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, DiDi, Opal Travel (시드니 교통)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>호주 ETA 앱으로 전자여행허가 사전 신청 필수 (AUD $20)</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (호주 삼발이 I타입 어댑터 필수) · 시차 +1~+2시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+61-2-9210-0200 (주시드니 총영사관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, DiDi, Opal Travel (시드니 교통)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>호주 ETA 앱으로 전자여행허가 사전 신청 필수 (AUD $20)</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (호주 삼발이 I타입 어댑터 필수) · 시차 +1~+2시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+61-2-9210-0200 (주시드니 총영사관)</span></div>
             </div>
           </div>
         </article>
@@ -1671,30 +1687,30 @@
             </div>
             
             <div class="cities-bar">
-              📍 <strong>주요 출장지·공단:</strong> 오클랜드 · 웰링턴 · 크라이스트처치
+              <strong>주요 출장지·공단:</strong> 오클랜드 · 웰링턴 · 크라이스트처치
             </div>
             <div class="hanin-sites-box">
               <div class="hanin-sites-label">
                 <span>대표 한인 커뮤니티 · 비즈니스 포털</span>
-                <span style="color:#059669;">✓ LIVE 검증</span>
+                <span class="live-ok">✓ LIVE 검증</span>
               </div>
               
             <div class="hanin-site-item">
               <div class="site-info-left">
-                <div class="site-link-title">🔗 코리아포스트 (NZ Korea Post)</div>
+                <div class="site-link-title">코리아포스트 (NZ Korea Post)</div>
                 <div class="site-desc-sub" title="뉴질랜드 대표 한인 언론 및 커뮤니티 포털 (구인구직·장터·업소록)">뉴질랜드 대표 한인 언론 및 커뮤니티 포털 (구인구직·장터·업소록)</div>
               </div>
               <a class="btn-visit-site" href="https://www.nzkoreapost.com" target="_blank" rel="noopener">바로가기 ↗</a>
             </div>
               <a class="btn-own-board" href="board.html?country=NZ">
-                💬 뉴질랜드 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
+                뉴질랜드 출장 꿀팁 · 통역/기사 구하기 게시판 (바로가기) →
               </a>
             </div>
             <div class="briefing-grid">
-              <div class="brief-cell"><b>📱 출장 필수 앱</b><span>Uber, AT Mobile (오클랜드 교통)</span></div>
-              <div class="brief-cell"><b>🛂 비자 · 입국</b><span>NZeTA (전자여행허가) 사전 신청 필수</span></div>
-              <div class="brief-cell"><b>🔌 전압 · 시차</b><span>230V 50Hz (호주/뉴질랜드 삼발이 I타입 어댑터 필수) · 시차 +3~+4시간</span></div>
-              <div class="brief-cell"><b>🚨 공관 긴급전화</b><span>+64-9-379-0818 (주오클랜드 분관)</span></div>
+              <div class="brief-cell"><b>출장 필수 앱</b><span>Uber, AT Mobile (오클랜드 교통)</span></div>
+              <div class="brief-cell"><b>비자 · 입국</b><span>NZeTA (전자여행허가) 사전 신청 필수</span></div>
+              <div class="brief-cell"><b>전압 · 시차</b><span>230V 50Hz (호주/뉴질랜드 삼발이 I타입 어댑터 필수) · 시차 +3~+4시간</span></div>
+              <div class="brief-cell"><b>공관 긴급전화</b><span>+64-9-379-0818 (주오클랜드 분관)</span></div>
             </div>
           </div>
         </article>
@@ -1706,7 +1722,7 @@
     <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;">
       <div>
         <div class="section-eyebrow">LIVE BIZTRIP COMMUNITY BOARD</div>
-        <h2 class="section-title" id="live-board-heading">🟢 신흥 출장국 &amp; 전 세계 실전 게시판 최신글</h2>
+        <h2 class="section-title" id="live-board-heading">신흥 출장국 &amp; 전 세계 실전 게시판 최신글</h2>
         <p class="section-sub">폴란드 브로츠와프, 인도 구르가온·첸나이, 인니 치카랑, 베트남 박닌, 멕시코 몬테레이, 사우디 리야드 등 실제 출장자들의 차량·통역·숙소·비자 정보</p>
       </div>
       <div style="display:flex;gap:8px;">
@@ -1721,7 +1737,7 @@
   <section id="faq-section" class="section-block">
     <div class="section-header">
       <div class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</div>
-      <h2 class="section-title" id="faq-heading">❓ 해외출장 &amp; 국가별 한인 커뮤니티 자주 묻는 질문</h2>
+      <h2 class="section-title" id="faq-heading">해외출장 &amp; 국가별 한인 커뮤니티 자주 묻는 질문</h2>
     </div>
     <div style="display:grid;gap:10px;">
       <details class="post-card" open>
@@ -1730,7 +1746,7 @@
       </details>
       <details class="post-card">
         <summary style="font-weight:800;cursor:pointer;color:#0f172a;">Q2. 폴란드·헝가리·체코·인도·멕시코·사우디 등 한인 사이트가 약한 나라는 어떻게 이용하나요?</summary>
-        <p style="margin:8px 0 0;font-size:0.88rem;color:#475569;">배터리·방산·플랜트·자동차 출장은 급증했지만 기존 교민 커뮤니티가 부족한 11개 전략 출장국은 각 카드에 <b>'🟢 자체 출장·교민 게시판 운영 중'</b> 배지가 표시되어 있으며, 클릭 시 해당 국가 전용 필터가 적용된 실전 게시판(<code>board.html</code>)으로 즉시 연결됩니다. 회원가입 없이 4자리 비밀번호(PIN)만으로 질문과 통역·차량 구인글을 올릴 수 있습니다.</p>
+        <p style="margin:8px 0 0;font-size:0.88rem;color:#475569;">배터리·방산·플랜트·자동차 출장은 급증했지만 기존 교민 커뮤니티가 부족한 11개 전략 출장국은 각 카드에 <b>'자체 출장·교민 게시판 운영 중'</b> 배지가 표시되어 있으며, 클릭 시 해당 국가 전용 필터가 적용된 실전 게시판(<code>board.html</code>)으로 즉시 연결됩니다. 회원가입 없이 4자리 비밀번호(PIN)만으로 질문과 통역·차량 구인글을 올릴 수 있습니다.</p>
       </details>
       <details class="post-card">
         <summary style="font-weight:800;cursor:pointer;color:#0f172a;">Q3. 해외 현지에서 통역·렌트카·게스트하우스·회계법인을 운영 중인데 입점 홍보가 가능한가요?</summary>
@@ -1745,7 +1761,7 @@
     <div class="footer-col">
       <b>K-비즈트립 &amp; 한인웹 허브 (K-BizTrip &amp; Global Hanin Hub)</b>
       <p>전 세계 30개 핵심 출장국의 대표 한인 커뮤니티(인니웹·비나한인·베를린리포트·미씨USA·라디오코리아 등) 바로가기와 폴란드·헝가리·인도·멕시코·사우디 등 신흥 출장지 실전 게시판을 제공하는 대한민국 해외출장자·주재원 전용 비즈니스 포털입니다.</p>
-      <p style="margin-top:8px;">📩 현지 업체(통역·렌트카·숙소·법무/회계) 제휴 및 배너 입점 문의: <a href="mailto:duckcheonkorea@gmail.com" style="color:#93c5fd;font-weight:700;">duckcheonkorea@gmail.com</a></p>
+      <p style="margin-top:8px;">현지 업체(통역·렌트카·숙소·법무/회계) 제휴 및 배너 입점 문의: <a href="mailto:duckcheonkorea@gmail.com" style="color:#93c5fd;font-weight:700;">duckcheonkorea@gmail.com</a></p>
     </div>
     <div class="footer-col">
       <b>바로가기 &amp; 사이트 정보</b>
@@ -1757,18 +1773,19 @@
       </ul>
     </div>
   </div>
-  <div class="container" style="margin-top:18px;padding:14px 16px;background:rgba(15,23,42,0.75);border:1px solid #1e293b;border-radius:10px;font-size:0.8rem;color:#cbd5e1;line-height:1.7;">
+  <div class="container footer-biz" style="margin-top:18px;padding:14px 16px;background:rgba(15,23,42,0.75);border:1px solid #1e293b;border-radius:10px;font-size:0.8rem;color:#cbd5e1;line-height:1.7;">
     <div style="font-weight:700;color:#f8fafc;margin-bottom:4px;">사업자 정보 (네이버 검색광고·공정거래위원회 표준 고시)</div>
     <div>상호명: <strong>주식회사 덕천산업</strong> &nbsp;|&nbsp; 대표자: <strong>이한성</strong> &nbsp;|&nbsp; 사업자등록번호: <strong>769-81-02426</strong> &nbsp;|&nbsp; 대표전화: <strong>070-7405-9676</strong></div>
     <div>사업장 소재지: 경기도 평택시 유천2길 21-4 (합정동) &nbsp;|&nbsp; 이메일 및 제휴·광고 문의: <a href="mailto:duckcheonkorea@gmail.com" style="color:#93c5fd;text-decoration:underline;">duckcheonkorea@gmail.com</a></div>
     <div style="font-size:0.74rem;color:#94a3b8;margin-top:4px;">본 사이트(K-비즈트립 &amp; 한인웹 허브)는 주식회사 덕천산업이 운영하는 해외출장·교민 커뮤니티 디렉토리 및 비즈니스 정보 포털입니다.</div>
   </div>
+  <div class="container footer-credits"><b>사진 출처</b> · Photos on <a href="https://unsplash.com/?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>: <a href="https://unsplash.com/@unsplashbydan?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Daniel</a>, <a href="https://unsplash.com/@blakeguidry?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Blake Guidry</a>, <a href="https://unsplash.com/@rockstaar_?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Rock Staar</a>, <a href="https://unsplash.com/@rafli_raihan?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Rafli Raihan</a>, <a href="https://unsplash.com/@peterng1618?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Peter Nguyen</a>, <a href="https://unsplash.com/@andresgarcia?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Andres Garcia</a>, <a href="https://unsplash.com/@joshuakettle?utm_source=haninweb&utm_medium=referral" target="_blank" rel="noopener">Joshua Kettle</a></div>
   <div class="container footer-bottom">
     <span>© 2026 K-BizTrip &amp; Global Hanin Hub. Verified in Seoul, South Korea (KST).</span>
     <span>Last Verified: <time datetime="2026-10-28">2026-10-28</time></span>
   </div>
 </footer>
-<script src="assets/kbiz-app.js?v=20261226b"></script>
-<script src="assets/kbiz-tracker.js?v=20261226b" defer></script>
+<script src="assets/kbiz-app.js?v=20261226c"></script>
+<script src="assets/kbiz-tracker.js?v=20261226c" defer></script>
 </body>
 </html>

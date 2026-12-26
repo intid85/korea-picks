@@ -1,18 +1,18 @@
-/* 게시판(board.html) 국가별 배너 광고 5칸
+/* 게시판(board.html) 국가별 배너 광고 5칸 (이미지 배너)
  * ------------------------------------------------------------------
  * 실제 광고를 넣을 때는 아래 KBIZ_BOARD_ADS 에서 해당 국가 코드의 배열 중
  * 원하는 칸(0~4번째)을 다음 형태로 바꾸면 됩니다.
  *
- *   { image: 'assets/banners/파일명.png', href: 'https://광고주-사이트', alt: '광고 설명' }
+ *   { img: 'assets/ads/파일명.png', link: 'https://광고주-사이트', alt: '광고 설명' }
  *
- * - image: 4:1 비율 이미지(권장 800x200px). 메인 배너와 같은 비율입니다.
- * - href: 광고를 눌렀을 때 이동할 주소. 비워 두면 partners.html 로 이동합니다.
+ * - img: 4:1 비율 배너 이미지(권장 800x200px). 칸 안에 잘리지 않고 전부 보입니다.
+ * - link: 배너를 눌렀을 때 이동할 주소. 비워 두면 partners.html 로 이동합니다.
  * - alt: 이미지 설명(선택).
- * - null 이면 "○○ 광고 문의" 자리표시가 보이고 partners.html 로 연결됩니다.
+ * - null 이면 그 국가의 기본 "○○ 광고 문의" 이미지(assets/ads/board-inquiry-국가코드.png)가
+ *   보이고 partners.html 로 연결됩니다. all = 전 세계 통합 보기(공용 5칸).
  * - 국가 코드는 왼쪽 "국가별 게시판 선택" 버튼의 data-board-country 값과 같습니다.
- *   all = 전 세계 통합 보기(공용 광고 5칸).
  * 예) 인도네시아 1번 칸에 광고:
- *   ID: [{ image: 'assets/banners/id-partner1.png', href: 'https://example.com', alt: '인도네시아 렌트카' }, null, null, null, null],
+ *   ID: [{ img: 'assets/ads/id-partner1.png', link: 'https://example.com', alt: '인도네시아 렌트카' }, null, null, null, null],
  * ------------------------------------------------------------------ */
 (function () {
   'use strict';
@@ -79,6 +79,11 @@
     return 'all';
   }
 
+  function placeholderImg(code) {
+    var c = (code && KBIZ_BOARD_ADS[code]) ? code : 'all';
+    return 'assets/ads/board-inquiry-' + String(c).toLowerCase() + '.png';
+  }
+
   function render(code) {
     var grid = document.getElementById('boardCountryAdsGrid');
     var wrap = document.getElementById('boardCountryAds');
@@ -86,19 +91,17 @@
     code = code || 'all';
     var list = KBIZ_BOARD_ADS[code] || [];
     var name = countryLabel(code);
-    var title = name ? name + ' 광고 문의' : '광고 문의';
+    var phAlt = (name ? name + ' 광고 문의' : '광고 문의') + ' - 이 자리에 업체 광고';
     var html = '';
     for (var i = 0; i < SLOTS; i++) {
       var ad = list[i];
-      if (ad && ad.image) {
-        html += '<a class="banner-slot" data-board-ad-slot="' + (i + 1) + '" href="' + esc(ad.href || DEFAULT_HREF) + '"' +
-          (/^https?:/i.test(ad.href || '') ? ' target="_blank" rel="noopener sponsored"' : '') + '>' +
-          '<img src="' + esc(ad.image) + '" alt="' + esc(ad.alt || (name ? name + ' 광고' : '광고')) + '" width="800" height="200" loading="lazy" decoding="async" /></a>';
-      } else {
-        html += '<a class="banner-slot banner-inquiry board-ad-placeholder" data-board-ad-slot="' + (i + 1) + '" href="' + DEFAULT_HREF + '">' +
-          '<span class="board-ad-title">' + esc(title) + '</span>' +
-          '<span class="board-ad-sub">이 자리에 업체 광고를 올려보세요</span></a>';
-      }
+      var real = ad && ad.img;
+      var src = real ? ad.img : placeholderImg(code);
+      var link = (real && ad.link) ? ad.link : DEFAULT_HREF;
+      var alt = real ? (ad.alt || (name ? name + ' 광고' : '광고')) : phAlt;
+      html += '<a class="banner-slot' + (real ? '' : ' banner-inquiry') + '" data-board-ad-slot="' + (i + 1) + '" href="' + esc(link) + '"' +
+        (/^https?:/i.test(link) ? ' target="_blank" rel="noopener sponsored"' : '') + '>' +
+        '<img src="' + esc(src) + '" alt="' + esc(alt) + '" width="800" height="200" decoding="async" /></a>';
     }
     grid.innerHTML = html;
     wrap.setAttribute('data-country', code);

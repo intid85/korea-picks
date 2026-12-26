@@ -1265,3 +1265,9 @@ a:hover {
     width: auto;
   }
 }
+
+/* 출장국가 퀵 점프 숨김 동안: 오른쪽 카드가 늘어나 빈 공간이 생기지 않게 내용 높이만큼만 차지 */
+.hero-console-card:has(> [hidden]) {
+  align-self: start;
+  justify-content: flex-start;
+}

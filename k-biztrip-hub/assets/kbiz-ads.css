@@ -40,29 +40,16 @@
 .ads-msg.ok { color:#047857; }
 .ads-msg.err { color:#b91c1c; }
 
-/* 메인 페이지 배너 광고 영역 */
-.banner-ads { margin:18px 0 8px; }
-.banner-zone { margin-bottom:18px; }
-.banner-zone-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:8px; }
-.banner-zone-title { font-size:0.95rem; font-weight:800; color:#0f172a; margin:0; }
-.banner-zone-note { font-size:0.74rem; color:#94a3b8; }
-.banner-grid { display:grid; gap:10px; }
-.banner-grid.zone-premium { grid-template-columns:repeat(2,minmax(0,1fr)); }
-.banner-grid.zone-category { grid-template-columns:repeat(2,minmax(0,1fr)); }
-.banner-grid.zone-bottom { grid-template-columns:repeat(3,minmax(0,1fr)); }
-.banner-slot { display:block; position:relative; border-radius:12px; overflow:hidden; border:1px solid #e2e8f0; background:#f8fafc; line-height:0; }
-.banner-slot img { width:100%; height:auto; display:block; }
-.banner-slot:hover { box-shadow:0 4px 14px rgba(15,23,42,0.12); }
-.banner-cat-label { position:absolute; left:8px; bottom:8px; background:rgba(15,23,42,0.72); color:#fff; font-size:0.7rem; font-weight:700; padding:2px 8px; border-radius:999px; line-height:1.5; }
-.banner-cat-group { margin-bottom:10px; }
-.banner-cat-group h4 { margin:0 0 6px; font-size:0.82rem; color:#475569; font-weight:800; }
-@media (max-width: 900px) {
-  .banner-grid.zone-category { grid-template-columns:repeat(2,minmax(0,1fr)); }
+/* 메인 페이지 배너 광고 20칸 (모두 같은 크기, 출장국가 퀵 위) */
+.banner-ads { background:#f1f5f9; padding:10px 0 12px; border-bottom:1px solid #e2e8f0; }
+.banner-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.banner-slot { display:block; position:relative; border-radius:10px; overflow:hidden; border:1px solid #e2e8f0; background:#f8fafc; line-height:0; aspect-ratio:2 / 1; }
+.banner-slot img { width:100%; height:100%; object-fit:cover; display:block; aspect-ratio:2 / 1; }
+a.banner-slot:hover { box-shadow:0 4px 14px rgba(15,23,42,0.12); }
+@media (min-width: 641px) {
+  .banner-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+  .banner-ads { padding:14px 0 16px; }
 }
-@media (max-width: 640px) {
-  .ads-hero { padding:18px 16px; }
-  .ads-submit { padding:16px 14px; }
-  .banner-grid.zone-premium, .banner-grid.zone-bottom { grid-template-columns:minmax(0,1fr); }
-  .banner-grid.zone-category { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
-  .ads-filters, .ads-filters label, .ads-filters select { width:100%; }
+@media (min-width: 1100px) {
+  .banner-grid { grid-template-columns:repeat(5,minmax(0,1fr)); }
 }

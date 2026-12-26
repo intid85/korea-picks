@@ -654,7 +654,7 @@ a:hover {
   color: var(--slate-600);
 }
 
-/* Affiliate Quick Booking Row */
+/* Country card quick link row */
 .card-booking-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -1,4 +1,4 @@
-/* 한인웹 업체 광고 게시판 (ads.html) + 메인 배너 슬롯 렌더링 (index.html) */
+/* 한인웹 업체 광고 게시판 (ads.html). 메인 배너 20칸은 index.html에 직접 들어 있습니다. */
 (function () {
   'use strict';
 
@@ -33,48 +33,6 @@
     var h = { apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json' };
     if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
     return h;
-  }
-
-  /* ---------- 메인 배너 슬롯 ---------- */
-  function renderBanners() {
-    var root = document.getElementById('banner-ads');
-    var cfg = window.KBIZ_BANNER_SLOTS;
-    if (!root || !cfg) return;
-    var html = '';
-    cfg.zones.forEach(function (z) {
-      var slots = cfg.slots.filter(function (s) { return s.zone === z.id; });
-      if (!slots.length) return;
-      html += '<div class="banner-zone" data-zone="' + esc(z.id) + '"><div class="banner-zone-head"><h3 class="banner-zone-title">' + esc(z.title) + '</h3><span class="banner-zone-note">' + esc(z.note || '') + ' · 광고 영역</span></div>';
-      if (z.id === 'category') {
-        (cfg.categories || []).forEach(function (c) {
-          var cs = slots.filter(function (s) { return s.category === c.id; });
-          if (!cs.length) return;
-          html += '<div class="banner-cat-group"><h4>' + esc(c.label) + '</h4><div class="banner-grid zone-category">' + cs.map(slotHtml).join('') + '</div></div>';
-        });
-        var rest = slots.filter(function (s) { return !(cfg.categories || []).some(function (c) { return c.id === s.category; }); });
-        if (rest.length) html += '<div class="banner-grid zone-category">' + rest.map(slotHtml).join('') + '</div>';
-      } else {
-        html += '<div class="banner-grid zone-' + esc(z.id) + '">' + slots.map(slotHtml).join('') + '</div>';
-      }
-      html += '</div>';
-    });
-    root.innerHTML = html;
-
-    function slotHtml(s) {
-      var dims = s.zone === 'premium' ? ' width="1200" height="260"' : (s.zone === 'bottom' ? ' width="600" height="200"' : ' width="600" height="300"');
-      var img = '<img src="' + esc(s.image) + '" alt="' + esc(s.alt || '') + '" loading="lazy" decoding="async"' + dims + ' />';
-      var href = s.type === 'inquiry' ? (s.href || cfg.inquiryHref) : safeLink(s.href);
-      var label = ' data-slot="' + esc(s.slot) + '"';
-      if (!href) return '<div class="banner-slot banner-' + esc(s.type) + '"' + label + '>' + img + '</div>';
-      var ext = /^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener sponsored"' : '';
-      return '<a class="banner-slot banner-' + esc(s.type) + '" href="' + esc(href) + '"' + ext + label + '>' + img + '</a>';
-    }
-    function safeLink(h) {
-      if (!h) return '';
-      if (/^(https?:\/\/|mailto:|tel:)/i.test(h)) return h;
-      if (/^[a-z0-9_\-./#?=&%]+$/i.test(h) && !/^\/\//.test(h)) return h;
-      return '';
-    }
   }
 
   /* ---------- 광고 목록 ---------- */
@@ -218,7 +176,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    renderBanners();
     if (document.getElementById('adsList')) {
       loadAds();
       ['adsFilterCat', 'adsFilterCountry'].forEach(function (id) {

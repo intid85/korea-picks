@@ -52,3 +52,15 @@ a.banner-slot:hover { box-shadow:0 3px 10px rgba(15,23,42,0.12); }
   .banner-grid { grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; }
   .banner-ads { padding:10px 0; }
 }
+
+/* 게시판(board.html) 국가별 배너 광고 5칸 — 새 출장 글쓰기 버튼 줄 아래 */
+.board-country-ads { margin:-8px 0 20px; min-width:0; }
+.board-country-ads .banner-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+.board-country-ads .banner-slot:nth-child(5) { grid-column:1 / -1; width:calc(50% - 3px); justify-self:center; }
+.board-ad-placeholder { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; line-height:1.2; text-decoration:none; background:#eef2f7; border:2px solid #a9b8cf; border-radius:8px; padding:2px 6px; text-align:center; container-type:inline-size; }
+.board-ad-title { color:#1d4ed8; font-weight:800; font-size:clamp(0.8rem, 9cqi, 1.35rem); letter-spacing:-0.01em; word-break:keep-all; }
+.board-ad-sub { color:#475569; font-weight:600; font-size:clamp(0.58rem, 5.2cqi, 0.82rem); word-break:keep-all; }
+@media (min-width: 641px) {
+  .board-country-ads .banner-grid { grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; }
+  .board-country-ads .banner-slot:nth-child(5) { grid-column:auto; width:auto; justify-self:stretch; }
+}

@@ -103,6 +103,12 @@
     </div>
   </div>
 
+  <!-- 국가별 배너 광고 5칸: 왼쪽 국가 선택에 따라 해당 국가 광고 표시 (데이터: assets/kbiz-board-ads.js) -->
+  <section id="boardCountryAds" class="board-country-ads" data-country="all" aria-label="업체 배너 광고">
+    <div id="boardCountryAdsGrid" class="banner-grid"></div>
+    <noscript><div class="banner-grid"><a class="banner-slot banner-inquiry" href="partners.html"><img src="assets/banners/inquiry.png" alt="광고 문의 - 업체 배너 광고 자리" width="800" height="200" /></a></div></noscript>
+  </section>
+
   <div class="board-layout">
     <aside class="board-sidebar" aria-label="국가별 게시판 선택">
       <div style="font-size:0.82rem;font-weight:800;color:#0f172a;margin-bottom:8px;display:flex;justify-content:space-between;">
@@ -219,6 +225,7 @@
   </div>
 </footer>
 <script src="assets/kbiz-app.js"></script>
+<script src="assets/kbiz-board-ads.js" defer></script>
 <script src="assets/kbiz-tracker.js" defer></script>
 </body>
 </html>

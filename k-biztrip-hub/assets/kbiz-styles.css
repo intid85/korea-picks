@@ -1216,3 +1216,52 @@ a:hover {
     padding: 18px 16px;
   }
 }
+
+/* Mobile board fix (2026-12-26): the country filter strip is a nowrap horizontal
+   scroller; on <=1024px the single-column board grid used "1fr" (= minmax(auto,1fr)),
+   so the strip's min-content width (~3300px) stretched the whole board and every
+   post card, clipping titles/bodies/badges on phones. */
+@media (max-width: 1024px) {
+  .board-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .board-layout > *,
+  .board-sidebar,
+  .country-filter-list {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Board post cards: keep text inside the card on narrow screens */
+  .post-card,
+  .post-card > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .post-title,
+  .post-body,
+  .reply-item {
+    overflow-wrap: anywhere;
+    word-break: keep-all;
+  }
+
+  .post-badges {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .post-meta-top > span {
+    overflow-wrap: anywhere;
+  }
+
+  .post-card form[data-reply-idx] {
+    flex-wrap: wrap;
+  }
+
+  .post-card form[data-reply-idx] .search-input {
+    min-width: 0;
+    flex: 1 1 160px;
+    width: auto;
+  }
+}

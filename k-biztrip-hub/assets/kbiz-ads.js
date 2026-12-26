@@ -1,4 +1,4 @@
-/* 한인웹 업체 광고 게시판 (ads.html). 메인 배너 20칸은 index.html에 직접 들어 있습니다. */
+/* 한인웹 업체 광고 게시판 (ads.html). 메인 배너 10칸은 index.html에 직접 들어 있습니다. */
 (function () {
   'use strict';
 

@@ -472,7 +472,8 @@
     { slug: 'seoul-gwangjang-market-guide-bindaetteok-food-alley-jongno-5-ga-jongno', title: '🥟 서울 광장시장 가이드: 빈대떡·먹자골목 영업시간·종로5가역 (Gwangjang Market)', url: '/posts/seoul-gwangjang-market-guide-bindaetteok-food-alley-jongno-5-ga-jongno.html' },
     { slug: 'busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu', title: '📚 부산 보수동 책방골목 가이드: 헌책방·문화관·자갈치역 (Bosu-dong Book Street)', url: '/posts/busan-bosu-dong-book-street-guide-secondhand-bookstores-cultural-center-jung-gu.html' },
     { slug: 'seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu', title: '🏛️ 서울 동대문디자인플라자(DDP) 가이드: 자하 하디드 건축·전시·야경·동대문역사문화공원역 (DDP)', url: '/posts/seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu.html' },
-    { slug: 'busan-citizens-park-guide-camp-hialeah-history-bujeon-station-busanjin-gu', title: '🌳 부산 부산시민공원 가이드: 하야리아 역사관·5대 테마길·부전역·주차요금 (Busan Citizens Park)', url: '/posts/busan-citizens-park-guide-camp-hialeah-history-bujeon-station-busanjin-gu.html' }
+    { slug: 'busan-citizens-park-guide-camp-hialeah-history-bujeon-station-busanjin-gu', title: '🌳 부산 부산시민공원 가이드: 하야리아 역사관·5대 테마길·부전역·주차요금 (Busan Citizens Park)', url: '/posts/busan-citizens-park-guide-camp-hialeah-history-bujeon-station-busanjin-gu.html' },
+    { slug: 'seoul-gyeonghuigung-palace-guide-sungjeongjeon-heunghwamun-seoul-history-museum-jongno', title: '🏯 서울 경희궁 가이드: 숭정전·흥화문·서울역사박물관·무료입장·서대문역 (Gyeonghuigung Palace)', url: '/posts/seoul-gyeonghuigung-palace-guide-sungjeongjeon-heunghwamun-seoul-history-museum-jongno.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

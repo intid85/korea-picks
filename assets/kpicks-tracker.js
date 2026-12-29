@@ -474,7 +474,8 @@
     { slug: 'seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu', title: '🏛️ 서울 동대문디자인플라자(DDP) 가이드: 자하 하디드 건축·전시·야경·동대문역사문화공원역 (DDP)', url: '/posts/seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu.html' },
     { slug: 'busan-citizens-park-guide-camp-hialeah-history-bujeon-station-busanjin-gu', title: '🌳 부산 부산시민공원 가이드: 하야리아 역사관·5대 테마길·부전역·주차요금 (Busan Citizens Park)', url: '/posts/busan-citizens-park-guide-camp-hialeah-history-bujeon-station-busanjin-gu.html' },
     { slug: 'seoul-gyeonghuigung-palace-guide-sungjeongjeon-heunghwamun-seoul-history-museum-jongno', title: '🏯 서울 경희궁 가이드: 숭정전·흥화문·서울역사박물관·무료입장·서대문역 (Gyeonghuigung Palace)', url: '/posts/seoul-gyeonghuigung-palace-guide-sungjeongjeon-heunghwamun-seoul-history-museum-jongno.html' },
-    { slug: 'busan-oncheoncheon-stream-guide-citizens-park-cafe-street-light-festival-dongnae-yeonje', title: '🌊 부산 온천천 가이드: 온천천시민공원·카페거리·동래온천길·겨울 빛축제 (Oncheoncheon Stream)', url: '/posts/busan-oncheoncheon-stream-guide-citizens-park-cafe-street-light-festival-dongnae-yeonje.html' }
+    { slug: 'busan-oncheoncheon-stream-guide-citizens-park-cafe-street-light-festival-dongnae-yeonje', title: '🌊 부산 온천천 가이드: 온천천시민공원·카페거리·동래온천길·겨울 빛축제 (Oncheoncheon Stream)', url: '/posts/busan-oncheoncheon-stream-guide-citizens-park-cafe-street-light-festival-dongnae-yeonje.html' },
+    { slug: 'seoul-national-museum-of-korea-guide-free-entry-late-hours-ichon-yongsan', title: '🏛️ 서울 국립중앙박물관 가이드: 무료 관람·주요 유물·야간 개장·이촌역 (National Museum of Korea)', url: '/posts/seoul-national-museum-of-korea-guide-free-entry-late-hours-ichon-yongsan.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

@@ -477,7 +477,8 @@
     { slug: 'busan-oncheoncheon-stream-guide-citizens-park-cafe-street-light-festival-dongnae-yeonje', title: '🌊 부산 온천천 가이드: 온천천시민공원·카페거리·동래온천길·겨울 빛축제 (Oncheoncheon Stream)', url: '/posts/busan-oncheoncheon-stream-guide-citizens-park-cafe-street-light-festival-dongnae-yeonje.html' },
     { slug: 'seoul-national-museum-of-korea-guide-free-entry-late-hours-ichon-yongsan', title: '🏛️ 서울 국립중앙박물관 가이드: 무료 관람·주요 유물·야간 개장·이촌역 (National Museum of Korea)', url: '/posts/seoul-national-museum-of-korea-guide-free-entry-late-hours-ichon-yongsan.html' },
     { slug: 'seoul-eunpyeong-hanok-village-guide-bukhansan-cafes-gupabal-bus-eunpyeong', title: '🏡 서울 은평한옥마을 가이드: 북한산 전망·한옥 카페·구파발역 버스 (Eunpyeong Hanok Village)', url: '/posts/seoul-eunpyeong-hanok-village-guide-bukhansan-cafes-gupabal-bus-eunpyeong.html' },
-    { slug: 'busan-haeundae-blueline-park-guide-sky-capsule-beach-train-tickets-mipo-songjeong', title: '🚆 부산 해운대 블루라인파크 가이드: 스카이캡슐·해변열차 요금·노선 (Haeundae Blueline Park)', url: '/posts/busan-haeundae-blueline-park-guide-sky-capsule-beach-train-tickets-mipo-songjeong.html' }
+    { slug: 'busan-haeundae-blueline-park-guide-sky-capsule-beach-train-tickets-mipo-songjeong', title: '🚆 부산 해운대 블루라인파크 가이드: 스카이캡슐·해변열차 요금·노선 (Haeundae Blueline Park)', url: '/posts/busan-haeundae-blueline-park-guide-sky-capsule-beach-train-tickets-mipo-songjeong.html' },
+    { slug: 'seoul-museum-of-art-sema-seosomun-guide-hours-free-admission-deoksugung-gil', title: '🖼️ 서울시립미술관 서소문본관 가이드: 관람시간·무료입장·가는 길 (Seoul Museum of Art)', url: '/posts/seoul-museum-of-art-sema-seosomun-guide-hours-free-admission-deoksugung-gil.html' }
   ];
 
   function renderAdminToast(info, today, yesterday, openByDefault) {

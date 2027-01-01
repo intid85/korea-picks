@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at_kst": "2026-12-26T00:12:00+09:00",
+  "date": "2027-01-02",
+  "generated_at_kst": "2027-01-02T00:16:21+09:00",
   "posts": [
     {
       "n": 1,
@@ -8,7 +8,7 @@
       "category": "K-Beauty (B2B + Amazon)",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2026-12-26 00:03 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
+      "detail": "no material — no unused single K-beauty COSMETIC (re-checked 2027-01-02 00:10 KST: Drive '네이버 쇼핑커넥트' latest date folder still 2026-10-27; all Shopping Connect folders re-checked recursively with no new product uploads; Drive recent files has no new product uploads; /workspace/shorts/clips has no new product folders; no substitute)"
     },
     {
       "n": 2,
@@ -24,7 +24,7 @@
       "category": "🏠 Tech & Gear / 🍵 K-Wellness",
       "skipped": true,
       "reason": "소재 없음",
-      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2026-12-26 00:03 KST)"
+      "detail": "no material — no unused single non-cosmetic Shopping Connect product in Drive '네이버 쇼핑커넥트' or /workspace/shorts/clips (re-checked 2027-01-02 00:10 KST)"
     },
     {
       "n": 4,
@@ -33,28 +33,30 @@
       "skipped": false,
       "city": "Seoul",
       "district": "Jung-gu",
-      "slug": "seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu",
-      "title": "Dongdaemun Design Plaza (DDP) Guide: Zaha Hadid Architecture, Hours & Night Views (Seoul)",
-      "live_url": "https://koreapicks.co.kr/posts/seoul-dongdaemun-design-plaza-ddp-guide-zaha-hadid-exhibitions-night-view-jung-gu.html",
+      "slug": "seoul-museum-of-art-sema-seosomun-guide-hours-free-admission-deoksugung-gil",
+      "title": "Seoul Museum of Art (SeMA) Seosomun Guide: Hours, Free Admission & Directions",
+      "live_url": "https://koreapicks.co.kr/posts/seoul-museum-of-art-sema-seosomun-guide-hours-free-admission-deoksugung-gil.html",
       "http_status": 200,
       "photos_count": 6,
-      "photo_source": "Korea Tourism Organization (KTO) official photos: contentId 2470006 (all 6 photos KOGL Type 1: upper aluminum facade & Oullim Square, Eulji-ro exterior, iconic white spiral staircase, DDP Showroom winter tree & interactive wall, Design Lab red-heart stairs, yellow geometric Museum Ramp)",
+      "photo_source": "Korea Tourism Organization (KTO) official photos, all KOGL Type 1, taken 2021: Seoul Museum of Art collection on KOGL (recommendIdx 38076; front view, tree-framed facade, stone entrance arches, museum sign, garden path, forecourt). Used the official KOGL site.",
       "affiliate_links": {
         "amazon_count": 0,
         "travelpayouts_marker": "795736",
         "travelpayouts_count": 6,
         "verified_by_regex_only": true
       },
-      "supabase_comments_added": 2,
+      "supabase_comments_added": 4,
       "supabase_ratings": [
+        5,
+        4,
         5,
         4
       ],
-      "drive_folder_url": "https://drive.google.com/drive/folders/1M7et9S7AEjXGy1gk1vo99BFKVqBCyBqP",
-      "drive_html_url": "https://drive.google.com/file/d/1RRbSPdhJpNnkstNtNDvQB7VhvVB4EOQW/view?usp=drivesdk",
-      "drive_summary_doc_url": "https://docs.google.com/document/d/1ZbmCS8SyGAQw9Ui7DQs6cpZUwpbmwIo6RYAgCXZ3djY/edit?usp=drivesdk",
-      "git_commit_origin": "8e18a2b",
-      "git_commit_root": "63f3589",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1_fwfh5Ah_L2dSPsg2iQ3XdIBeheRTbWp",
+      "drive_html_url": "https://drive.google.com/file/d/167sSSUrqVCJ21nAYL08bNbAPQ042XfOI/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://docs.google.com/document/d/1TZhjdfJVg6c4VKR0poO-mDt9yasrsrPmdeZeqF8HYc0/edit?usp=drivesdk",
+      "git_commit_origin": "29640c7",
+      "git_commit_root": "9031bd6",
       "indexing_status": "pending_browser",
       "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml)."
     }
@@ -62,6 +64,6 @@
   "summary": {
     "published_count": 1,
     "skipped_count": 3,
-    "next_comment_cycle": 4
+    "next_comment_cycle": 3
   }
 }

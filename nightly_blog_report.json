@@ -51,15 +51,14 @@
         4,
         5
       ],
-      "drive_folder_url": null,
-      "drive_html_url": null,
-      "drive_summary_doc_url": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1aeLQ-t_kIhM0lTAoVxcKFhfRUhATsfS9",
+      "drive_html_url": "https://drive.google.com/file/d/1sov1pwUBeiOf9SB5-5Jv_77sRP5Z4By1/view?usp=drivesdk",
+      "drive_summary_doc_url": "https://drive.google.com/file/d/1h-lBe-o5AMxqHsxArNaeLVwHeVlVgoyA/view?usp=drivesdk",
       "git_commit_origin": "69bc7f5",
       "git_commit_root": "e7749bd",
       "indexing_status": "pending_browser",
       "indexing_note": "Google Search Console indexing pending_browser (box account lacks GSC property access for koreapicks.co.kr; URL is live HTTP 200 and added to sitemap.xml).",
-      "drive_save_status": "pending",
-      "drive_save_note": "Not saved: this run reached its limit of 150 Google Drive calls. HTML and summary are ready locally for 여행 글쓰기/부산광역시/부산진구/전포카페거리_2027-01-03/영문블로그 (parent folder id 16BN9rDFInw4pA8B2Adz0PdLrGV5yTNpI). Summary: /workspace/nightly0103/summary.md."
+      "drive_save_status": "saved"
     }
   ],
   "summary": {
